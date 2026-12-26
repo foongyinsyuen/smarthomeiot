@@ -1,0 +1,5782 @@
+[
+ {
+  "events": 500,
+  "faulty": 0,
+  "stored_docs": 500,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 1.0,
+  "accuracy": 1.0,
+  "exact_record_rate": 1.0,
+  "throughput_eps": 99010.62641384099,
+  "elapsed_s": 0.005049963000033131,
+  "outcomes": {
+   "stored": 500
+  },
+  "per_type": {},
+  "approach": "A_baseline",
+  "rate": 0.0,
+  "seed": 1
+ },
+ {
+  "events": 500,
+  "faulty": 0,
+  "stored_docs": 500,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 1.0,
+  "accuracy": 1.0,
+  "exact_record_rate": 1.0,
+  "throughput_eps": 57248.27247653677,
+  "elapsed_s": 0.008733887999937906,
+  "outcomes": {
+   "stored": 500
+  },
+  "per_type": {},
+  "approach": "B_native",
+  "rate": 0.0,
+  "seed": 1
+ },
+ {
+  "events": 500,
+  "faulty": 0,
+  "stored_docs": 500,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 1.0,
+  "accuracy": 1.0,
+  "exact_record_rate": 1.0,
+  "throughput_eps": 34098.57817109198,
+  "elapsed_s": 0.014663368000014998,
+  "outcomes": {
+   "stored": 500
+  },
+  "per_type": {},
+  "approach": "C_strict",
+  "rate": 0.0,
+  "seed": 1
+ },
+ {
+  "events": 500,
+  "faulty": 0,
+  "stored_docs": 500,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 1.0,
+  "accuracy": 1.0,
+  "exact_record_rate": 1.0,
+  "throughput_eps": 27922.37067182518,
+  "elapsed_s": 0.017906788999994205,
+  "outcomes": {
+   "stored": 500
+  },
+  "per_type": {},
+  "approach": "C_impute",
+  "rate": 0.0,
+  "seed": 1
+ },
+ {
+  "events": 500,
+  "faulty": 0,
+  "stored_docs": 500,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 1.0,
+  "accuracy": 1.0,
+  "exact_record_rate": 1.0,
+  "throughput_eps": 111846.38927437042,
+  "elapsed_s": 0.004470416999993176,
+  "outcomes": {
+   "stored": 500
+  },
+  "per_type": {},
+  "approach": "A_baseline",
+  "rate": 0.0,
+  "seed": 2
+ },
+ {
+  "events": 500,
+  "faulty": 0,
+  "stored_docs": 500,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 1.0,
+  "accuracy": 1.0,
+  "exact_record_rate": 1.0,
+  "throughput_eps": 56874.390520118744,
+  "elapsed_s": 0.008791302999952677,
+  "outcomes": {
+   "stored": 500
+  },
+  "per_type": {},
+  "approach": "B_native",
+  "rate": 0.0,
+  "seed": 2
+ },
+ {
+  "events": 500,
+  "faulty": 0,
+  "stored_docs": 500,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 1.0,
+  "accuracy": 1.0,
+  "exact_record_rate": 1.0,
+  "throughput_eps": 33037.87997759365,
+  "elapsed_s": 0.015134143000068434,
+  "outcomes": {
+   "stored": 500
+  },
+  "per_type": {},
+  "approach": "C_strict",
+  "rate": 0.0,
+  "seed": 2
+ },
+ {
+  "events": 500,
+  "faulty": 0,
+  "stored_docs": 500,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 1.0,
+  "accuracy": 1.0,
+  "exact_record_rate": 1.0,
+  "throughput_eps": 31183.60036982709,
+  "elapsed_s": 0.01603406900005666,
+  "outcomes": {
+   "stored": 500
+  },
+  "per_type": {},
+  "approach": "C_impute",
+  "rate": 0.0,
+  "seed": 2
+ },
+ {
+  "events": 500,
+  "faulty": 0,
+  "stored_docs": 500,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 1.0,
+  "accuracy": 1.0,
+  "exact_record_rate": 1.0,
+  "throughput_eps": 104664.5647219291,
+  "elapsed_s": 0.004777166000053512,
+  "outcomes": {
+   "stored": 500
+  },
+  "per_type": {},
+  "approach": "A_baseline",
+  "rate": 0.0,
+  "seed": 3
+ },
+ {
+  "events": 500,
+  "faulty": 0,
+  "stored_docs": 500,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 1.0,
+  "accuracy": 1.0,
+  "exact_record_rate": 1.0,
+  "throughput_eps": 50920.494878172016,
+  "elapsed_s": 0.009819228999958796,
+  "outcomes": {
+   "stored": 500
+  },
+  "per_type": {},
+  "approach": "B_native",
+  "rate": 0.0,
+  "seed": 3
+ },
+ {
+  "events": 500,
+  "faulty": 0,
+  "stored_docs": 500,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 1.0,
+  "accuracy": 1.0,
+  "exact_record_rate": 1.0,
+  "throughput_eps": 30183.22302971535,
+  "elapsed_s": 0.0165654940000195,
+  "outcomes": {
+   "stored": 500
+  },
+  "per_type": {},
+  "approach": "C_strict",
+  "rate": 0.0,
+  "seed": 3
+ },
+ {
+  "events": 500,
+  "faulty": 0,
+  "stored_docs": 500,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 1.0,
+  "accuracy": 1.0,
+  "exact_record_rate": 1.0,
+  "throughput_eps": 23882.99928826569,
+  "elapsed_s": 0.020935393999934604,
+  "outcomes": {
+   "stored": 500
+  },
+  "per_type": {},
+  "approach": "C_impute",
+  "rate": 0.0,
+  "seed": 3
+ },
+ {
+  "events": 500,
+  "faulty": 0,
+  "stored_docs": 500,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 1.0,
+  "accuracy": 1.0,
+  "exact_record_rate": 1.0,
+  "throughput_eps": 70156.89748171215,
+  "elapsed_s": 0.007126883000069029,
+  "outcomes": {
+   "stored": 500
+  },
+  "per_type": {},
+  "approach": "A_baseline",
+  "rate": 0.0,
+  "seed": 4
+ },
+ {
+  "events": 500,
+  "faulty": 0,
+  "stored_docs": 500,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 1.0,
+  "accuracy": 1.0,
+  "exact_record_rate": 1.0,
+  "throughput_eps": 34877.82819965279,
+  "elapsed_s": 0.01433575499993367,
+  "outcomes": {
+   "stored": 500
+  },
+  "per_type": {},
+  "approach": "B_native",
+  "rate": 0.0,
+  "seed": 4
+ },
+ {
+  "events": 500,
+  "faulty": 0,
+  "stored_docs": 500,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 1.0,
+  "accuracy": 1.0,
+  "exact_record_rate": 1.0,
+  "throughput_eps": 22023.979003492546,
+  "elapsed_s": 0.022702528000081657,
+  "outcomes": {
+   "stored": 500
+  },
+  "per_type": {},
+  "approach": "C_strict",
+  "rate": 0.0,
+  "seed": 4
+ },
+ {
+  "events": 500,
+  "faulty": 0,
+  "stored_docs": 500,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 1.0,
+  "accuracy": 1.0,
+  "exact_record_rate": 1.0,
+  "throughput_eps": 24408.003403943403,
+  "elapsed_s": 0.020485083999915332,
+  "outcomes": {
+   "stored": 500
+  },
+  "per_type": {},
+  "approach": "C_impute",
+  "rate": 0.0,
+  "seed": 4
+ },
+ {
+  "events": 500,
+  "faulty": 0,
+  "stored_docs": 500,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 1.0,
+  "accuracy": 1.0,
+  "exact_record_rate": 1.0,
+  "throughput_eps": 73080.66424496374,
+  "elapsed_s": 0.006841754999982186,
+  "outcomes": {
+   "stored": 500
+  },
+  "per_type": {},
+  "approach": "A_baseline",
+  "rate": 0.0,
+  "seed": 5
+ },
+ {
+  "events": 500,
+  "faulty": 0,
+  "stored_docs": 500,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 1.0,
+  "accuracy": 1.0,
+  "exact_record_rate": 1.0,
+  "throughput_eps": 38582.55412640702,
+  "elapsed_s": 0.012959225000031438,
+  "outcomes": {
+   "stored": 500
+  },
+  "per_type": {},
+  "approach": "B_native",
+  "rate": 0.0,
+  "seed": 5
+ },
+ {
+  "events": 500,
+  "faulty": 0,
+  "stored_docs": 500,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 1.0,
+  "accuracy": 1.0,
+  "exact_record_rate": 1.0,
+  "throughput_eps": 22058.673335768715,
+  "elapsed_s": 0.022666821000029813,
+  "outcomes": {
+   "stored": 500
+  },
+  "per_type": {},
+  "approach": "C_strict",
+  "rate": 0.0,
+  "seed": 5
+ },
+ {
+  "events": 500,
+  "faulty": 0,
+  "stored_docs": 500,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 1.0,
+  "accuracy": 1.0,
+  "exact_record_rate": 1.0,
+  "throughput_eps": 22405.8335469691,
+  "elapsed_s": 0.02231561700000384,
+  "outcomes": {
+   "stored": 500
+  },
+  "per_type": {},
+  "approach": "C_impute",
+  "rate": 0.0,
+  "seed": 5
+ },
+ {
+  "events": 503,
+  "faulty": 25,
+  "stored_docs": 503,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 0.0,
+  "invalid_stored_rate": 0.04970178926441352,
+  "completeness": 0.956,
+  "accuracy": 0.9956623893005603,
+  "exact_record_rate": 0.958,
+  "throughput_eps": 55395.572847779506,
+  "elapsed_s": 0.009080147999952715,
+  "outcomes": {
+   "stored": 503
+  },
+  "per_type": {
+   "missing_value": [
+    0,
+    4
+   ],
+   "type_garbage": [
+    0,
+    2
+   ],
+   "ts_future": [
+    0,
+    1
+   ],
+   "category_variant": [
+    0,
+    3
+   ],
+   "energy_inconsistent": [
+    0,
+    1
+   ],
+   "orphan_room": [
+    0,
+    5
+   ],
+   "ts_string": [
+    0,
+    4
+   ],
+   "type_string_num": [
+    0,
+    1
+   ],
+   "duplicate_conflict": [
+    0,
+    2
+   ],
+   "out_of_range": [
+    0,
+    1
+   ],
+   "duplicate_exact": [
+    0,
+    1
+   ]
+  },
+  "approach": "A_baseline",
+  "rate": 0.05,
+  "seed": 1
+ },
+ {
+  "events": 503,
+  "faulty": 25,
+  "stored_docs": 485,
+  "detection_rate": 0.72,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.01443298969072165,
+  "completeness": 0.956,
+  "accuracy": 0.9986879100281162,
+  "exact_record_rate": 0.956,
+  "throughput_eps": 20728.58375688131,
+  "elapsed_s": 0.024266008999916266,
+  "outcomes": {
+   "stored": 485,
+   "rejected": 18
+  },
+  "per_type": {
+   "missing_value": [
+    4,
+    4
+   ],
+   "type_garbage": [
+    2,
+    2
+   ],
+   "ts_future": [
+    0,
+    1
+   ],
+   "category_variant": [
+    3,
+    3
+   ],
+   "energy_inconsistent": [
+    0,
+    1
+   ],
+   "orphan_room": [
+    0,
+    5
+   ],
+   "ts_string": [
+    4,
+    4
+   ],
+   "type_string_num": [
+    1,
+    1
+   ],
+   "duplicate_conflict": [
+    2,
+    2
+   ],
+   "out_of_range": [
+    1,
+    1
+   ],
+   "duplicate_exact": [
+    1,
+    1
+   ]
+  },
+  "approach": "B_native",
+  "rate": 0.05,
+  "seed": 1
+ },
+ {
+  "events": 503,
+  "faulty": 25,
+  "stored_docs": 487,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.974,
+  "accuracy": 1.0,
+  "exact_record_rate": 0.974,
+  "throughput_eps": 13806.972702370304,
+  "elapsed_s": 0.03643086800002493,
+  "outcomes": {
+   "stored": 478,
+   "quarantined": 15,
+   "repaired": 9,
+   "dropped": 1
+  },
+  "per_type": {
+   "missing_value": [
+    4,
+    4
+   ],
+   "type_garbage": [
+    2,
+    2
+   ],
+   "ts_future": [
+    1,
+    1
+   ],
+   "category_variant": [
+    3,
+    3
+   ],
+   "energy_inconsistent": [
+    1,
+    1
+   ],
+   "orphan_room": [
+    5,
+    5
+   ],
+   "ts_string": [
+    4,
+    4
+   ],
+   "type_string_num": [
+    1,
+    1
+   ],
+   "duplicate_conflict": [
+    2,
+    2
+   ],
+   "out_of_range": [
+    1,
+    1
+   ],
+   "duplicate_exact": [
+    1,
+    1
+   ]
+  },
+  "approach": "C_strict",
+  "rate": 0.05,
+  "seed": 1
+ },
+ {
+  "events": 503,
+  "faulty": 25,
+  "stored_docs": 491,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.982,
+  "accuracy": 0.9992593964080726,
+  "exact_record_rate": 0.974,
+  "throughput_eps": 15708.735681020597,
+  "elapsed_s": 0.032020399999964866,
+  "outcomes": {
+   "stored": 478,
+   "quarantined": 11,
+   "imputed": 4,
+   "repaired": 9,
+   "dropped": 1
+  },
+  "per_type": {
+   "missing_value": [
+    4,
+    4
+   ],
+   "type_garbage": [
+    2,
+    2
+   ],
+   "ts_future": [
+    1,
+    1
+   ],
+   "category_variant": [
+    3,
+    3
+   ],
+   "energy_inconsistent": [
+    1,
+    1
+   ],
+   "orphan_room": [
+    5,
+    5
+   ],
+   "ts_string": [
+    4,
+    4
+   ],
+   "type_string_num": [
+    1,
+    1
+   ],
+   "duplicate_conflict": [
+    2,
+    2
+   ],
+   "out_of_range": [
+    1,
+    1
+   ],
+   "duplicate_exact": [
+    1,
+    1
+   ]
+  },
+  "approach": "C_impute",
+  "rate": 0.05,
+  "seed": 1
+ },
+ {
+  "events": 503,
+  "faulty": 25,
+  "stored_docs": 503,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 0.0,
+  "invalid_stored_rate": 0.04970178926441352,
+  "completeness": 0.956,
+  "accuracy": 0.9958431230797036,
+  "exact_record_rate": 0.96,
+  "throughput_eps": 70522.0496369816,
+  "elapsed_s": 0.007132521000016823,
+  "outcomes": {
+   "stored": 503
+  },
+  "per_type": {
+   "category_variant": [
+    0,
+    8
+   ],
+   "missing_value": [
+    0,
+    1
+   ],
+   "ts_future": [
+    0,
+    2
+   ],
+   "energy_inconsistent": [
+    0,
+    3
+   ],
+   "type_garbage": [
+    0,
+    1
+   ],
+   "type_string_num": [
+    0,
+    2
+   ],
+   "orphan_room": [
+    0,
+    5
+   ],
+   "duplicate_exact": [
+    0,
+    2
+   ],
+   "duplicate_conflict": [
+    0,
+    1
+   ]
+  },
+  "approach": "A_baseline",
+  "rate": 0.05,
+  "seed": 2
+ },
+ {
+  "events": 503,
+  "faulty": 25,
+  "stored_docs": 488,
+  "detection_rate": 0.6,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.020491803278688523,
+  "completeness": 0.956,
+  "accuracy": 0.9981371087928465,
+  "exact_record_rate": 0.956,
+  "throughput_eps": 24711.16310323546,
+  "elapsed_s": 0.020355173000098148,
+  "outcomes": {
+   "stored": 488,
+   "rejected": 15
+  },
+  "per_type": {
+   "category_variant": [
+    8,
+    8
+   ],
+   "missing_value": [
+    1,
+    1
+   ],
+   "ts_future": [
+    0,
+    2
+   ],
+   "energy_inconsistent": [
+    0,
+    3
+   ],
+   "type_garbage": [
+    1,
+    1
+   ],
+   "type_string_num": [
+    2,
+    2
+   ],
+   "orphan_room": [
+    0,
+    5
+   ],
+   "duplicate_exact": [
+    2,
+    2
+   ],
+   "duplicate_conflict": [
+    1,
+    1
+   ]
+  },
+  "approach": "B_native",
+  "rate": 0.05,
+  "seed": 2
+ },
+ {
+  "events": 503,
+  "faulty": 25,
+  "stored_docs": 491,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.982,
+  "accuracy": 1.0,
+  "exact_record_rate": 0.982,
+  "throughput_eps": 17946.279186816886,
+  "elapsed_s": 0.028028094000092096,
+  "outcomes": {
+   "stored": 478,
+   "repaired": 13,
+   "quarantined": 10,
+   "dropped": 2
+  },
+  "per_type": {
+   "category_variant": [
+    8,
+    8
+   ],
+   "missing_value": [
+    1,
+    1
+   ],
+   "ts_future": [
+    2,
+    2
+   ],
+   "energy_inconsistent": [
+    3,
+    3
+   ],
+   "type_garbage": [
+    1,
+    1
+   ],
+   "type_string_num": [
+    2,
+    2
+   ],
+   "orphan_room": [
+    5,
+    5
+   ],
+   "duplicate_exact": [
+    2,
+    2
+   ],
+   "duplicate_conflict": [
+    1,
+    1
+   ]
+  },
+  "approach": "C_strict",
+  "rate": 0.05,
+  "seed": 2
+ },
+ {
+  "events": 503,
+  "faulty": 25,
+  "stored_docs": 493,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.986,
+  "accuracy": 0.9996312004425595,
+  "exact_record_rate": 0.982,
+  "throughput_eps": 16659.261630400102,
+  "elapsed_s": 0.03019341499998518,
+  "outcomes": {
+   "stored": 478,
+   "repaired": 13,
+   "imputed": 2,
+   "quarantined": 8,
+   "dropped": 2
+  },
+  "per_type": {
+   "category_variant": [
+    8,
+    8
+   ],
+   "missing_value": [
+    1,
+    1
+   ],
+   "ts_future": [
+    2,
+    2
+   ],
+   "energy_inconsistent": [
+    3,
+    3
+   ],
+   "type_garbage": [
+    1,
+    1
+   ],
+   "type_string_num": [
+    2,
+    2
+   ],
+   "orphan_room": [
+    5,
+    5
+   ],
+   "duplicate_exact": [
+    2,
+    2
+   ],
+   "duplicate_conflict": [
+    1,
+    1
+   ]
+  },
+  "approach": "C_impute",
+  "rate": 0.05,
+  "seed": 2
+ },
+ {
+  "events": 510,
+  "faulty": 25,
+  "stored_docs": 510,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 0.0,
+  "invalid_stored_rate": 0.049019607843137254,
+  "completeness": 0.97,
+  "accuracy": 0.996078431372549,
+  "exact_record_rate": 0.976,
+  "throughput_eps": 61639.8893721149,
+  "elapsed_s": 0.008273862999999437,
+  "outcomes": {
+   "stored": 510
+  },
+  "per_type": {
+   "category_variant": [
+    0,
+    4
+   ],
+   "duplicate_conflict": [
+    0,
+    7
+   ],
+   "duplicate_exact": [
+    0,
+    3
+   ],
+   "ts_string": [
+    0,
+    3
+   ],
+   "missing_value": [
+    0,
+    1
+   ],
+   "energy_inconsistent": [
+    0,
+    2
+   ],
+   "type_string_num": [
+    0,
+    2
+   ],
+   "out_of_range": [
+    0,
+    1
+   ],
+   "ts_future": [
+    0,
+    2
+   ]
+  },
+  "approach": "A_baseline",
+  "rate": 0.05,
+  "seed": 3
+ },
+ {
+  "events": 510,
+  "faulty": 25,
+  "stored_docs": 489,
+  "detection_rate": 0.84,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0081799591002045,
+  "completeness": 0.97,
+  "accuracy": 0.9992563673545268,
+  "exact_record_rate": 0.97,
+  "throughput_eps": 26446.046487179316,
+  "elapsed_s": 0.019284545999994407,
+  "outcomes": {
+   "stored": 489,
+   "rejected": 21
+  },
+  "per_type": {
+   "category_variant": [
+    4,
+    4
+   ],
+   "duplicate_conflict": [
+    7,
+    7
+   ],
+   "duplicate_exact": [
+    3,
+    3
+   ],
+   "ts_string": [
+    3,
+    3
+   ],
+   "missing_value": [
+    1,
+    1
+   ],
+   "energy_inconsistent": [
+    0,
+    2
+   ],
+   "type_string_num": [
+    2,
+    2
+   ],
+   "out_of_range": [
+    1,
+    1
+   ],
+   "ts_future": [
+    0,
+    2
+   ]
+  },
+  "approach": "B_native",
+  "rate": 0.05,
+  "seed": 3
+ },
+ {
+  "events": 510,
+  "faulty": 25,
+  "stored_docs": 496,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.992,
+  "accuracy": 1.0,
+  "exact_record_rate": 0.992,
+  "throughput_eps": 15280.155356648766,
+  "elapsed_s": 0.033376623999970434,
+  "outcomes": {
+   "stored": 485,
+   "repaired": 11,
+   "quarantined": 11,
+   "dropped": 3
+  },
+  "per_type": {
+   "category_variant": [
+    4,
+    4
+   ],
+   "duplicate_conflict": [
+    7,
+    7
+   ],
+   "duplicate_exact": [
+    3,
+    3
+   ],
+   "ts_string": [
+    3,
+    3
+   ],
+   "missing_value": [
+    1,
+    1
+   ],
+   "energy_inconsistent": [
+    2,
+    2
+   ],
+   "type_string_num": [
+    2,
+    2
+   ],
+   "out_of_range": [
+    1,
+    1
+   ],
+   "ts_future": [
+    2,
+    2
+   ]
+  },
+  "approach": "C_strict",
+  "rate": 0.05,
+  "seed": 3
+ },
+ {
+  "events": 510,
+  "faulty": 25,
+  "stored_docs": 498,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.996,
+  "accuracy": 0.9996349032493611,
+  "exact_record_rate": 0.992,
+  "throughput_eps": 17712.81319900608,
+  "elapsed_s": 0.02879271599999811,
+  "outcomes": {
+   "stored": 485,
+   "repaired": 11,
+   "quarantined": 9,
+   "dropped": 3,
+   "imputed": 2
+  },
+  "per_type": {
+   "category_variant": [
+    4,
+    4
+   ],
+   "duplicate_conflict": [
+    7,
+    7
+   ],
+   "duplicate_exact": [
+    3,
+    3
+   ],
+   "ts_string": [
+    3,
+    3
+   ],
+   "missing_value": [
+    1,
+    1
+   ],
+   "energy_inconsistent": [
+    2,
+    2
+   ],
+   "type_string_num": [
+    2,
+    2
+   ],
+   "out_of_range": [
+    1,
+    1
+   ],
+   "ts_future": [
+    2,
+    2
+   ]
+  },
+  "approach": "C_impute",
+  "rate": 0.05,
+  "seed": 3
+ },
+ {
+  "events": 503,
+  "faulty": 25,
+  "stored_docs": 503,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 0.0,
+  "invalid_stored_rate": 0.04970178926441352,
+  "completeness": 0.956,
+  "accuracy": 0.9956623893005603,
+  "exact_record_rate": 0.958,
+  "throughput_eps": 73279.16696642674,
+  "elapsed_s": 0.006864160999953128,
+  "outcomes": {
+   "stored": 503
+  },
+  "per_type": {
+   "out_of_range": [
+    0,
+    3
+   ],
+   "ts_string": [
+    0,
+    4
+   ],
+   "type_garbage": [
+    0,
+    3
+   ],
+   "ts_future": [
+    0,
+    1
+   ],
+   "type_string_num": [
+    0,
+    4
+   ],
+   "orphan_room": [
+    0,
+    2
+   ],
+   "category_variant": [
+    0,
+    2
+   ],
+   "duplicate_exact": [
+    0,
+    1
+   ],
+   "energy_inconsistent": [
+    0,
+    2
+   ],
+   "missing_value": [
+    0,
+    1
+   ],
+   "duplicate_conflict": [
+    0,
+    2
+   ]
+  },
+  "approach": "A_baseline",
+  "rate": 0.05,
+  "seed": 4
+ },
+ {
+  "events": 503,
+  "faulty": 25,
+  "stored_docs": 483,
+  "detection_rate": 0.8,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.010351966873706004,
+  "completeness": 0.956,
+  "accuracy": 0.9990589121023904,
+  "exact_record_rate": 0.956,
+  "throughput_eps": 32163.794667773698,
+  "elapsed_s": 0.015638702000046578,
+  "outcomes": {
+   "stored": 483,
+   "rejected": 20
+  },
+  "per_type": {
+   "out_of_range": [
+    3,
+    3
+   ],
+   "ts_string": [
+    4,
+    4
+   ],
+   "type_garbage": [
+    3,
+    3
+   ],
+   "ts_future": [
+    0,
+    1
+   ],
+   "type_string_num": [
+    4,
+    4
+   ],
+   "orphan_room": [
+    0,
+    2
+   ],
+   "category_variant": [
+    2,
+    2
+   ],
+   "duplicate_exact": [
+    1,
+    1
+   ],
+   "energy_inconsistent": [
+    0,
+    2
+   ],
+   "missing_value": [
+    1,
+    1
+   ],
+   "duplicate_conflict": [
+    2,
+    2
+   ]
+  },
+  "approach": "B_native",
+  "rate": 0.05,
+  "seed": 4
+ },
+ {
+  "events": 503,
+  "faulty": 25,
+  "stored_docs": 490,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.98,
+  "accuracy": 1.0,
+  "exact_record_rate": 0.98,
+  "throughput_eps": 21134.21224764345,
+  "elapsed_s": 0.023800272000016776,
+  "outcomes": {
+   "stored": 478,
+   "quarantined": 12,
+   "repaired": 12,
+   "dropped": 1
+  },
+  "per_type": {
+   "out_of_range": [
+    3,
+    3
+   ],
+   "ts_string": [
+    4,
+    4
+   ],
+   "type_garbage": [
+    3,
+    3
+   ],
+   "ts_future": [
+    1,
+    1
+   ],
+   "type_string_num": [
+    4,
+    4
+   ],
+   "orphan_room": [
+    2,
+    2
+   ],
+   "category_variant": [
+    2,
+    2
+   ],
+   "duplicate_exact": [
+    1,
+    1
+   ],
+   "energy_inconsistent": [
+    2,
+    2
+   ],
+   "missing_value": [
+    1,
+    1
+   ],
+   "duplicate_conflict": [
+    2,
+    2
+   ]
+  },
+  "approach": "C_strict",
+  "rate": 0.05,
+  "seed": 4
+ },
+ {
+  "events": 503,
+  "faulty": 25,
+  "stored_docs": 497,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.994,
+  "accuracy": 0.998719590268886,
+  "exact_record_rate": 0.98,
+  "throughput_eps": 24082.540201501717,
+  "elapsed_s": 0.02088650099994993,
+  "outcomes": {
+   "stored": 478,
+   "imputed": 7,
+   "repaired": 12,
+   "quarantined": 5,
+   "dropped": 1
+  },
+  "per_type": {
+   "out_of_range": [
+    3,
+    3
+   ],
+   "ts_string": [
+    4,
+    4
+   ],
+   "type_garbage": [
+    3,
+    3
+   ],
+   "ts_future": [
+    1,
+    1
+   ],
+   "type_string_num": [
+    4,
+    4
+   ],
+   "orphan_room": [
+    2,
+    2
+   ],
+   "category_variant": [
+    2,
+    2
+   ],
+   "duplicate_exact": [
+    1,
+    1
+   ],
+   "energy_inconsistent": [
+    2,
+    2
+   ],
+   "missing_value": [
+    1,
+    1
+   ],
+   "duplicate_conflict": [
+    2,
+    2
+   ]
+  },
+  "approach": "C_impute",
+  "rate": 0.05,
+  "seed": 4
+ },
+ {
+  "events": 502,
+  "faulty": 25,
+  "stored_docs": 502,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 0.0,
+  "invalid_stored_rate": 0.049800796812749,
+  "completeness": 0.954,
+  "accuracy": 0.9956537486417965,
+  "exact_record_rate": 0.956,
+  "throughput_eps": 78213.6257175474,
+  "elapsed_s": 0.006418318999976691,
+  "outcomes": {
+   "stored": 502
+  },
+  "per_type": {
+   "energy_inconsistent": [
+    0,
+    1
+   ],
+   "out_of_range": [
+    0,
+    3
+   ],
+   "ts_string": [
+    0,
+    3
+   ],
+   "type_string_num": [
+    0,
+    7
+   ],
+   "missing_value": [
+    0,
+    3
+   ],
+   "duplicate_exact": [
+    0,
+    1
+   ],
+   "type_garbage": [
+    0,
+    3
+   ],
+   "ts_future": [
+    0,
+    2
+   ],
+   "duplicate_conflict": [
+    0,
+    1
+   ],
+   "orphan_room": [
+    0,
+    1
+   ]
+  },
+  "approach": "A_baseline",
+  "rate": 0.05,
+  "seed": 5
+ },
+ {
+  "events": 502,
+  "faulty": 25,
+  "stored_docs": 481,
+  "detection_rate": 0.84,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.008316008316008316,
+  "completeness": 0.954,
+  "accuracy": 0.9992439992439992,
+  "exact_record_rate": 0.954,
+  "throughput_eps": 24405.119143912027,
+  "elapsed_s": 0.020569454999986192,
+  "outcomes": {
+   "stored": 481,
+   "rejected": 21
+  },
+  "per_type": {
+   "energy_inconsistent": [
+    0,
+    1
+   ],
+   "out_of_range": [
+    3,
+    3
+   ],
+   "ts_string": [
+    3,
+    3
+   ],
+   "type_string_num": [
+    7,
+    7
+   ],
+   "missing_value": [
+    3,
+    3
+   ],
+   "duplicate_exact": [
+    1,
+    1
+   ],
+   "type_garbage": [
+    3,
+    3
+   ],
+   "ts_future": [
+    0,
+    2
+   ],
+   "duplicate_conflict": [
+    1,
+    1
+   ],
+   "orphan_room": [
+    0,
+    1
+   ]
+  },
+  "approach": "B_native",
+  "rate": 0.05,
+  "seed": 5
+ },
+ {
+  "events": 502,
+  "faulty": 25,
+  "stored_docs": 488,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.976,
+  "accuracy": 1.0,
+  "exact_record_rate": 0.976,
+  "throughput_eps": 17286.413873841728,
+  "elapsed_s": 0.02904014700004609,
+  "outcomes": {
+   "stored": 477,
+   "repaired": 11,
+   "quarantined": 13,
+   "dropped": 1
+  },
+  "per_type": {
+   "energy_inconsistent": [
+    1,
+    1
+   ],
+   "out_of_range": [
+    3,
+    3
+   ],
+   "ts_string": [
+    3,
+    3
+   ],
+   "type_string_num": [
+    7,
+    7
+   ],
+   "missing_value": [
+    3,
+    3
+   ],
+   "duplicate_exact": [
+    1,
+    1
+   ],
+   "type_garbage": [
+    3,
+    3
+   ],
+   "ts_future": [
+    2,
+    2
+   ],
+   "duplicate_conflict": [
+    1,
+    1
+   ],
+   "orphan_room": [
+    1,
+    1
+   ]
+  },
+  "approach": "C_strict",
+  "rate": 0.05,
+  "seed": 5
+ },
+ {
+  "events": 502,
+  "faulty": 25,
+  "stored_docs": 497,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.994,
+  "accuracy": 0.9983537589171392,
+  "exact_record_rate": 0.976,
+  "throughput_eps": 16167.056318475752,
+  "elapsed_s": 0.03105079800002386,
+  "outcomes": {
+   "stored": 477,
+   "repaired": 11,
+   "imputed": 9,
+   "dropped": 1,
+   "quarantined": 4
+  },
+  "per_type": {
+   "energy_inconsistent": [
+    1,
+    1
+   ],
+   "out_of_range": [
+    3,
+    3
+   ],
+   "ts_string": [
+    3,
+    3
+   ],
+   "type_string_num": [
+    7,
+    7
+   ],
+   "missing_value": [
+    3,
+    3
+   ],
+   "duplicate_exact": [
+    1,
+    1
+   ],
+   "type_garbage": [
+    3,
+    3
+   ],
+   "ts_future": [
+    2,
+    2
+   ],
+   "duplicate_conflict": [
+    1,
+    1
+   ],
+   "orphan_room": [
+    1,
+    1
+   ]
+  },
+  "approach": "C_impute",
+  "rate": 0.05,
+  "seed": 5
+ },
+ {
+  "events": 510,
+  "faulty": 50,
+  "stored_docs": 510,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 0.0,
+  "invalid_stored_rate": 0.09803921568627451,
+  "completeness": 0.92,
+  "accuracy": 0.9921568627450981,
+  "exact_record_rate": 0.932,
+  "throughput_eps": 60135.346979312475,
+  "elapsed_s": 0.008480868999981794,
+  "outcomes": {
+   "stored": 510
+  },
+  "per_type": {
+   "missing_value": [
+    0,
+    6
+   ],
+   "orphan_room": [
+    0,
+    10
+   ],
+   "type_garbage": [
+    0,
+    4
+   ],
+   "ts_string": [
+    0,
+    5
+   ],
+   "category_variant": [
+    0,
+    6
+   ],
+   "type_string_num": [
+    0,
+    1
+   ],
+   "out_of_range": [
+    0,
+    2
+   ],
+   "energy_inconsistent": [
+    0,
+    3
+   ],
+   "duplicate_conflict": [
+    0,
+    4
+   ],
+   "duplicate_exact": [
+    0,
+    6
+   ],
+   "ts_future": [
+    0,
+    3
+   ]
+  },
+  "approach": "A_baseline",
+  "rate": 0.1,
+  "seed": 1
+ },
+ {
+  "events": 510,
+  "faulty": 50,
+  "stored_docs": 476,
+  "detection_rate": 0.68,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.03361344537815126,
+  "completeness": 0.92,
+  "accuracy": 0.9969442322383499,
+  "exact_record_rate": 0.92,
+  "throughput_eps": 22299.341019559357,
+  "elapsed_s": 0.022870630999932473,
+  "outcomes": {
+   "stored": 476,
+   "rejected": 34
+  },
+  "per_type": {
+   "missing_value": [
+    6,
+    6
+   ],
+   "orphan_room": [
+    0,
+    10
+   ],
+   "type_garbage": [
+    4,
+    4
+   ],
+   "ts_string": [
+    5,
+    5
+   ],
+   "category_variant": [
+    6,
+    6
+   ],
+   "type_string_num": [
+    1,
+    1
+   ],
+   "out_of_range": [
+    2,
+    2
+   ],
+   "energy_inconsistent": [
+    0,
+    3
+   ],
+   "duplicate_conflict": [
+    4,
+    4
+   ],
+   "duplicate_exact": [
+    6,
+    6
+   ],
+   "ts_future": [
+    0,
+    3
+   ]
+  },
+  "approach": "B_native",
+  "rate": 0.1,
+  "seed": 1
+ },
+ {
+  "events": 510,
+  "faulty": 50,
+  "stored_docs": 475,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.95,
+  "accuracy": 1.0,
+  "exact_record_rate": 0.95,
+  "throughput_eps": 15825.963554458314,
+  "elapsed_s": 0.032225526000047466,
+  "outcomes": {
+   "stored": 460,
+   "quarantined": 29,
+   "repaired": 15,
+   "dropped": 6
+  },
+  "per_type": {
+   "missing_value": [
+    6,
+    6
+   ],
+   "orphan_room": [
+    10,
+    10
+   ],
+   "type_garbage": [
+    4,
+    4
+   ],
+   "ts_string": [
+    5,
+    5
+   ],
+   "category_variant": [
+    6,
+    6
+   ],
+   "type_string_num": [
+    1,
+    1
+   ],
+   "out_of_range": [
+    2,
+    2
+   ],
+   "energy_inconsistent": [
+    3,
+    3
+   ],
+   "duplicate_conflict": [
+    4,
+    4
+   ],
+   "duplicate_exact": [
+    6,
+    6
+   ],
+   "ts_future": [
+    3,
+    3
+   ]
+  },
+  "approach": "C_strict",
+  "rate": 0.1,
+  "seed": 1
+ },
+ {
+  "events": 510,
+  "faulty": 50,
+  "stored_docs": 481,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.962,
+  "accuracy": 0.9988659988659989,
+  "exact_record_rate": 0.95,
+  "throughput_eps": 18843.86809633841,
+  "elapsed_s": 0.02706450699997731,
+  "outcomes": {
+   "stored": 460,
+   "quarantined": 23,
+   "imputed": 6,
+   "repaired": 15,
+   "dropped": 6
+  },
+  "per_type": {
+   "missing_value": [
+    6,
+    6
+   ],
+   "orphan_room": [
+    10,
+    10
+   ],
+   "type_garbage": [
+    4,
+    4
+   ],
+   "ts_string": [
+    5,
+    5
+   ],
+   "category_variant": [
+    6,
+    6
+   ],
+   "type_string_num": [
+    1,
+    1
+   ],
+   "out_of_range": [
+    2,
+    2
+   ],
+   "energy_inconsistent": [
+    3,
+    3
+   ],
+   "duplicate_conflict": [
+    4,
+    4
+   ],
+   "duplicate_exact": [
+    6,
+    6
+   ],
+   "ts_future": [
+    3,
+    3
+   ]
+  },
+  "approach": "C_impute",
+  "rate": 0.1,
+  "seed": 1
+ },
+ {
+  "events": 510,
+  "faulty": 50,
+  "stored_docs": 510,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 0.0,
+  "invalid_stored_rate": 0.09803921568627451,
+  "completeness": 0.92,
+  "accuracy": 0.9916221033868092,
+  "exact_record_rate": 0.926,
+  "throughput_eps": 76386.93969047876,
+  "elapsed_s": 0.00667653400000745,
+  "outcomes": {
+   "stored": 510
+  },
+  "per_type": {
+   "category_variant": [
+    0,
+    8
+   ],
+   "missing_value": [
+    0,
+    4
+   ],
+   "type_string_num": [
+    0,
+    5
+   ],
+   "orphan_room": [
+    0,
+    6
+   ],
+   "energy_inconsistent": [
+    0,
+    3
+   ],
+   "duplicate_conflict": [
+    0,
+    7
+   ],
+   "ts_future": [
+    0,
+    4
+   ],
+   "duplicate_exact": [
+    0,
+    3
+   ],
+   "ts_string": [
+    0,
+    4
+   ],
+   "type_garbage": [
+    0,
+    3
+   ],
+   "out_of_range": [
+    0,
+    3
+   ]
+  },
+  "approach": "A_baseline",
+  "rate": 0.1,
+  "seed": 2
+ },
+ {
+  "events": 510,
+  "faulty": 50,
+  "stored_docs": 473,
+  "detection_rate": 0.74,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.02748414376321353,
+  "completeness": 0.92,
+  "accuracy": 0.9975014414760714,
+  "exact_record_rate": 0.92,
+  "throughput_eps": 31003.687858129684,
+  "elapsed_s": 0.016449656000077084,
+  "outcomes": {
+   "stored": 473,
+   "rejected": 37
+  },
+  "per_type": {
+   "category_variant": [
+    8,
+    8
+   ],
+   "missing_value": [
+    4,
+    4
+   ],
+   "type_string_num": [
+    5,
+    5
+   ],
+   "orphan_room": [
+    0,
+    6
+   ],
+   "energy_inconsistent": [
+    0,
+    3
+   ],
+   "duplicate_conflict": [
+    7,
+    7
+   ],
+   "ts_future": [
+    0,
+    4
+   ],
+   "duplicate_exact": [
+    3,
+    3
+   ],
+   "ts_string": [
+    4,
+    4
+   ],
+   "type_garbage": [
+    3,
+    3
+   ],
+   "out_of_range": [
+    3,
+    3
+   ]
+  },
+  "approach": "B_native",
+  "rate": 0.1,
+  "seed": 2
+ },
+ {
+  "events": 510,
+  "faulty": 50,
+  "stored_docs": 480,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.96,
+  "accuracy": 1.0,
+  "exact_record_rate": 0.96,
+  "throughput_eps": 19844.20277495104,
+  "elapsed_s": 0.02570020099994963,
+  "outcomes": {
+   "stored": 460,
+   "repaired": 20,
+   "quarantined": 27,
+   "dropped": 3
+  },
+  "per_type": {
+   "category_variant": [
+    8,
+    8
+   ],
+   "missing_value": [
+    4,
+    4
+   ],
+   "type_string_num": [
+    5,
+    5
+   ],
+   "orphan_room": [
+    6,
+    6
+   ],
+   "energy_inconsistent": [
+    3,
+    3
+   ],
+   "duplicate_conflict": [
+    7,
+    7
+   ],
+   "ts_future": [
+    4,
+    4
+   ],
+   "duplicate_exact": [
+    3,
+    3
+   ],
+   "ts_string": [
+    4,
+    4
+   ],
+   "type_garbage": [
+    3,
+    3
+   ],
+   "out_of_range": [
+    3,
+    3
+   ]
+  },
+  "approach": "C_strict",
+  "rate": 0.1,
+  "seed": 2
+ },
+ {
+  "events": 510,
+  "faulty": 50,
+  "stored_docs": 489,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.978,
+  "accuracy": 0.9983268265476855,
+  "exact_record_rate": 0.96,
+  "throughput_eps": 18934.409312735956,
+  "elapsed_s": 0.026935088999948675,
+  "outcomes": {
+   "stored": 460,
+   "repaired": 20,
+   "imputed": 9,
+   "quarantined": 18,
+   "dropped": 3
+  },
+  "per_type": {
+   "category_variant": [
+    8,
+    8
+   ],
+   "missing_value": [
+    4,
+    4
+   ],
+   "type_string_num": [
+    5,
+    5
+   ],
+   "orphan_room": [
+    6,
+    6
+   ],
+   "energy_inconsistent": [
+    3,
+    3
+   ],
+   "duplicate_conflict": [
+    7,
+    7
+   ],
+   "ts_future": [
+    4,
+    4
+   ],
+   "duplicate_exact": [
+    3,
+    3
+   ],
+   "ts_string": [
+    4,
+    4
+   ],
+   "type_garbage": [
+    3,
+    3
+   ],
+   "out_of_range": [
+    3,
+    3
+   ]
+  },
+  "approach": "C_impute",
+  "rate": 0.1,
+  "seed": 2
+ },
+ {
+  "events": 513,
+  "faulty": 50,
+  "stored_docs": 513,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 0.0,
+  "invalid_stored_rate": 0.09746588693957114,
+  "completeness": 0.926,
+  "accuracy": 0.9922027290448343,
+  "exact_record_rate": 0.938,
+  "throughput_eps": 83141.10666439032,
+  "elapsed_s": 0.006170233000034386,
+  "outcomes": {
+   "stored": 513
+  },
+  "per_type": {
+   "orphan_room": [
+    0,
+    1
+   ],
+   "energy_inconsistent": [
+    0,
+    5
+   ],
+   "type_string_num": [
+    0,
+    4
+   ],
+   "out_of_range": [
+    0,
+    4
+   ],
+   "ts_string": [
+    0,
+    5
+   ],
+   "category_variant": [
+    0,
+    9
+   ],
+   "ts_future": [
+    0,
+    4
+   ],
+   "duplicate_conflict": [
+    0,
+    7
+   ],
+   "duplicate_exact": [
+    0,
+    6
+   ],
+   "missing_value": [
+    0,
+    4
+   ],
+   "type_garbage": [
+    0,
+    1
+   ]
+  },
+  "approach": "A_baseline",
+  "rate": 0.1,
+  "seed": 3
+ },
+ {
+  "events": 513,
+  "faulty": 50,
+  "stored_docs": 473,
+  "detection_rate": 0.8,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.021141649048625793,
+  "completeness": 0.926,
+  "accuracy": 0.9980780319046704,
+  "exact_record_rate": 0.926,
+  "throughput_eps": 32717.03704315304,
+  "elapsed_s": 0.015679903999966882,
+  "outcomes": {
+   "stored": 473,
+   "rejected": 40
+  },
+  "per_type": {
+   "orphan_room": [
+    0,
+    1
+   ],
+   "energy_inconsistent": [
+    0,
+    5
+   ],
+   "type_string_num": [
+    4,
+    4
+   ],
+   "out_of_range": [
+    4,
+    4
+   ],
+   "ts_string": [
+    5,
+    5
+   ],
+   "category_variant": [
+    9,
+    9
+   ],
+   "ts_future": [
+    0,
+    4
+   ],
+   "duplicate_conflict": [
+    7,
+    7
+   ],
+   "duplicate_exact": [
+    6,
+    6
+   ],
+   "missing_value": [
+    4,
+    4
+   ],
+   "type_garbage": [
+    1,
+    1
+   ]
+  },
+  "approach": "B_native",
+  "rate": 0.1,
+  "seed": 3
+ },
+ {
+  "events": 513,
+  "faulty": 50,
+  "stored_docs": 486,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.972,
+  "accuracy": 1.0,
+  "exact_record_rate": 0.972,
+  "throughput_eps": 19514.42184246315,
+  "elapsed_s": 0.02628824999999324,
+  "outcomes": {
+   "stored": 463,
+   "quarantined": 21,
+   "repaired": 23,
+   "dropped": 6
+  },
+  "per_type": {
+   "orphan_room": [
+    1,
+    1
+   ],
+   "energy_inconsistent": [
+    5,
+    5
+   ],
+   "type_string_num": [
+    4,
+    4
+   ],
+   "out_of_range": [
+    4,
+    4
+   ],
+   "ts_string": [
+    5,
+    5
+   ],
+   "category_variant": [
+    9,
+    9
+   ],
+   "ts_future": [
+    4,
+    4
+   ],
+   "duplicate_conflict": [
+    7,
+    7
+   ],
+   "duplicate_exact": [
+    6,
+    6
+   ],
+   "missing_value": [
+    4,
+    4
+   ],
+   "type_garbage": [
+    1,
+    1
+   ]
+  },
+  "approach": "C_strict",
+  "rate": 0.1,
+  "seed": 3
+ },
+ {
+  "events": 513,
+  "faulty": 50,
+  "stored_docs": 492,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.984,
+  "accuracy": 0.9988913525498891,
+  "exact_record_rate": 0.972,
+  "throughput_eps": 19179.281530656346,
+  "elapsed_s": 0.026747612999997727,
+  "outcomes": {
+   "stored": 463,
+   "quarantined": 15,
+   "repaired": 23,
+   "imputed": 6,
+   "dropped": 6
+  },
+  "per_type": {
+   "orphan_room": [
+    1,
+    1
+   ],
+   "energy_inconsistent": [
+    5,
+    5
+   ],
+   "type_string_num": [
+    4,
+    4
+   ],
+   "out_of_range": [
+    4,
+    4
+   ],
+   "ts_string": [
+    5,
+    5
+   ],
+   "category_variant": [
+    9,
+    9
+   ],
+   "ts_future": [
+    4,
+    4
+   ],
+   "duplicate_conflict": [
+    7,
+    7
+   ],
+   "duplicate_exact": [
+    6,
+    6
+   ],
+   "missing_value": [
+    4,
+    4
+   ],
+   "type_garbage": [
+    1,
+    1
+   ]
+  },
+  "approach": "C_impute",
+  "rate": 0.1,
+  "seed": 3
+ },
+ {
+  "events": 511,
+  "faulty": 50,
+  "stored_docs": 511,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 0.0,
+  "invalid_stored_rate": 0.09784735812133072,
+  "completeness": 0.922,
+  "accuracy": 0.9921722113502935,
+  "exact_record_rate": 0.934,
+  "throughput_eps": 65771.92818050052,
+  "elapsed_s": 0.0077692720000186455,
+  "outcomes": {
+   "stored": 511
+  },
+  "per_type": {
+   "ts_future": [
+    0,
+    6
+   ],
+   "type_garbage": [
+    0,
+    4
+   ],
+   "orphan_room": [
+    0,
+    5
+   ],
+   "out_of_range": [
+    0,
+    2
+   ],
+   "category_variant": [
+    0,
+    2
+   ],
+   "energy_inconsistent": [
+    0,
+    5
+   ],
+   "type_string_num": [
+    0,
+    7
+   ],
+   "ts_string": [
+    0,
+    5
+   ],
+   "missing_value": [
+    0,
+    3
+   ],
+   "duplicate_exact": [
+    0,
+    6
+   ],
+   "duplicate_conflict": [
+    0,
+    5
+   ]
+  },
+  "approach": "A_baseline",
+  "rate": 0.1,
+  "seed": 4
+ },
+ {
+  "events": 511,
+  "faulty": 50,
+  "stored_docs": 477,
+  "detection_rate": 0.68,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.033542976939203356,
+  "completeness": 0.922,
+  "accuracy": 0.9969506384600724,
+  "exact_record_rate": 0.922,
+  "throughput_eps": 26008.511858074686,
+  "elapsed_s": 0.019647414000019126,
+  "outcomes": {
+   "stored": 477,
+   "rejected": 34
+  },
+  "per_type": {
+   "ts_future": [
+    0,
+    6
+   ],
+   "type_garbage": [
+    4,
+    4
+   ],
+   "orphan_room": [
+    0,
+    5
+   ],
+   "out_of_range": [
+    2,
+    2
+   ],
+   "category_variant": [
+    2,
+    2
+   ],
+   "energy_inconsistent": [
+    0,
+    5
+   ],
+   "type_string_num": [
+    7,
+    7
+   ],
+   "ts_string": [
+    5,
+    5
+   ],
+   "missing_value": [
+    3,
+    3
+   ],
+   "duplicate_exact": [
+    6,
+    6
+   ],
+   "duplicate_conflict": [
+    5,
+    5
+   ]
+  },
+  "approach": "B_native",
+  "rate": 0.1,
+  "seed": 4
+ },
+ {
+  "events": 511,
+  "faulty": 50,
+  "stored_docs": 480,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.96,
+  "accuracy": 1.0,
+  "exact_record_rate": 0.96,
+  "throughput_eps": 20373.2815774834,
+  "elapsed_s": 0.025081870000008166,
+  "outcomes": {
+   "stored": 461,
+   "quarantined": 25,
+   "repaired": 19,
+   "dropped": 6
+  },
+  "per_type": {
+   "ts_future": [
+    6,
+    6
+   ],
+   "type_garbage": [
+    4,
+    4
+   ],
+   "orphan_room": [
+    5,
+    5
+   ],
+   "out_of_range": [
+    2,
+    2
+   ],
+   "category_variant": [
+    2,
+    2
+   ],
+   "energy_inconsistent": [
+    5,
+    5
+   ],
+   "type_string_num": [
+    7,
+    7
+   ],
+   "ts_string": [
+    5,
+    5
+   ],
+   "missing_value": [
+    3,
+    3
+   ],
+   "duplicate_exact": [
+    6,
+    6
+   ],
+   "duplicate_conflict": [
+    5,
+    5
+   ]
+  },
+  "approach": "C_strict",
+  "rate": 0.1,
+  "seed": 4
+ },
+ {
+  "events": 511,
+  "faulty": 50,
+  "stored_docs": 488,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.976,
+  "accuracy": 0.9985096870342772,
+  "exact_record_rate": 0.96,
+  "throughput_eps": 22467.636820083688,
+  "elapsed_s": 0.02274382500002048,
+  "outcomes": {
+   "stored": 461,
+   "quarantined": 17,
+   "imputed": 8,
+   "repaired": 19,
+   "dropped": 6
+  },
+  "per_type": {
+   "ts_future": [
+    6,
+    6
+   ],
+   "type_garbage": [
+    4,
+    4
+   ],
+   "orphan_room": [
+    5,
+    5
+   ],
+   "out_of_range": [
+    2,
+    2
+   ],
+   "category_variant": [
+    2,
+    2
+   ],
+   "energy_inconsistent": [
+    5,
+    5
+   ],
+   "type_string_num": [
+    7,
+    7
+   ],
+   "ts_string": [
+    5,
+    5
+   ],
+   "missing_value": [
+    3,
+    3
+   ],
+   "duplicate_exact": [
+    6,
+    6
+   ],
+   "duplicate_conflict": [
+    5,
+    5
+   ]
+  },
+  "approach": "C_impute",
+  "rate": 0.1,
+  "seed": 4
+ },
+ {
+  "events": 503,
+  "faulty": 50,
+  "stored_docs": 503,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 0.0,
+  "invalid_stored_rate": 0.09940357852882704,
+  "completeness": 0.906,
+  "accuracy": 0.9911440448219773,
+  "exact_record_rate": 0.908,
+  "throughput_eps": 83002.04023326826,
+  "elapsed_s": 0.006060091999984252,
+  "outcomes": {
+   "stored": 503
+  },
+  "per_type": {
+   "missing_value": [
+    0,
+    8
+   ],
+   "type_string_num": [
+    0,
+    6
+   ],
+   "ts_string": [
+    0,
+    8
+   ],
+   "ts_future": [
+    0,
+    8
+   ],
+   "type_garbage": [
+    0,
+    4
+   ],
+   "out_of_range": [
+    0,
+    3
+   ],
+   "duplicate_conflict": [
+    0,
+    2
+   ],
+   "orphan_room": [
+    0,
+    5
+   ],
+   "energy_inconsistent": [
+    0,
+    2
+   ],
+   "category_variant": [
+    0,
+    3
+   ],
+   "duplicate_exact": [
+    0,
+    1
+   ]
+  },
+  "approach": "A_baseline",
+  "rate": 0.1,
+  "seed": 5
+ },
+ {
+  "events": 503,
+  "faulty": 50,
+  "stored_docs": 468,
+  "detection_rate": 0.7,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.03205128205128205,
+  "completeness": 0.906,
+  "accuracy": 0.997086247086247,
+  "exact_record_rate": 0.906,
+  "throughput_eps": 33313.50859448439,
+  "elapsed_s": 0.015098980000061601,
+  "outcomes": {
+   "rejected": 35,
+   "stored": 468
+  },
+  "per_type": {
+   "missing_value": [
+    8,
+    8
+   ],
+   "type_string_num": [
+    6,
+    6
+   ],
+   "ts_string": [
+    8,
+    8
+   ],
+   "ts_future": [
+    0,
+    8
+   ],
+   "type_garbage": [
+    4,
+    4
+   ],
+   "out_of_range": [
+    3,
+    3
+   ],
+   "duplicate_conflict": [
+    2,
+    2
+   ],
+   "orphan_room": [
+    0,
+    5
+   ],
+   "energy_inconsistent": [
+    0,
+    2
+   ],
+   "category_variant": [
+    3,
+    3
+   ],
+   "duplicate_exact": [
+    1,
+    1
+   ]
+  },
+  "approach": "B_native",
+  "rate": 0.1,
+  "seed": 5
+ },
+ {
+  "events": 503,
+  "faulty": 50,
+  "stored_docs": 472,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.944,
+  "accuracy": 1.0,
+  "exact_record_rate": 0.944,
+  "throughput_eps": 21811.900243219126,
+  "elapsed_s": 0.023060805999989498,
+  "outcomes": {
+   "quarantined": 30,
+   "stored": 453,
+   "repaired": 19,
+   "dropped": 1
+  },
+  "per_type": {
+   "missing_value": [
+    8,
+    8
+   ],
+   "type_string_num": [
+    6,
+    6
+   ],
+   "ts_string": [
+    8,
+    8
+   ],
+   "ts_future": [
+    8,
+    8
+   ],
+   "type_garbage": [
+    4,
+    4
+   ],
+   "out_of_range": [
+    3,
+    3
+   ],
+   "duplicate_conflict": [
+    2,
+    2
+   ],
+   "orphan_room": [
+    5,
+    5
+   ],
+   "energy_inconsistent": [
+    2,
+    2
+   ],
+   "category_variant": [
+    3,
+    3
+   ],
+   "duplicate_exact": [
+    1,
+    1
+   ]
+  },
+  "approach": "C_strict",
+  "rate": 0.1,
+  "seed": 5
+ },
+ {
+  "events": 503,
+  "faulty": 50,
+  "stored_docs": 483,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.966,
+  "accuracy": 0.9979296066252588,
+  "exact_record_rate": 0.944,
+  "throughput_eps": 22373.490145248237,
+  "elapsed_s": 0.022481964000007792,
+  "outcomes": {
+   "quarantined": 19,
+   "stored": 453,
+   "repaired": 19,
+   "imputed": 11,
+   "dropped": 1
+  },
+  "per_type": {
+   "missing_value": [
+    8,
+    8
+   ],
+   "type_string_num": [
+    6,
+    6
+   ],
+   "ts_string": [
+    8,
+    8
+   ],
+   "ts_future": [
+    8,
+    8
+   ],
+   "type_garbage": [
+    4,
+    4
+   ],
+   "out_of_range": [
+    3,
+    3
+   ],
+   "duplicate_conflict": [
+    2,
+    2
+   ],
+   "orphan_room": [
+    5,
+    5
+   ],
+   "energy_inconsistent": [
+    2,
+    2
+   ],
+   "category_variant": [
+    3,
+    3
+   ],
+   "duplicate_exact": [
+    1,
+    1
+   ]
+  },
+  "approach": "C_impute",
+  "rate": 0.1,
+  "seed": 5
+ },
+ {
+  "events": 521,
+  "faulty": 100,
+  "stored_docs": 521,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 0.0,
+  "invalid_stored_rate": 0.19193857965451055,
+  "completeness": 0.842,
+  "accuracy": 0.9846449136276392,
+  "exact_record_rate": 0.866,
+  "throughput_eps": 88604.88462916993,
+  "elapsed_s": 0.0058800369999971736,
+  "outcomes": {
+   "stored": 521
+  },
+  "per_type": {
+   "category_variant": [
+    0,
+    11
+   ],
+   "out_of_range": [
+    0,
+    8
+   ],
+   "orphan_room": [
+    0,
+    9
+   ],
+   "missing_value": [
+    0,
+    11
+   ],
+   "type_garbage": [
+    0,
+    7
+   ],
+   "ts_future": [
+    0,
+    11
+   ],
+   "duplicate_conflict": [
+    0,
+    9
+   ],
+   "ts_string": [
+    0,
+    8
+   ],
+   "energy_inconsistent": [
+    0,
+    8
+   ],
+   "duplicate_exact": [
+    0,
+    12
+   ],
+   "type_string_num": [
+    0,
+    6
+   ]
+  },
+  "approach": "A_baseline",
+  "rate": 0.2,
+  "seed": 1
+ },
+ {
+  "events": 521,
+  "faulty": 100,
+  "stored_docs": 448,
+  "detection_rate": 0.73,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.060267857142857144,
+  "completeness": 0.842,
+  "accuracy": 0.9945211038961039,
+  "exact_record_rate": 0.842,
+  "throughput_eps": 29077.12011266202,
+  "elapsed_s": 0.01791786800004047,
+  "outcomes": {
+   "stored": 448,
+   "rejected": 73
+  },
+  "per_type": {
+   "category_variant": [
+    11,
+    11
+   ],
+   "out_of_range": [
+    8,
+    8
+   ],
+   "orphan_room": [
+    0,
+    9
+   ],
+   "missing_value": [
+    11,
+    11
+   ],
+   "type_garbage": [
+    7,
+    7
+   ],
+   "ts_future": [
+    0,
+    11
+   ],
+   "duplicate_conflict": [
+    9,
+    9
+   ],
+   "ts_string": [
+    8,
+    8
+   ],
+   "energy_inconsistent": [
+    1,
+    8
+   ],
+   "duplicate_exact": [
+    12,
+    12
+   ],
+   "type_string_num": [
+    6,
+    6
+   ]
+  },
+  "approach": "B_native",
+  "rate": 0.2,
+  "seed": 1
+ },
+ {
+  "events": 521,
+  "faulty": 100,
+  "stored_docs": 454,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.908,
+  "accuracy": 1.0,
+  "exact_record_rate": 0.908,
+  "throughput_eps": 22495.26940890212,
+  "elapsed_s": 0.023160425000014584,
+  "outcomes": {
+   "stored": 421,
+   "repaired": 33,
+   "quarantined": 55,
+   "dropped": 12
+  },
+  "per_type": {
+   "category_variant": [
+    11,
+    11
+   ],
+   "out_of_range": [
+    8,
+    8
+   ],
+   "orphan_room": [
+    9,
+    9
+   ],
+   "missing_value": [
+    11,
+    11
+   ],
+   "type_garbage": [
+    7,
+    7
+   ],
+   "ts_future": [
+    11,
+    11
+   ],
+   "duplicate_conflict": [
+    9,
+    9
+   ],
+   "ts_string": [
+    8,
+    8
+   ],
+   "energy_inconsistent": [
+    8,
+    8
+   ],
+   "duplicate_exact": [
+    12,
+    12
+   ],
+   "type_string_num": [
+    6,
+    6
+   ]
+  },
+  "approach": "C_strict",
+  "rate": 0.2,
+  "seed": 1
+ },
+ {
+  "events": 521,
+  "faulty": 100,
+  "stored_docs": 474,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.948,
+  "accuracy": 0.9963559647103951,
+  "exact_record_rate": 0.91,
+  "throughput_eps": 18523.019900712832,
+  "elapsed_s": 0.028127163000021937,
+  "outcomes": {
+   "stored": 421,
+   "repaired": 33,
+   "quarantined": 35,
+   "imputed": 20,
+   "dropped": 12
+  },
+  "per_type": {
+   "category_variant": [
+    11,
+    11
+   ],
+   "out_of_range": [
+    8,
+    8
+   ],
+   "orphan_room": [
+    9,
+    9
+   ],
+   "missing_value": [
+    11,
+    11
+   ],
+   "type_garbage": [
+    7,
+    7
+   ],
+   "ts_future": [
+    11,
+    11
+   ],
+   "duplicate_conflict": [
+    9,
+    9
+   ],
+   "ts_string": [
+    8,
+    8
+   ],
+   "energy_inconsistent": [
+    8,
+    8
+   ],
+   "duplicate_exact": [
+    12,
+    12
+   ],
+   "type_string_num": [
+    6,
+    6
+   ]
+  },
+  "approach": "C_impute",
+  "rate": 0.2,
+  "seed": 1
+ },
+ {
+  "events": 516,
+  "faulty": 100,
+  "stored_docs": 516,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 0.0,
+  "invalid_stored_rate": 0.1937984496124031,
+  "completeness": 0.832,
+  "accuracy": 0.983615221987315,
+  "exact_record_rate": 0.846,
+  "throughput_eps": 83250.1504069467,
+  "elapsed_s": 0.006198186999995414,
+  "outcomes": {
+   "stored": 516
+  },
+  "per_type": {
+   "orphan_room": [
+    0,
+    11
+   ],
+   "type_garbage": [
+    0,
+    9
+   ],
+   "type_string_num": [
+    0,
+    6
+   ],
+   "ts_string": [
+    0,
+    15
+   ],
+   "category_variant": [
+    0,
+    5
+   ],
+   "ts_future": [
+    0,
+    6
+   ],
+   "out_of_range": [
+    0,
+    13
+   ],
+   "duplicate_exact": [
+    0,
+    7
+   ],
+   "energy_inconsistent": [
+    0,
+    7
+   ],
+   "missing_value": [
+    0,
+    12
+   ],
+   "duplicate_conflict": [
+    0,
+    9
+   ]
+  },
+  "approach": "A_baseline",
+  "rate": 0.2,
+  "seed": 2
+ },
+ {
+  "events": 516,
+  "faulty": 100,
+  "stored_docs": 440,
+  "detection_rate": 0.76,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.05454545454545454,
+  "completeness": 0.832,
+  "accuracy": 0.9950413223140496,
+  "exact_record_rate": 0.832,
+  "throughput_eps": 28814.97574594474,
+  "elapsed_s": 0.01790735500003393,
+  "outcomes": {
+   "stored": 440,
+   "rejected": 76
+  },
+  "per_type": {
+   "orphan_room": [
+    0,
+    11
+   ],
+   "type_garbage": [
+    9,
+    9
+   ],
+   "type_string_num": [
+    6,
+    6
+   ],
+   "ts_string": [
+    15,
+    15
+   ],
+   "category_variant": [
+    5,
+    5
+   ],
+   "ts_future": [
+    0,
+    6
+   ],
+   "out_of_range": [
+    13,
+    13
+   ],
+   "duplicate_exact": [
+    7,
+    7
+   ],
+   "energy_inconsistent": [
+    0,
+    7
+   ],
+   "missing_value": [
+    12,
+    12
+   ],
+   "duplicate_conflict": [
+    9,
+    9
+   ]
+  },
+  "approach": "B_native",
+  "rate": 0.2,
+  "seed": 2
+ },
+ {
+  "events": 516,
+  "faulty": 100,
+  "stored_docs": 449,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.898,
+  "accuracy": 1.0,
+  "exact_record_rate": 0.898,
+  "throughput_eps": 22497.613552517294,
+  "elapsed_s": 0.022935766000045987,
+  "outcomes": {
+   "stored": 416,
+   "quarantined": 60,
+   "repaired": 33,
+   "dropped": 7
+  },
+  "per_type": {
+   "orphan_room": [
+    11,
+    11
+   ],
+   "type_garbage": [
+    9,
+    9
+   ],
+   "type_string_num": [
+    6,
+    6
+   ],
+   "ts_string": [
+    15,
+    15
+   ],
+   "category_variant": [
+    5,
+    5
+   ],
+   "ts_future": [
+    6,
+    6
+   ],
+   "out_of_range": [
+    13,
+    13
+   ],
+   "duplicate_exact": [
+    7,
+    7
+   ],
+   "energy_inconsistent": [
+    7,
+    7
+   ],
+   "missing_value": [
+    12,
+    12
+   ],
+   "duplicate_conflict": [
+    9,
+    9
+   ]
+  },
+  "approach": "C_strict",
+  "rate": 0.2,
+  "seed": 2
+ },
+ {
+  "events": 516,
+  "faulty": 100,
+  "stored_docs": 474,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.948,
+  "accuracy": 0.995205216724204,
+  "exact_record_rate": 0.898,
+  "throughput_eps": 22638.484678153352,
+  "elapsed_s": 0.0227930449999576,
+  "outcomes": {
+   "stored": 416,
+   "quarantined": 35,
+   "imputed": 25,
+   "repaired": 33,
+   "dropped": 7
+  },
+  "per_type": {
+   "orphan_room": [
+    11,
+    11
+   ],
+   "type_garbage": [
+    9,
+    9
+   ],
+   "type_string_num": [
+    6,
+    6
+   ],
+   "ts_string": [
+    15,
+    15
+   ],
+   "category_variant": [
+    5,
+    5
+   ],
+   "ts_future": [
+    6,
+    6
+   ],
+   "out_of_range": [
+    13,
+    13
+   ],
+   "duplicate_exact": [
+    7,
+    7
+   ],
+   "energy_inconsistent": [
+    7,
+    7
+   ],
+   "missing_value": [
+    12,
+    12
+   ],
+   "duplicate_conflict": [
+    9,
+    9
+   ]
+  },
+  "approach": "C_impute",
+  "rate": 0.2,
+  "seed": 2
+ },
+ {
+  "events": 527,
+  "faulty": 100,
+  "stored_docs": 527,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 0.0,
+  "invalid_stored_rate": 0.18975332068311196,
+  "completeness": 0.854,
+  "accuracy": 0.9849922373641539,
+  "exact_record_rate": 0.88,
+  "throughput_eps": 73182.88764753721,
+  "elapsed_s": 0.007201136999924529,
+  "outcomes": {
+   "stored": 527
+  },
+  "per_type": {
+   "ts_string": [
+    0,
+    10
+   ],
+   "out_of_range": [
+    0,
+    8
+   ],
+   "ts_future": [
+    0,
+    7
+   ],
+   "energy_inconsistent": [
+    0,
+    11
+   ],
+   "category_variant": [
+    0,
+    11
+   ],
+   "missing_value": [
+    0,
+    8
+   ],
+   "type_string_num": [
+    0,
+    7
+   ],
+   "duplicate_conflict": [
+    0,
+    14
+   ],
+   "duplicate_exact": [
+    0,
+    13
+   ],
+   "type_garbage": [
+    0,
+    6
+   ],
+   "orphan_room": [
+    0,
+    5
+   ]
+  },
+  "approach": "A_baseline",
+  "rate": 0.2,
+  "seed": 3
+ },
+ {
+  "events": 527,
+  "faulty": 100,
+  "stored_docs": 450,
+  "detection_rate": 0.77,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.051111111111111114,
+  "completeness": 0.854,
+  "accuracy": 0.9953535353535353,
+  "exact_record_rate": 0.854,
+  "throughput_eps": 24939.52165988693,
+  "elapsed_s": 0.02113111900007425,
+  "outcomes": {
+   "stored": 450,
+   "rejected": 77
+  },
+  "per_type": {
+   "ts_string": [
+    10,
+    10
+   ],
+   "out_of_range": [
+    8,
+    8
+   ],
+   "ts_future": [
+    0,
+    7
+   ],
+   "energy_inconsistent": [
+    0,
+    11
+   ],
+   "category_variant": [
+    11,
+    11
+   ],
+   "missing_value": [
+    8,
+    8
+   ],
+   "type_string_num": [
+    7,
+    7
+   ],
+   "duplicate_conflict": [
+    14,
+    14
+   ],
+   "duplicate_exact": [
+    13,
+    13
+   ],
+   "type_garbage": [
+    6,
+    6
+   ],
+   "orphan_room": [
+    0,
+    5
+   ]
+  },
+  "approach": "B_native",
+  "rate": 0.2,
+  "seed": 3
+ },
+ {
+  "events": 527,
+  "faulty": 100,
+  "stored_docs": 466,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.932,
+  "accuracy": 1.0,
+  "exact_record_rate": 0.932,
+  "throughput_eps": 21725.271858577573,
+  "elapsed_s": 0.024257464000015716,
+  "outcomes": {
+   "stored": 427,
+   "repaired": 39,
+   "quarantined": 48,
+   "dropped": 13
+  },
+  "per_type": {
+   "ts_string": [
+    10,
+    10
+   ],
+   "out_of_range": [
+    8,
+    8
+   ],
+   "ts_future": [
+    7,
+    7
+   ],
+   "energy_inconsistent": [
+    11,
+    11
+   ],
+   "category_variant": [
+    11,
+    11
+   ],
+   "missing_value": [
+    8,
+    8
+   ],
+   "type_string_num": [
+    7,
+    7
+   ],
+   "duplicate_conflict": [
+    14,
+    14
+   ],
+   "duplicate_exact": [
+    13,
+    13
+   ],
+   "type_garbage": [
+    6,
+    6
+   ],
+   "orphan_room": [
+    5,
+    5
+   ]
+  },
+  "approach": "C_strict",
+  "rate": 0.2,
+  "seed": 3
+ },
+ {
+  "events": 527,
+  "faulty": 100,
+  "stored_docs": 483,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.966,
+  "accuracy": 0.9968003011481272,
+  "exact_record_rate": 0.932,
+  "throughput_eps": 22141.707262653235,
+  "elapsed_s": 0.023801235999940218,
+  "outcomes": {
+   "stored": 427,
+   "repaired": 39,
+   "imputed": 17,
+   "quarantined": 31,
+   "dropped": 13
+  },
+  "per_type": {
+   "ts_string": [
+    10,
+    10
+   ],
+   "out_of_range": [
+    8,
+    8
+   ],
+   "ts_future": [
+    7,
+    7
+   ],
+   "energy_inconsistent": [
+    11,
+    11
+   ],
+   "category_variant": [
+    11,
+    11
+   ],
+   "missing_value": [
+    8,
+    8
+   ],
+   "type_string_num": [
+    7,
+    7
+   ],
+   "duplicate_conflict": [
+    14,
+    14
+   ],
+   "duplicate_exact": [
+    13,
+    13
+   ],
+   "type_garbage": [
+    6,
+    6
+   ],
+   "orphan_room": [
+    5,
+    5
+   ]
+  },
+  "approach": "C_impute",
+  "rate": 0.2,
+  "seed": 3
+ },
+ {
+  "events": 519,
+  "faulty": 100,
+  "stored_docs": 519,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 0.0,
+  "invalid_stored_rate": 0.1926782273603083,
+  "completeness": 0.838,
+  "accuracy": 0.9842354177614293,
+  "exact_record_rate": 0.858,
+  "throughput_eps": 81867.77140375973,
+  "elapsed_s": 0.006339490999948794,
+  "outcomes": {
+   "stored": 519
+  },
+  "per_type": {
+   "type_garbage": [
+    0,
+    13
+   ],
+   "orphan_room": [
+    0,
+    8
+   ],
+   "type_string_num": [
+    0,
+    12
+   ],
+   "energy_inconsistent": [
+    0,
+    11
+   ],
+   "ts_future": [
+    0,
+    8
+   ],
+   "out_of_range": [
+    0,
+    8
+   ],
+   "missing_value": [
+    0,
+    9
+   ],
+   "ts_string": [
+    0,
+    8
+   ],
+   "duplicate_conflict": [
+    0,
+    9
+   ],
+   "duplicate_exact": [
+    0,
+    10
+   ],
+   "category_variant": [
+    0,
+    4
+   ]
+  },
+  "approach": "A_baseline",
+  "rate": 0.2,
+  "seed": 4
+ },
+ {
+  "events": 519,
+  "faulty": 100,
+  "stored_docs": 446,
+  "detection_rate": 0.73,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.06053811659192825,
+  "completeness": 0.838,
+  "accuracy": 0.9944965348552792,
+  "exact_record_rate": 0.838,
+  "throughput_eps": 29895.584917463686,
+  "elapsed_s": 0.017360423000013725,
+  "outcomes": {
+   "stored": 446,
+   "rejected": 73
+  },
+  "per_type": {
+   "type_garbage": [
+    13,
+    13
+   ],
+   "orphan_room": [
+    0,
+    8
+   ],
+   "type_string_num": [
+    12,
+    12
+   ],
+   "energy_inconsistent": [
+    0,
+    11
+   ],
+   "ts_future": [
+    0,
+    8
+   ],
+   "out_of_range": [
+    8,
+    8
+   ],
+   "missing_value": [
+    9,
+    9
+   ],
+   "ts_string": [
+    8,
+    8
+   ],
+   "duplicate_conflict": [
+    9,
+    9
+   ],
+   "duplicate_exact": [
+    10,
+    10
+   ],
+   "category_variant": [
+    4,
+    4
+   ]
+  },
+  "approach": "B_native",
+  "rate": 0.2,
+  "seed": 4
+ },
+ {
+  "events": 519,
+  "faulty": 100,
+  "stored_docs": 454,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.908,
+  "accuracy": 1.0,
+  "exact_record_rate": 0.908,
+  "throughput_eps": 22069.711115964972,
+  "elapsed_s": 0.023516393000022617,
+  "outcomes": {
+   "stored": 419,
+   "quarantined": 55,
+   "repaired": 35,
+   "dropped": 10
+  },
+  "per_type": {
+   "type_garbage": [
+    13,
+    13
+   ],
+   "orphan_room": [
+    8,
+    8
+   ],
+   "type_string_num": [
+    12,
+    12
+   ],
+   "energy_inconsistent": [
+    11,
+    11
+   ],
+   "ts_future": [
+    8,
+    8
+   ],
+   "out_of_range": [
+    8,
+    8
+   ],
+   "missing_value": [
+    9,
+    9
+   ],
+   "ts_string": [
+    8,
+    8
+   ],
+   "duplicate_conflict": [
+    9,
+    9
+   ],
+   "duplicate_exact": [
+    10,
+    10
+   ],
+   "category_variant": [
+    4,
+    4
+   ]
+  },
+  "approach": "C_strict",
+  "rate": 0.2,
+  "seed": 4
+ },
+ {
+  "events": 519,
+  "faulty": 100,
+  "stored_docs": 479,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.958,
+  "accuracy": 0.9952552666540141,
+  "exact_record_rate": 0.908,
+  "throughput_eps": 20901.942583914486,
+  "elapsed_s": 0.024830227999927956,
+  "outcomes": {
+   "stored": 419,
+   "imputed": 25,
+   "quarantined": 30,
+   "repaired": 35,
+   "dropped": 10
+  },
+  "per_type": {
+   "type_garbage": [
+    13,
+    13
+   ],
+   "orphan_room": [
+    8,
+    8
+   ],
+   "type_string_num": [
+    12,
+    12
+   ],
+   "energy_inconsistent": [
+    11,
+    11
+   ],
+   "ts_future": [
+    8,
+    8
+   ],
+   "out_of_range": [
+    8,
+    8
+   ],
+   "missing_value": [
+    9,
+    9
+   ],
+   "ts_string": [
+    8,
+    8
+   ],
+   "duplicate_conflict": [
+    9,
+    9
+   ],
+   "duplicate_exact": [
+    10,
+    10
+   ],
+   "category_variant": [
+    4,
+    4
+   ]
+  },
+  "approach": "C_impute",
+  "rate": 0.2,
+  "seed": 4
+ },
+ {
+  "events": 512,
+  "faulty": 100,
+  "stored_docs": 512,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 0.0,
+  "invalid_stored_rate": 0.1953125,
+  "completeness": 0.824,
+  "accuracy": 0.9831321022727273,
+  "exact_record_rate": 0.834,
+  "throughput_eps": 65234.53919160186,
+  "elapsed_s": 0.00784860299995671,
+  "outcomes": {
+   "stored": 512
+  },
+  "per_type": {
+   "missing_value": [
+    0,
+    10
+   ],
+   "ts_future": [
+    0,
+    16
+   ],
+   "energy_inconsistent": [
+    0,
+    8
+   ],
+   "type_string_num": [
+    0,
+    14
+   ],
+   "type_garbage": [
+    0,
+    5
+   ],
+   "orphan_room": [
+    0,
+    13
+   ],
+   "category_variant": [
+    0,
+    7
+   ],
+   "ts_string": [
+    0,
+    12
+   ],
+   "out_of_range": [
+    0,
+    3
+   ],
+   "duplicate_conflict": [
+    0,
+    7
+   ],
+   "duplicate_exact": [
+    0,
+    5
+   ]
+  },
+  "approach": "A_baseline",
+  "rate": 0.2,
+  "seed": 5
+ },
+ {
+  "events": 512,
+  "faulty": 100,
+  "stored_docs": 449,
+  "detection_rate": 0.63,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.08240534521158129,
+  "completeness": 0.824,
+  "accuracy": 0.9925086049807653,
+  "exact_record_rate": 0.824,
+  "throughput_eps": 21901.42808860398,
+  "elapsed_s": 0.023377471000003425,
+  "outcomes": {
+   "rejected": 63,
+   "stored": 449
+  },
+  "per_type": {
+   "missing_value": [
+    10,
+    10
+   ],
+   "ts_future": [
+    0,
+    16
+   ],
+   "energy_inconsistent": [
+    0,
+    8
+   ],
+   "type_string_num": [
+    14,
+    14
+   ],
+   "type_garbage": [
+    5,
+    5
+   ],
+   "orphan_room": [
+    0,
+    13
+   ],
+   "category_variant": [
+    7,
+    7
+   ],
+   "ts_string": [
+    12,
+    12
+   ],
+   "out_of_range": [
+    3,
+    3
+   ],
+   "duplicate_conflict": [
+    7,
+    7
+   ],
+   "duplicate_exact": [
+    5,
+    5
+   ]
+  },
+  "approach": "B_native",
+  "rate": 0.2,
+  "seed": 5
+ },
+ {
+  "events": 512,
+  "faulty": 100,
+  "stored_docs": 453,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.906,
+  "accuracy": 1.0,
+  "exact_record_rate": 0.906,
+  "throughput_eps": 16774.584250767737,
+  "elapsed_s": 0.03052236600001379,
+  "outcomes": {
+   "quarantined": 54,
+   "stored": 412,
+   "repaired": 41,
+   "dropped": 5
+  },
+  "per_type": {
+   "missing_value": [
+    10,
+    10
+   ],
+   "ts_future": [
+    16,
+    16
+   ],
+   "energy_inconsistent": [
+    8,
+    8
+   ],
+   "type_string_num": [
+    14,
+    14
+   ],
+   "type_garbage": [
+    5,
+    5
+   ],
+   "orphan_room": [
+    13,
+    13
+   ],
+   "category_variant": [
+    7,
+    7
+   ],
+   "ts_string": [
+    12,
+    12
+   ],
+   "out_of_range": [
+    3,
+    3
+   ],
+   "duplicate_conflict": [
+    7,
+    7
+   ],
+   "duplicate_exact": [
+    5,
+    5
+   ]
+  },
+  "approach": "C_strict",
+  "rate": 0.2,
+  "seed": 5
+ },
+ {
+  "events": 512,
+  "faulty": 100,
+  "stored_docs": 463,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.926,
+  "accuracy": 0.9980365207147065,
+  "exact_record_rate": 0.906,
+  "throughput_eps": 17540.590021539403,
+  "elapsed_s": 0.0291894400000956,
+  "outcomes": {
+   "quarantined": 44,
+   "stored": 412,
+   "repaired": 41,
+   "imputed": 10,
+   "dropped": 5
+  },
+  "per_type": {
+   "missing_value": [
+    10,
+    10
+   ],
+   "ts_future": [
+    16,
+    16
+   ],
+   "energy_inconsistent": [
+    8,
+    8
+   ],
+   "type_string_num": [
+    14,
+    14
+   ],
+   "type_garbage": [
+    5,
+    5
+   ],
+   "orphan_room": [
+    13,
+    13
+   ],
+   "category_variant": [
+    7,
+    7
+   ],
+   "ts_string": [
+    12,
+    12
+   ],
+   "out_of_range": [
+    3,
+    3
+   ],
+   "duplicate_conflict": [
+    7,
+    7
+   ],
+   "duplicate_exact": [
+    5,
+    5
+   ]
+  },
+  "approach": "C_impute",
+  "rate": 0.2,
+  "seed": 5
+ },
+ {
+  "events": 524,
+  "faulty": 150,
+  "stored_docs": 524,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 0.0,
+  "invalid_stored_rate": 0.2862595419847328,
+  "completeness": 0.748,
+  "accuracy": 0.9762317834836919,
+  "exact_record_rate": 0.774,
+  "throughput_eps": 60953.210500506946,
+  "elapsed_s": 0.008596758000066984,
+  "outcomes": {
+   "stored": 524
+  },
+  "per_type": {
+   "category_variant": [
+    0,
+    13
+   ],
+   "energy_inconsistent": [
+    0,
+    11
+   ],
+   "orphan_room": [
+    0,
+    13
+   ],
+   "ts_future": [
+    0,
+    17
+   ],
+   "type_garbage": [
+    0,
+    13
+   ],
+   "missing_value": [
+    0,
+    13
+   ],
+   "ts_string": [
+    0,
+    17
+   ],
+   "out_of_range": [
+    0,
+    17
+   ],
+   "duplicate_exact": [
+    0,
+    13
+   ],
+   "type_string_num": [
+    0,
+    12
+   ],
+   "duplicate_conflict": [
+    0,
+    11
+   ]
+  },
+  "approach": "A_baseline",
+  "rate": 0.3,
+  "seed": 1
+ },
+ {
+  "events": 524,
+  "faulty": 150,
+  "stored_docs": 414,
+  "detection_rate": 0.7333333333333333,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0966183574879227,
+  "completeness": 0.748,
+  "accuracy": 0.9912165129556434,
+  "exact_record_rate": 0.748,
+  "throughput_eps": 22797.502403095332,
+  "elapsed_s": 0.022984973999996328,
+  "outcomes": {
+   "stored": 414,
+   "rejected": 110
+  },
+  "per_type": {
+   "category_variant": [
+    13,
+    13
+   ],
+   "energy_inconsistent": [
+    1,
+    11
+   ],
+   "orphan_room": [
+    0,
+    13
+   ],
+   "ts_future": [
+    0,
+    17
+   ],
+   "type_garbage": [
+    13,
+    13
+   ],
+   "missing_value": [
+    13,
+    13
+   ],
+   "ts_string": [
+    17,
+    17
+   ],
+   "out_of_range": [
+    17,
+    17
+   ],
+   "duplicate_exact": [
+    13,
+    13
+   ],
+   "type_string_num": [
+    12,
+    12
+   ],
+   "duplicate_conflict": [
+    11,
+    11
+   ]
+  },
+  "approach": "B_native",
+  "rate": 0.3,
+  "seed": 1
+ },
+ {
+  "events": 524,
+  "faulty": 150,
+  "stored_docs": 427,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.854,
+  "accuracy": 1.0,
+  "exact_record_rate": 0.854,
+  "throughput_eps": 18947.42155609642,
+  "elapsed_s": 0.027655477999928735,
+  "outcomes": {
+   "stored": 374,
+   "repaired": 53,
+   "quarantined": 84,
+   "dropped": 13
+  },
+  "per_type": {
+   "category_variant": [
+    13,
+    13
+   ],
+   "energy_inconsistent": [
+    11,
+    11
+   ],
+   "orphan_room": [
+    13,
+    13
+   ],
+   "ts_future": [
+    17,
+    17
+   ],
+   "type_garbage": [
+    13,
+    13
+   ],
+   "missing_value": [
+    13,
+    13
+   ],
+   "ts_string": [
+    17,
+    17
+   ],
+   "out_of_range": [
+    17,
+    17
+   ],
+   "duplicate_exact": [
+    13,
+    13
+   ],
+   "type_string_num": [
+    12,
+    12
+   ],
+   "duplicate_conflict": [
+    11,
+    11
+   ]
+  },
+  "approach": "C_strict",
+  "rate": 0.3,
+  "seed": 1
+ },
+ {
+  "events": 524,
+  "faulty": 150,
+  "stored_docs": 460,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.92,
+  "accuracy": 0.9934782608695653,
+  "exact_record_rate": 0.854,
+  "throughput_eps": 19226.177894207223,
+  "elapsed_s": 0.027254506999952355,
+  "outcomes": {
+   "stored": 374,
+   "repaired": 53,
+   "quarantined": 51,
+   "imputed": 33,
+   "dropped": 13
+  },
+  "per_type": {
+   "category_variant": [
+    13,
+    13
+   ],
+   "energy_inconsistent": [
+    11,
+    11
+   ],
+   "orphan_room": [
+    13,
+    13
+   ],
+   "ts_future": [
+    17,
+    17
+   ],
+   "type_garbage": [
+    13,
+    13
+   ],
+   "missing_value": [
+    13,
+    13
+   ],
+   "ts_string": [
+    17,
+    17
+   ],
+   "out_of_range": [
+    17,
+    17
+   ],
+   "duplicate_exact": [
+    13,
+    13
+   ],
+   "type_string_num": [
+    12,
+    12
+   ],
+   "duplicate_conflict": [
+    11,
+    11
+   ]
+  },
+  "approach": "C_impute",
+  "rate": 0.3,
+  "seed": 1
+ },
+ {
+  "events": 530,
+  "faulty": 150,
+  "stored_docs": 530,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 0.0,
+  "invalid_stored_rate": 0.2830188679245283,
+  "completeness": 0.76,
+  "accuracy": 0.9765008576329332,
+  "exact_record_rate": 0.786,
+  "throughput_eps": 69386.37699255567,
+  "elapsed_s": 0.007638387000042712,
+  "outcomes": {
+   "stored": 530
+  },
+  "per_type": {
+   "missing_value": [
+    0,
+    19
+   ],
+   "type_garbage": [
+    0,
+    13
+   ],
+   "out_of_range": [
+    0,
+    16
+   ],
+   "type_string_num": [
+    0,
+    12
+   ],
+   "ts_string": [
+    0,
+    15
+   ],
+   "orphan_room": [
+    0,
+    14
+   ],
+   "ts_future": [
+    0,
+    5
+   ],
+   "energy_inconsistent": [
+    0,
+    14
+   ],
+   "duplicate_conflict": [
+    0,
+    17
+   ],
+   "category_variant": [
+    0,
+    12
+   ],
+   "duplicate_exact": [
+    0,
+    13
+   ]
+  },
+  "approach": "A_baseline",
+  "rate": 0.3,
+  "seed": 2
+ },
+ {
+  "events": 530,
+  "faulty": 150,
+  "stored_docs": 413,
+  "detection_rate": 0.78,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.07990314769975787,
+  "completeness": 0.76,
+  "accuracy": 0.9927360774818402,
+  "exact_record_rate": 0.76,
+  "throughput_eps": 17736.76413221024,
+  "elapsed_s": 0.02988143699997181,
+  "outcomes": {
+   "stored": 413,
+   "rejected": 117
+  },
+  "per_type": {
+   "missing_value": [
+    19,
+    19
+   ],
+   "type_garbage": [
+    13,
+    13
+   ],
+   "out_of_range": [
+    16,
+    16
+   ],
+   "type_string_num": [
+    12,
+    12
+   ],
+   "ts_string": [
+    15,
+    15
+   ],
+   "orphan_room": [
+    0,
+    14
+   ],
+   "ts_future": [
+    0,
+    5
+   ],
+   "energy_inconsistent": [
+    0,
+    14
+   ],
+   "duplicate_conflict": [
+    17,
+    17
+   ],
+   "category_variant": [
+    12,
+    12
+   ],
+   "duplicate_exact": [
+    13,
+    13
+   ]
+  },
+  "approach": "B_native",
+  "rate": 0.3,
+  "seed": 2
+ },
+ {
+  "events": 530,
+  "faulty": 150,
+  "stored_docs": 433,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.866,
+  "accuracy": 1.0,
+  "exact_record_rate": 0.866,
+  "throughput_eps": 17539.652106628742,
+  "elapsed_s": 0.03021724699999595,
+  "outcomes": {
+   "stored": 380,
+   "quarantined": 84,
+   "repaired": 53,
+   "dropped": 13
+  },
+  "per_type": {
+   "missing_value": [
+    19,
+    19
+   ],
+   "type_garbage": [
+    13,
+    13
+   ],
+   "out_of_range": [
+    16,
+    16
+   ],
+   "type_string_num": [
+    12,
+    12
+   ],
+   "ts_string": [
+    15,
+    15
+   ],
+   "orphan_room": [
+    14,
+    14
+   ],
+   "ts_future": [
+    5,
+    5
+   ],
+   "energy_inconsistent": [
+    14,
+    14
+   ],
+   "duplicate_conflict": [
+    17,
+    17
+   ],
+   "category_variant": [
+    12,
+    12
+   ],
+   "duplicate_exact": [
+    13,
+    13
+   ]
+  },
+  "approach": "C_strict",
+  "rate": 0.3,
+  "seed": 2
+ },
+ {
+  "events": 530,
+  "faulty": 150,
+  "stored_docs": 467,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.934,
+  "accuracy": 0.993381350983064,
+  "exact_record_rate": 0.866,
+  "throughput_eps": 22227.147609023512,
+  "elapsed_s": 0.02384471499999563,
+  "outcomes": {
+   "stored": 380,
+   "quarantined": 50,
+   "imputed": 34,
+   "repaired": 53,
+   "dropped": 13
+  },
+  "per_type": {
+   "missing_value": [
+    19,
+    19
+   ],
+   "type_garbage": [
+    13,
+    13
+   ],
+   "out_of_range": [
+    16,
+    16
+   ],
+   "type_string_num": [
+    12,
+    12
+   ],
+   "ts_string": [
+    15,
+    15
+   ],
+   "orphan_room": [
+    14,
+    14
+   ],
+   "ts_future": [
+    5,
+    5
+   ],
+   "energy_inconsistent": [
+    14,
+    14
+   ],
+   "duplicate_conflict": [
+    17,
+    17
+   ],
+   "category_variant": [
+    12,
+    12
+   ],
+   "duplicate_exact": [
+    13,
+    13
+   ]
+  },
+  "approach": "C_impute",
+  "rate": 0.3,
+  "seed": 2
+ },
+ {
+  "events": 536,
+  "faulty": 150,
+  "stored_docs": 536,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 0.0,
+  "invalid_stored_rate": 0.2798507462686567,
+  "completeness": 0.772,
+  "accuracy": 0.9777815468113975,
+  "exact_record_rate": 0.81,
+  "throughput_eps": 100955.25139696109,
+  "elapsed_s": 0.00530928299997413,
+  "outcomes": {
+   "stored": 536
+  },
+  "per_type": {
+   "ts_future": [
+    0,
+    14
+   ],
+   "type_string_num": [
+    0,
+    11
+   ],
+   "energy_inconsistent": [
+    0,
+    17
+   ],
+   "category_variant": [
+    0,
+    17
+   ],
+   "type_garbage": [
+    0,
+    11
+   ],
+   "ts_string": [
+    0,
+    11
+   ],
+   "missing_value": [
+    0,
+    12
+   ],
+   "duplicate_conflict": [
+    0,
+    17
+   ],
+   "orphan_room": [
+    0,
+    8
+   ],
+   "duplicate_exact": [
+    0,
+    19
+   ],
+   "out_of_range": [
+    0,
+    13
+   ]
+  },
+  "approach": "A_baseline",
+  "rate": 0.3,
+  "seed": 3
+ },
+ {
+  "events": 536,
+  "faulty": 150,
+  "stored_docs": 425,
+  "detection_rate": 0.74,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.09176470588235294,
+  "completeness": 0.772,
+  "accuracy": 0.9916577540106952,
+  "exact_record_rate": 0.772,
+  "throughput_eps": 29601.229467228386,
+  "elapsed_s": 0.01810735599997315,
+  "outcomes": {
+   "stored": 425,
+   "rejected": 111
+  },
+  "per_type": {
+   "ts_future": [
+    0,
+    14
+   ],
+   "type_string_num": [
+    11,
+    11
+   ],
+   "energy_inconsistent": [
+    0,
+    17
+   ],
+   "category_variant": [
+    17,
+    17
+   ],
+   "type_garbage": [
+    11,
+    11
+   ],
+   "ts_string": [
+    11,
+    11
+   ],
+   "missing_value": [
+    12,
+    12
+   ],
+   "duplicate_conflict": [
+    17,
+    17
+   ],
+   "orphan_room": [
+    0,
+    8
+   ],
+   "duplicate_exact": [
+    19,
+    19
+   ],
+   "out_of_range": [
+    13,
+    13
+   ]
+  },
+  "approach": "B_native",
+  "rate": 0.3,
+  "seed": 3
+ },
+ {
+  "events": 536,
+  "faulty": 150,
+  "stored_docs": 442,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.884,
+  "accuracy": 1.0,
+  "exact_record_rate": 0.884,
+  "throughput_eps": 25674.821488088717,
+  "elapsed_s": 0.020876484000041273,
+  "outcomes": {
+   "stored": 386,
+   "quarantined": 75,
+   "repaired": 56,
+   "dropped": 19
+  },
+  "per_type": {
+   "ts_future": [
+    14,
+    14
+   ],
+   "type_string_num": [
+    11,
+    11
+   ],
+   "energy_inconsistent": [
+    17,
+    17
+   ],
+   "category_variant": [
+    17,
+    17
+   ],
+   "type_garbage": [
+    11,
+    11
+   ],
+   "ts_string": [
+    11,
+    11
+   ],
+   "missing_value": [
+    12,
+    12
+   ],
+   "duplicate_conflict": [
+    17,
+    17
+   ],
+   "orphan_room": [
+    8,
+    8
+   ],
+   "duplicate_exact": [
+    19,
+    19
+   ],
+   "out_of_range": [
+    13,
+    13
+   ]
+  },
+  "approach": "C_strict",
+  "rate": 0.3,
+  "seed": 3
+ },
+ {
+  "events": 536,
+  "faulty": 150,
+  "stored_docs": 472,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.944,
+  "accuracy": 0.9942218798151001,
+  "exact_record_rate": 0.884,
+  "throughput_eps": 19127.58444976486,
+  "elapsed_s": 0.0280223570000544,
+  "outcomes": {
+   "stored": 386,
+   "quarantined": 45,
+   "repaired": 56,
+   "imputed": 30,
+   "dropped": 19
+  },
+  "per_type": {
+   "ts_future": [
+    14,
+    14
+   ],
+   "type_string_num": [
+    11,
+    11
+   ],
+   "energy_inconsistent": [
+    17,
+    17
+   ],
+   "category_variant": [
+    17,
+    17
+   ],
+   "type_garbage": [
+    11,
+    11
+   ],
+   "ts_string": [
+    11,
+    11
+   ],
+   "missing_value": [
+    12,
+    12
+   ],
+   "duplicate_conflict": [
+    17,
+    17
+   ],
+   "orphan_room": [
+    8,
+    8
+   ],
+   "duplicate_exact": [
+    19,
+    19
+   ],
+   "out_of_range": [
+    13,
+    13
+   ]
+  },
+  "approach": "C_impute",
+  "rate": 0.3,
+  "seed": 3
+ },
+ {
+  "events": 533,
+  "faulty": 150,
+  "stored_docs": 533,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 0.0,
+  "invalid_stored_rate": 0.28142589118198874,
+  "completeness": 0.766,
+  "accuracy": 0.9776564898516118,
+  "exact_record_rate": 0.804,
+  "throughput_eps": 62856.92384329345,
+  "elapsed_s": 0.008479575000023942,
+  "outcomes": {
+   "stored": 533
+  },
+  "per_type": {
+   "ts_string": [
+    0,
+    12
+   ],
+   "type_string_num": [
+    0,
+    16
+   ],
+   "energy_inconsistent": [
+    0,
+    17
+   ],
+   "duplicate_exact": [
+    0,
+    19
+   ],
+   "ts_future": [
+    0,
+    8
+   ],
+   "missing_value": [
+    0,
+    10
+   ],
+   "orphan_room": [
+    0,
+    8
+   ],
+   "out_of_range": [
+    0,
+    15
+   ],
+   "type_garbage": [
+    0,
+    18
+   ],
+   "category_variant": [
+    0,
+    13
+   ],
+   "duplicate_conflict": [
+    0,
+    14
+   ]
+  },
+  "approach": "A_baseline",
+  "rate": 0.3,
+  "seed": 4
+ },
+ {
+  "events": 533,
+  "faulty": 150,
+  "stored_docs": 416,
+  "detection_rate": 0.78,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.07932692307692307,
+  "completeness": 0.766,
+  "accuracy": 0.9927884615384616,
+  "exact_record_rate": 0.766,
+  "throughput_eps": 16381.143036201727,
+  "elapsed_s": 0.03253741200001059,
+  "outcomes": {
+   "stored": 416,
+   "rejected": 117
+  },
+  "per_type": {
+   "ts_string": [
+    12,
+    12
+   ],
+   "type_string_num": [
+    16,
+    16
+   ],
+   "energy_inconsistent": [
+    0,
+    17
+   ],
+   "duplicate_exact": [
+    19,
+    19
+   ],
+   "ts_future": [
+    0,
+    8
+   ],
+   "missing_value": [
+    10,
+    10
+   ],
+   "orphan_room": [
+    0,
+    8
+   ],
+   "out_of_range": [
+    15,
+    15
+   ],
+   "type_garbage": [
+    18,
+    18
+   ],
+   "category_variant": [
+    13,
+    13
+   ],
+   "duplicate_conflict": [
+    14,
+    14
+   ]
+  },
+  "approach": "B_native",
+  "rate": 0.3,
+  "seed": 4
+ },
+ {
+  "events": 533,
+  "faulty": 150,
+  "stored_docs": 441,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.882,
+  "accuracy": 1.0,
+  "exact_record_rate": 0.882,
+  "throughput_eps": 14497.169352917846,
+  "elapsed_s": 0.036765797999919414,
+  "outcomes": {
+   "stored": 383,
+   "repaired": 58,
+   "dropped": 19,
+   "quarantined": 73
+  },
+  "per_type": {
+   "ts_string": [
+    12,
+    12
+   ],
+   "type_string_num": [
+    16,
+    16
+   ],
+   "energy_inconsistent": [
+    17,
+    17
+   ],
+   "duplicate_exact": [
+    19,
+    19
+   ],
+   "ts_future": [
+    8,
+    8
+   ],
+   "missing_value": [
+    10,
+    10
+   ],
+   "orphan_room": [
+    8,
+    8
+   ],
+   "out_of_range": [
+    15,
+    15
+   ],
+   "type_garbage": [
+    18,
+    18
+   ],
+   "category_variant": [
+    13,
+    13
+   ],
+   "duplicate_conflict": [
+    14,
+    14
+   ]
+  },
+  "approach": "C_strict",
+  "rate": 0.3,
+  "seed": 4
+ },
+ {
+  "events": 533,
+  "faulty": 150,
+  "stored_docs": 477,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.954,
+  "accuracy": 0.9931389365351629,
+  "exact_record_rate": 0.882,
+  "throughput_eps": 18760.29506383057,
+  "elapsed_s": 0.02841106700009277,
+  "outcomes": {
+   "stored": 383,
+   "repaired": 58,
+   "dropped": 19,
+   "quarantined": 37,
+   "imputed": 36
+  },
+  "per_type": {
+   "ts_string": [
+    12,
+    12
+   ],
+   "type_string_num": [
+    16,
+    16
+   ],
+   "energy_inconsistent": [
+    17,
+    17
+   ],
+   "duplicate_exact": [
+    19,
+    19
+   ],
+   "ts_future": [
+    8,
+    8
+   ],
+   "missing_value": [
+    10,
+    10
+   ],
+   "orphan_room": [
+    8,
+    8
+   ],
+   "out_of_range": [
+    15,
+    15
+   ],
+   "type_garbage": [
+    18,
+    18
+   ],
+   "category_variant": [
+    13,
+    13
+   ],
+   "duplicate_conflict": [
+    14,
+    14
+   ]
+  },
+  "approach": "C_impute",
+  "rate": 0.3,
+  "seed": 4
+ },
+ {
+  "events": 520,
+  "faulty": 150,
+  "stored_docs": 520,
+  "detection_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 0.0,
+  "invalid_stored_rate": 0.28846153846153844,
+  "completeness": 0.74,
+  "accuracy": 0.9751748251748251,
+  "exact_record_rate": 0.756,
+  "throughput_eps": 72213.6669089087,
+  "elapsed_s": 0.007200852999972085,
+  "outcomes": {
+   "stored": 520
+  },
+  "per_type": {
+   "out_of_range": [
+    0,
+    9
+   ],
+   "type_string_num": [
+    0,
+    19
+   ],
+   "missing_value": [
+    0,
+    10
+   ],
+   "category_variant": [
+    0,
+    13
+   ],
+   "type_garbage": [
+    0,
+    11
+   ],
+   "ts_future": [
+    0,
+    15
+   ],
+   "ts_string": [
+    0,
+    17
+   ],
+   "orphan_room": [
+    0,
+    20
+   ],
+   "energy_inconsistent": [
+    0,
+    16
+   ],
+   "duplicate_conflict": [
+    0,
+    12
+   ],
+   "duplicate_exact": [
+    0,
+    8
+   ]
+  },
+  "approach": "A_baseline",
+  "rate": 0.3,
+  "seed": 5
+ },
+ {
+  "events": 520,
+  "faulty": 150,
+  "stored_docs": 421,
+  "detection_rate": 0.66,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.12114014251781473,
+  "completeness": 0.74,
+  "accuracy": 0.9889872597711078,
+  "exact_record_rate": 0.74,
+  "throughput_eps": 21464.353508308224,
+  "elapsed_s": 0.024226213000019925,
+  "outcomes": {
+   "rejected": 99,
+   "stored": 421
+  },
+  "per_type": {
+   "out_of_range": [
+    9,
+    9
+   ],
+   "type_string_num": [
+    19,
+    19
+   ],
+   "missing_value": [
+    10,
+    10
+   ],
+   "category_variant": [
+    13,
+    13
+   ],
+   "type_garbage": [
+    11,
+    11
+   ],
+   "ts_future": [
+    0,
+    15
+   ],
+   "ts_string": [
+    17,
+    17
+   ],
+   "orphan_room": [
+    0,
+    20
+   ],
+   "energy_inconsistent": [
+    0,
+    16
+   ],
+   "duplicate_conflict": [
+    12,
+    12
+   ],
+   "duplicate_exact": [
+    8,
+    8
+   ]
+  },
+  "approach": "B_native",
+  "rate": 0.3,
+  "seed": 5
+ },
+ {
+  "events": 520,
+  "faulty": 150,
+  "stored_docs": 435,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.87,
+  "accuracy": 1.0,
+  "exact_record_rate": 0.87,
+  "throughput_eps": 17707.49988901132,
+  "elapsed_s": 0.029366087999960655,
+  "outcomes": {
+   "quarantined": 77,
+   "repaired": 65,
+   "stored": 370,
+   "dropped": 8
+  },
+  "per_type": {
+   "out_of_range": [
+    9,
+    9
+   ],
+   "type_string_num": [
+    19,
+    19
+   ],
+   "missing_value": [
+    10,
+    10
+   ],
+   "category_variant": [
+    13,
+    13
+   ],
+   "type_garbage": [
+    11,
+    11
+   ],
+   "ts_future": [
+    15,
+    15
+   ],
+   "ts_string": [
+    17,
+    17
+   ],
+   "orphan_room": [
+    20,
+    20
+   ],
+   "energy_inconsistent": [
+    16,
+    16
+   ],
+   "duplicate_conflict": [
+    12,
+    12
+   ],
+   "duplicate_exact": [
+    8,
+    8
+   ]
+  },
+  "approach": "C_strict",
+  "rate": 0.3,
+  "seed": 5
+ },
+ {
+  "events": 520,
+  "faulty": 150,
+  "stored_docs": 458,
+  "detection_rate": 1.0,
+  "false_positive_rate": 0.0,
+  "duplicate_removal_rate": 1.0,
+  "invalid_stored_rate": 0.0,
+  "completeness": 0.916,
+  "accuracy": 0.9954346963080588,
+  "exact_record_rate": 0.87,
+  "throughput_eps": 17009.7578438471,
+  "elapsed_s": 0.030570688000011614,
+  "outcomes": {
+   "quarantined": 54,
+   "repaired": 65,
+   "stored": 370,
+   "imputed": 23,
+   "dropped": 8
+  },
+  "per_type": {
+   "out_of_range": [
+    9,
+    9
+   ],
+   "type_string_num": [
+    19,
+    19
+   ],
+   "missing_value": [
+    10,
+    10
+   ],
+   "category_variant": [
+    13,
+    13
+   ],
+   "type_garbage": [
+    11,
+    11
+   ],
+   "ts_future": [
+    15,
+    15
+   ],
+   "ts_string": [
+    17,
+    17
+   ],
+   "orphan_room": [
+    20,
+    20
+   ],
+   "energy_inconsistent": [
+    16,
+    16
+   ],
+   "duplicate_conflict": [
+    12,
+    12
+   ],
+   "duplicate_exact": [
+    8,
+    8
+   ]
+  },
+  "approach": "C_impute",
+  "rate": 0.3,
+  "seed": 5
+ }
+]

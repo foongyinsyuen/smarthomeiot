@@ -1,0 +1,6002 @@
+[
+ {
+  "Reading_ID": "RD001",
+  "DateTime": {
+   "$date": "2024-12-31T16:00:00.000Z"
+  },
+  "Temperature_C": 20.1,
+  "Humidity_%": 35.8,
+  "Light_Lux": 937.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R001"
+ },
+ {
+  "Reading_ID": "RD002",
+  "DateTime": {
+   "$date": "2024-12-31T18:50:15.631Z"
+  },
+  "Temperature_C": 23.0,
+  "Humidity_%": 56.8,
+  "Light_Lux": 464.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R002"
+ },
+ {
+  "Reading_ID": "RD003",
+  "DateTime": {
+   "$date": "2024-12-31T21:40:31.262Z"
+  },
+  "Temperature_C": 31.6,
+  "Humidity_%": 31.1,
+  "Light_Lux": 928.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R003"
+ },
+ {
+  "Reading_ID": "RD004",
+  "DateTime": {
+   "$date": "2025-01-01T00:30:46.893Z"
+  },
+  "Temperature_C": 24.7,
+  "Humidity_%": 54.9,
+  "Light_Lux": 362.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R004"
+ },
+ {
+  "Reading_ID": "RD005",
+  "DateTime": {
+   "$date": "2025-01-01T03:21:02.525Z"
+  },
+  "Temperature_C": 19.2,
+  "Humidity_%": 59.2,
+  "Light_Lux": 114.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R005"
+ },
+ {
+  "Reading_ID": "RD006",
+  "DateTime": {
+   "$date": "2025-01-01T06:11:18.156Z"
+  },
+  "Temperature_C": 30.5,
+  "Humidity_%": 51.2,
+  "Light_Lux": 223.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R006"
+ },
+ {
+  "Reading_ID": "RD007",
+  "DateTime": {
+   "$date": "2025-01-01T09:01:33.787Z"
+  },
+  "Temperature_C": 32.1,
+  "Humidity_%": 58.0,
+  "Light_Lux": 984.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R007"
+ },
+ {
+  "Reading_ID": "RD008",
+  "DateTime": {
+   "$date": "2025-01-01T11:51:49.418Z"
+  },
+  "Temperature_C": 25.2,
+  "Humidity_%": 49.6,
+  "Light_Lux": 192.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R008"
+ },
+ {
+  "Reading_ID": "RD009",
+  "DateTime": {
+   "$date": "2025-01-01T14:42:05.050Z"
+  },
+  "Temperature_C": 21.2,
+  "Humidity_%": 47.8,
+  "Light_Lux": 501.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R009"
+ },
+ {
+  "Reading_ID": "RD010",
+  "DateTime": {
+   "$date": "2025-01-01T17:32:20.681Z"
+  },
+  "Temperature_C": 22.2,
+  "Humidity_%": 38.0,
+  "Light_Lux": 169.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R010"
+ },
+ {
+  "Reading_ID": "RD011",
+  "DateTime": {
+   "$date": "2025-01-01T20:22:36.312Z"
+  },
+  "Temperature_C": 18.8,
+  "Humidity_%": 45.4,
+  "Light_Lux": 936.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R011"
+ },
+ {
+  "Reading_ID": "RD012",
+  "DateTime": {
+   "$date": "2025-01-01T23:12:51.943Z"
+  },
+  "Temperature_C": 15.6,
+  "Humidity_%": 79.6,
+  "Light_Lux": 494.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R012"
+ },
+ {
+  "Reading_ID": "RD013",
+  "DateTime": {
+   "$date": "2025-01-02T02:03:07.575Z"
+  },
+  "Temperature_C": 26.4,
+  "Humidity_%": 57.8,
+  "Light_Lux": 232.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R013"
+ },
+ {
+  "Reading_ID": "RD014",
+  "DateTime": {
+   "$date": "2025-01-02T04:53:23.206Z"
+  },
+  "Temperature_C": 17.6,
+  "Humidity_%": 72.6,
+  "Light_Lux": 108.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R014"
+ },
+ {
+  "Reading_ID": "RD015",
+  "DateTime": {
+   "$date": "2025-01-02T07:43:38.837Z"
+  },
+  "Temperature_C": 28.6,
+  "Humidity_%": 49.2,
+  "Light_Lux": 864.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R015"
+ },
+ {
+  "Reading_ID": "RD016",
+  "DateTime": {
+   "$date": "2025-01-02T10:33:54.468Z"
+  },
+  "Temperature_C": 19.4,
+  "Humidity_%": 66.5,
+  "Light_Lux": 676.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R016"
+ },
+ {
+  "Reading_ID": "RD017",
+  "DateTime": {
+   "$date": "2025-01-02T13:24:10.100Z"
+  },
+  "Temperature_C": 21.3,
+  "Humidity_%": 40.6,
+  "Light_Lux": 114.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R017"
+ },
+ {
+  "Reading_ID": "RD018",
+  "DateTime": {
+   "$date": "2025-01-02T16:14:25.731Z"
+  },
+  "Temperature_C": 19.1,
+  "Humidity_%": 66.2,
+  "Light_Lux": 917.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R018"
+ },
+ {
+  "Reading_ID": "RD019",
+  "DateTime": {
+   "$date": "2025-01-02T19:04:41.362Z"
+  },
+  "Temperature_C": 34.7,
+  "Humidity_%": 30.1,
+  "Light_Lux": 685.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R019"
+ },
+ {
+  "Reading_ID": "RD020",
+  "DateTime": {
+   "$date": "2025-01-02T21:54:56.993Z"
+  },
+  "Temperature_C": 32.7,
+  "Humidity_%": 43.7,
+  "Light_Lux": 139.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R020"
+ },
+ {
+  "Reading_ID": "RD021",
+  "DateTime": {
+   "$date": "2025-01-03T00:45:12.625Z"
+  },
+  "Temperature_C": 16.4,
+  "Humidity_%": 41.5,
+  "Light_Lux": 195.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R021"
+ },
+ {
+  "Reading_ID": "RD022",
+  "DateTime": {
+   "$date": "2025-01-03T03:35:28.256Z"
+  },
+  "Temperature_C": 20.6,
+  "Humidity_%": 78.5,
+  "Light_Lux": 681.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R022"
+ },
+ {
+  "Reading_ID": "RD023",
+  "DateTime": {
+   "$date": "2025-01-03T06:25:43.887Z"
+  },
+  "Temperature_C": 29.5,
+  "Humidity_%": 68.4,
+  "Light_Lux": 681.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R023"
+ },
+ {
+  "Reading_ID": "RD024",
+  "DateTime": {
+   "$date": "2025-01-03T09:15:59.519Z"
+  },
+  "Temperature_C": 23.4,
+  "Humidity_%": 56.1,
+  "Light_Lux": 195.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R024"
+ },
+ {
+  "Reading_ID": "RD025",
+  "DateTime": {
+   "$date": "2025-01-03T12:06:15.150Z"
+  },
+  "Temperature_C": 17.1,
+  "Humidity_%": 77.3,
+  "Light_Lux": 169.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R025"
+ },
+ {
+  "Reading_ID": "RD026",
+  "DateTime": {
+   "$date": "2025-01-03T14:56:30.781Z"
+  },
+  "Temperature_C": 27.4,
+  "Humidity_%": 33.7,
+  "Light_Lux": 331.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R026"
+ },
+ {
+  "Reading_ID": "RD027",
+  "DateTime": {
+   "$date": "2025-01-03T17:46:46.412Z"
+  },
+  "Temperature_C": 19.5,
+  "Humidity_%": 67.2,
+  "Light_Lux": 181.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R027"
+ },
+ {
+  "Reading_ID": "RD028",
+  "DateTime": {
+   "$date": "2025-01-03T20:37:02.044Z"
+  },
+  "Temperature_C": 23.3,
+  "Humidity_%": 33.8,
+  "Light_Lux": 853.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R028"
+ },
+ {
+  "Reading_ID": "RD029",
+  "DateTime": {
+   "$date": "2025-01-03T23:27:17.675Z"
+  },
+  "Temperature_C": 22.8,
+  "Humidity_%": 74.2,
+  "Light_Lux": 851.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R029"
+ },
+ {
+  "Reading_ID": "RD030",
+  "DateTime": {
+   "$date": "2025-01-04T02:17:33.306Z"
+  },
+  "Temperature_C": 18.7,
+  "Humidity_%": 55.0,
+  "Light_Lux": 666.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R030"
+ },
+ {
+  "Reading_ID": "RD031",
+  "DateTime": {
+   "$date": "2025-01-04T05:07:48.937Z"
+  },
+  "Temperature_C": 34.9,
+  "Humidity_%": 33.8,
+  "Light_Lux": 577.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R031"
+ },
+ {
+  "Reading_ID": "RD032",
+  "DateTime": {
+   "$date": "2025-01-04T07:58:04.569Z"
+  },
+  "Temperature_C": 16.8,
+  "Humidity_%": 36.0,
+  "Light_Lux": 475.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R032"
+ },
+ {
+  "Reading_ID": "RD033",
+  "DateTime": {
+   "$date": "2025-01-04T10:48:20.200Z"
+  },
+  "Temperature_C": 20.8,
+  "Humidity_%": 75.7,
+  "Light_Lux": 916.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R033"
+ },
+ {
+  "Reading_ID": "RD034",
+  "DateTime": {
+   "$date": "2025-01-04T13:38:35.831Z"
+  },
+  "Temperature_C": 19.6,
+  "Humidity_%": 77.9,
+  "Light_Lux": 792.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R034"
+ },
+ {
+  "Reading_ID": "RD035",
+  "DateTime": {
+   "$date": "2025-01-04T16:28:51.462Z"
+  },
+  "Temperature_C": 32.9,
+  "Humidity_%": 32.5,
+  "Light_Lux": 659.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R035"
+ },
+ {
+  "Reading_ID": "RD036",
+  "DateTime": {
+   "$date": "2025-01-04T19:19:07.094Z"
+  },
+  "Temperature_C": 19.3,
+  "Humidity_%": 53.2,
+  "Light_Lux": 384.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R036"
+ },
+ {
+  "Reading_ID": "RD037",
+  "DateTime": {
+   "$date": "2025-01-04T22:09:22.725Z"
+  },
+  "Temperature_C": 31.1,
+  "Humidity_%": 52.7,
+  "Light_Lux": 657.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R037"
+ },
+ {
+  "Reading_ID": "RD038",
+  "DateTime": {
+   "$date": "2025-01-05T00:59:38.356Z"
+  },
+  "Temperature_C": 24.2,
+  "Humidity_%": 64.6,
+  "Light_Lux": 889.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R038"
+ },
+ {
+  "Reading_ID": "RD039",
+  "DateTime": {
+   "$date": "2025-01-05T03:49:53.987Z"
+  },
+  "Temperature_C": 15.3,
+  "Humidity_%": 45.3,
+  "Light_Lux": 889.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R039"
+ },
+ {
+  "Reading_ID": "RD040",
+  "DateTime": {
+   "$date": "2025-01-05T06:40:09.619Z"
+  },
+  "Temperature_C": 20.2,
+  "Humidity_%": 72.2,
+  "Light_Lux": 113.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R040"
+ },
+ {
+  "Reading_ID": "RD041",
+  "DateTime": {
+   "$date": "2025-01-05T09:30:25.250Z"
+  },
+  "Temperature_C": 28.2,
+  "Humidity_%": 55.0,
+  "Light_Lux": 343.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R041"
+ },
+ {
+  "Reading_ID": "RD042",
+  "DateTime": {
+   "$date": "2025-01-05T12:20:40.881Z"
+  },
+  "Temperature_C": 15.1,
+  "Humidity_%": 74.0,
+  "Light_Lux": 172.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R042"
+ },
+ {
+  "Reading_ID": "RD043",
+  "DateTime": {
+   "$date": "2025-01-05T15:10:56.513Z"
+  },
+  "Temperature_C": 16.7,
+  "Humidity_%": 55.1,
+  "Light_Lux": 500.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R043"
+ },
+ {
+  "Reading_ID": "RD044",
+  "DateTime": {
+   "$date": "2025-01-05T18:01:12.144Z"
+  },
+  "Temperature_C": 16.7,
+  "Humidity_%": 35.1,
+  "Light_Lux": 794.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R044"
+ },
+ {
+  "Reading_ID": "RD045",
+  "DateTime": {
+   "$date": "2025-01-05T20:51:27.775Z"
+  },
+  "Temperature_C": 22.9,
+  "Humidity_%": 57.6,
+  "Light_Lux": 652.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R045"
+ },
+ {
+  "Reading_ID": "RD046",
+  "DateTime": {
+   "$date": "2025-01-05T23:41:43.406Z"
+  },
+  "Temperature_C": 29.3,
+  "Humidity_%": 48.3,
+  "Light_Lux": 631.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R046"
+ },
+ {
+  "Reading_ID": "RD047",
+  "DateTime": {
+   "$date": "2025-01-06T02:31:59.038Z"
+  },
+  "Temperature_C": 30.1,
+  "Humidity_%": 56.9,
+  "Light_Lux": 616.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R047"
+ },
+ {
+  "Reading_ID": "RD048",
+  "DateTime": {
+   "$date": "2025-01-06T05:22:14.669Z"
+  },
+  "Temperature_C": 32.8,
+  "Humidity_%": 34.5,
+  "Light_Lux": 272.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R048"
+ },
+ {
+  "Reading_ID": "RD049",
+  "DateTime": {
+   "$date": "2025-01-06T08:12:30.300Z"
+  },
+  "Temperature_C": 26.8,
+  "Humidity_%": 70.6,
+  "Light_Lux": 877.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R049"
+ },
+ {
+  "Reading_ID": "RD050",
+  "DateTime": {
+   "$date": "2025-01-06T11:02:45.931Z"
+  },
+  "Temperature_C": 26.2,
+  "Humidity_%": 31.0,
+  "Light_Lux": 502.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R050"
+ },
+ {
+  "Reading_ID": "RD051",
+  "DateTime": {
+   "$date": "2025-01-06T13:53:01.563Z"
+  },
+  "Temperature_C": 27.1,
+  "Humidity_%": 31.1,
+  "Light_Lux": 909.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R051"
+ },
+ {
+  "Reading_ID": "RD052",
+  "DateTime": {
+   "$date": "2025-01-06T16:43:17.194Z"
+  },
+  "Temperature_C": 24.9,
+  "Humidity_%": 76.5,
+  "Light_Lux": 594.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R052"
+ },
+ {
+  "Reading_ID": "RD053",
+  "DateTime": {
+   "$date": "2025-01-06T19:33:32.825Z"
+  },
+  "Temperature_C": 18.2,
+  "Humidity_%": 30.5,
+  "Light_Lux": 309.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R053"
+ },
+ {
+  "Reading_ID": "RD054",
+  "DateTime": {
+   "$date": "2025-01-06T22:23:48.456Z"
+  },
+  "Temperature_C": 18.6,
+  "Humidity_%": 41.7,
+  "Light_Lux": 899.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R054"
+ },
+ {
+  "Reading_ID": "RD055",
+  "DateTime": {
+   "$date": "2025-01-07T01:14:04.088Z"
+  },
+  "Temperature_C": 16.2,
+  "Humidity_%": 36.7,
+  "Light_Lux": 873.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R055"
+ },
+ {
+  "Reading_ID": "RD056",
+  "DateTime": {
+   "$date": "2025-01-07T04:04:19.719Z"
+  },
+  "Temperature_C": 26.8,
+  "Humidity_%": 68.9,
+  "Light_Lux": 116.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R056"
+ },
+ {
+  "Reading_ID": "RD057",
+  "DateTime": {
+   "$date": "2025-01-07T06:54:35.350Z"
+  },
+  "Temperature_C": 26.1,
+  "Humidity_%": 57.1,
+  "Light_Lux": 842.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R057"
+ },
+ {
+  "Reading_ID": "RD058",
+  "DateTime": {
+   "$date": "2025-01-07T09:44:50.981Z"
+  },
+  "Temperature_C": 18.3,
+  "Humidity_%": 64.3,
+  "Light_Lux": 235.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R058"
+ },
+ {
+  "Reading_ID": "RD059",
+  "DateTime": {
+   "$date": "2025-01-07T12:35:06.613Z"
+  },
+  "Temperature_C": 23.7,
+  "Humidity_%": 30.3,
+  "Light_Lux": 366.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R059"
+ },
+ {
+  "Reading_ID": "RD060",
+  "DateTime": {
+   "$date": "2025-01-07T15:25:22.244Z"
+  },
+  "Temperature_C": 30.0,
+  "Humidity_%": 64.1,
+  "Light_Lux": 138.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R060"
+ },
+ {
+  "Reading_ID": "RD061",
+  "DateTime": {
+   "$date": "2025-01-07T18:15:37.875Z"
+  },
+  "Temperature_C": 34.0,
+  "Humidity_%": 72.7,
+  "Light_Lux": 541.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R061"
+ },
+ {
+  "Reading_ID": "RD062",
+  "DateTime": {
+   "$date": "2025-01-07T21:05:53.507Z"
+  },
+  "Temperature_C": 31.6,
+  "Humidity_%": 36.3,
+  "Light_Lux": 432.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R062"
+ },
+ {
+  "Reading_ID": "RD063",
+  "DateTime": {
+   "$date": "2025-01-07T23:56:09.138Z"
+  },
+  "Temperature_C": 26.2,
+  "Humidity_%": 57.6,
+  "Light_Lux": 865.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R063"
+ },
+ {
+  "Reading_ID": "RD064",
+  "DateTime": {
+   "$date": "2025-01-08T02:46:24.769Z"
+  },
+  "Temperature_C": 15.9,
+  "Humidity_%": 57.2,
+  "Light_Lux": 460.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R064"
+ },
+ {
+  "Reading_ID": "RD065",
+  "DateTime": {
+   "$date": "2025-01-08T05:36:40.400Z"
+  },
+  "Temperature_C": 33.9,
+  "Humidity_%": 37.0,
+  "Light_Lux": 872.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R065"
+ },
+ {
+  "Reading_ID": "RD066",
+  "DateTime": {
+   "$date": "2025-01-08T08:26:56.032Z"
+  },
+  "Temperature_C": 26.3,
+  "Humidity_%": 39.2,
+  "Light_Lux": 364.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R066"
+ },
+ {
+  "Reading_ID": "RD067",
+  "DateTime": {
+   "$date": "2025-01-08T11:17:11.663Z"
+  },
+  "Temperature_C": 24.6,
+  "Humidity_%": 57.4,
+  "Light_Lux": 145.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R067"
+ },
+ {
+  "Reading_ID": "RD068",
+  "DateTime": {
+   "$date": "2025-01-08T14:07:27.294Z"
+  },
+  "Temperature_C": 19.7,
+  "Humidity_%": 40.2,
+  "Light_Lux": 717.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R068"
+ },
+ {
+  "Reading_ID": "RD069",
+  "DateTime": {
+   "$date": "2025-01-08T16:57:42.925Z"
+  },
+  "Temperature_C": 33.0,
+  "Humidity_%": 36.3,
+  "Light_Lux": 272.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R069"
+ },
+ {
+  "Reading_ID": "RD070",
+  "DateTime": {
+   "$date": "2025-01-08T19:47:58.557Z"
+  },
+  "Temperature_C": 26.9,
+  "Humidity_%": 73.0,
+  "Light_Lux": 742.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R070"
+ },
+ {
+  "Reading_ID": "RD071",
+  "DateTime": {
+   "$date": "2025-01-08T22:38:14.188Z"
+  },
+  "Temperature_C": 15.2,
+  "Humidity_%": 75.3,
+  "Light_Lux": 550.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R071"
+ },
+ {
+  "Reading_ID": "RD072",
+  "DateTime": {
+   "$date": "2025-01-09T01:28:29.819Z"
+  },
+  "Temperature_C": 24.1,
+  "Humidity_%": 33.0,
+  "Light_Lux": 435.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R072"
+ },
+ {
+  "Reading_ID": "RD073",
+  "DateTime": {
+   "$date": "2025-01-09T04:18:45.450Z"
+  },
+  "Temperature_C": 26.6,
+  "Humidity_%": 75.7,
+  "Light_Lux": 946.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R073"
+ },
+ {
+  "Reading_ID": "RD074",
+  "DateTime": {
+   "$date": "2025-01-09T07:09:01.082Z"
+  },
+  "Temperature_C": 25.9,
+  "Humidity_%": 61.3,
+  "Light_Lux": 102.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R074"
+ },
+ {
+  "Reading_ID": "RD075",
+  "DateTime": {
+   "$date": "2025-01-09T09:59:16.713Z"
+  },
+  "Temperature_C": 18.0,
+  "Humidity_%": 45.9,
+  "Light_Lux": 153.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R075"
+ },
+ {
+  "Reading_ID": "RD076",
+  "DateTime": {
+   "$date": "2025-01-09T12:49:32.344Z"
+  },
+  "Temperature_C": 30.1,
+  "Humidity_%": 53.9,
+  "Light_Lux": 284.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R076"
+ },
+ {
+  "Reading_ID": "RD077",
+  "DateTime": {
+   "$date": "2025-01-09T15:39:47.975Z"
+  },
+  "Temperature_C": 19.8,
+  "Humidity_%": 46.5,
+  "Light_Lux": 519.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R077"
+ },
+ {
+  "Reading_ID": "RD078",
+  "DateTime": {
+   "$date": "2025-01-09T18:30:03.607Z"
+  },
+  "Temperature_C": 18.2,
+  "Humidity_%": 41.5,
+  "Light_Lux": 884.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R078"
+ },
+ {
+  "Reading_ID": "RD079",
+  "DateTime": {
+   "$date": "2025-01-09T21:20:19.238Z"
+  },
+  "Temperature_C": 25.2,
+  "Humidity_%": 73.6,
+  "Light_Lux": 853.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R079"
+ },
+ {
+  "Reading_ID": "RD080",
+  "DateTime": {
+   "$date": "2025-01-10T00:10:34.869Z"
+  },
+  "Temperature_C": 18.1,
+  "Humidity_%": 73.4,
+  "Light_Lux": 562.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R080"
+ },
+ {
+  "Reading_ID": "RD081",
+  "DateTime": {
+   "$date": "2025-01-10T03:00:50.501Z"
+  },
+  "Temperature_C": 21.2,
+  "Humidity_%": 54.6,
+  "Light_Lux": 852.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R081"
+ },
+ {
+  "Reading_ID": "RD082",
+  "DateTime": {
+   "$date": "2025-01-10T05:51:06.132Z"
+  },
+  "Temperature_C": 31.6,
+  "Humidity_%": 59.2,
+  "Light_Lux": 753.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R082"
+ },
+ {
+  "Reading_ID": "RD083",
+  "DateTime": {
+   "$date": "2025-01-10T08:41:21.763Z"
+  },
+  "Temperature_C": 34.0,
+  "Humidity_%": 72.5,
+  "Light_Lux": 287.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R083"
+ },
+ {
+  "Reading_ID": "RD084",
+  "DateTime": {
+   "$date": "2025-01-10T11:31:37.394Z"
+  },
+  "Temperature_C": 25.5,
+  "Humidity_%": 68.8,
+  "Light_Lux": 455.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R084"
+ },
+ {
+  "Reading_ID": "RD085",
+  "DateTime": {
+   "$date": "2025-01-10T14:21:53.026Z"
+  },
+  "Temperature_C": 25.8,
+  "Humidity_%": 31.4,
+  "Light_Lux": 217.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R085"
+ },
+ {
+  "Reading_ID": "RD086",
+  "DateTime": {
+   "$date": "2025-01-10T17:12:08.657Z"
+  },
+  "Temperature_C": 26.3,
+  "Humidity_%": 71.8,
+  "Light_Lux": 567.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R086"
+ },
+ {
+  "Reading_ID": "RD087",
+  "DateTime": {
+   "$date": "2025-01-10T20:02:24.288Z"
+  },
+  "Temperature_C": 27.9,
+  "Humidity_%": 44.3,
+  "Light_Lux": 682.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R087"
+ },
+ {
+  "Reading_ID": "RD088",
+  "DateTime": {
+   "$date": "2025-01-10T22:52:39.919Z"
+  },
+  "Temperature_C": 28.0,
+  "Humidity_%": 74.5,
+  "Light_Lux": 143.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R088"
+ },
+ {
+  "Reading_ID": "RD089",
+  "DateTime": {
+   "$date": "2025-01-11T01:42:55.551Z"
+  },
+  "Temperature_C": 34.9,
+  "Humidity_%": 34.2,
+  "Light_Lux": 367.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R089"
+ },
+ {
+  "Reading_ID": "RD090",
+  "DateTime": {
+   "$date": "2025-01-11T04:33:11.182Z"
+  },
+  "Temperature_C": 16.0,
+  "Humidity_%": 74.6,
+  "Light_Lux": 582.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R090"
+ },
+ {
+  "Reading_ID": "RD091",
+  "DateTime": {
+   "$date": "2025-01-11T07:23:26.813Z"
+  },
+  "Temperature_C": 30.9,
+  "Humidity_%": 46.7,
+  "Light_Lux": 363.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R091"
+ },
+ {
+  "Reading_ID": "RD092",
+  "DateTime": {
+   "$date": "2025-01-11T10:13:42.444Z"
+  },
+  "Temperature_C": 26.9,
+  "Humidity_%": 39.5,
+  "Light_Lux": 950.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R092"
+ },
+ {
+  "Reading_ID": "RD093",
+  "DateTime": {
+   "$date": "2025-01-11T13:03:58.076Z"
+  },
+  "Temperature_C": 25.0,
+  "Humidity_%": 79.3,
+  "Light_Lux": 802.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R093"
+ },
+ {
+  "Reading_ID": "RD094",
+  "DateTime": {
+   "$date": "2025-01-11T15:54:13.707Z"
+  },
+  "Temperature_C": 17.0,
+  "Humidity_%": 73.2,
+  "Light_Lux": 597.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R094"
+ },
+ {
+  "Reading_ID": "RD095",
+  "DateTime": {
+   "$date": "2025-01-11T18:44:29.338Z"
+  },
+  "Temperature_C": 20.2,
+  "Humidity_%": 39.2,
+  "Light_Lux": 530.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R095"
+ },
+ {
+  "Reading_ID": "RD096",
+  "DateTime": {
+   "$date": "2025-01-11T21:34:44.969Z"
+  },
+  "Temperature_C": 29.2,
+  "Humidity_%": 55.3,
+  "Light_Lux": 638.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R096"
+ },
+ {
+  "Reading_ID": "RD097",
+  "DateTime": {
+   "$date": "2025-01-12T00:25:00.601Z"
+  },
+  "Temperature_C": 15.7,
+  "Humidity_%": 62.3,
+  "Light_Lux": 679.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R097"
+ },
+ {
+  "Reading_ID": "RD098",
+  "DateTime": {
+   "$date": "2025-01-12T03:15:16.232Z"
+  },
+  "Temperature_C": 33.3,
+  "Humidity_%": 48.0,
+  "Light_Lux": 644.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R098"
+ },
+ {
+  "Reading_ID": "RD099",
+  "DateTime": {
+   "$date": "2025-01-12T06:05:31.863Z"
+  },
+  "Temperature_C": 27.3,
+  "Humidity_%": 38.8,
+  "Light_Lux": 353.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R099"
+ },
+ {
+  "Reading_ID": "RD100",
+  "DateTime": {
+   "$date": "2025-01-12T08:55:47.494Z"
+  },
+  "Temperature_C": 28.4,
+  "Humidity_%": 54.5,
+  "Light_Lux": 284.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R100"
+ },
+ {
+  "Reading_ID": "RD101",
+  "DateTime": {
+   "$date": "2025-01-12T11:46:03.126Z"
+  },
+  "Temperature_C": 26.7,
+  "Humidity_%": 56.7,
+  "Light_Lux": 190.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R101"
+ },
+ {
+  "Reading_ID": "RD102",
+  "DateTime": {
+   "$date": "2025-01-12T14:36:18.757Z"
+  },
+  "Temperature_C": 24.1,
+  "Humidity_%": 54.2,
+  "Light_Lux": 998.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R102"
+ },
+ {
+  "Reading_ID": "RD103",
+  "DateTime": {
+   "$date": "2025-01-12T17:26:34.388Z"
+  },
+  "Temperature_C": 17.0,
+  "Humidity_%": 58.6,
+  "Light_Lux": 721.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R103"
+ },
+ {
+  "Reading_ID": "RD104",
+  "DateTime": {
+   "$date": "2025-01-12T20:16:50.020Z"
+  },
+  "Temperature_C": 17.9,
+  "Humidity_%": 35.4,
+  "Light_Lux": 813.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R104"
+ },
+ {
+  "Reading_ID": "RD105",
+  "DateTime": {
+   "$date": "2025-01-12T23:07:05.651Z"
+  },
+  "Temperature_C": 30.1,
+  "Humidity_%": 49.5,
+  "Light_Lux": 762.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R105"
+ },
+ {
+  "Reading_ID": "RD106",
+  "DateTime": {
+   "$date": "2025-01-13T01:57:21.282Z"
+  },
+  "Temperature_C": 27.0,
+  "Humidity_%": 57.1,
+  "Light_Lux": 670.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R106"
+ },
+ {
+  "Reading_ID": "RD107",
+  "DateTime": {
+   "$date": "2025-01-13T04:47:36.913Z"
+  },
+  "Temperature_C": 18.1,
+  "Humidity_%": 72.5,
+  "Light_Lux": 462.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R107"
+ },
+ {
+  "Reading_ID": "RD108",
+  "DateTime": {
+   "$date": "2025-01-13T07:37:52.545Z"
+  },
+  "Temperature_C": 29.5,
+  "Humidity_%": 40.5,
+  "Light_Lux": 280.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R108"
+ },
+ {
+  "Reading_ID": "RD109",
+  "DateTime": {
+   "$date": "2025-01-13T10:28:08.176Z"
+  },
+  "Temperature_C": 24.8,
+  "Humidity_%": 71.7,
+  "Light_Lux": 373.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R109"
+ },
+ {
+  "Reading_ID": "RD110",
+  "DateTime": {
+   "$date": "2025-01-13T13:18:23.807Z"
+  },
+  "Temperature_C": 21.4,
+  "Humidity_%": 34.2,
+  "Light_Lux": 743.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R110"
+ },
+ {
+  "Reading_ID": "RD111",
+  "DateTime": {
+   "$date": "2025-01-13T16:08:39.438Z"
+  },
+  "Temperature_C": 25.6,
+  "Humidity_%": 44.1,
+  "Light_Lux": 254.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R111"
+ },
+ {
+  "Reading_ID": "RD112",
+  "DateTime": {
+   "$date": "2025-01-13T18:58:55.070Z"
+  },
+  "Temperature_C": 33.5,
+  "Humidity_%": 76.7,
+  "Light_Lux": 940.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R112"
+ },
+ {
+  "Reading_ID": "RD113",
+  "DateTime": {
+   "$date": "2025-01-13T21:49:10.701Z"
+  },
+  "Temperature_C": 20.1,
+  "Humidity_%": 63.0,
+  "Light_Lux": 345.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R113"
+ },
+ {
+  "Reading_ID": "RD114",
+  "DateTime": {
+   "$date": "2025-01-14T00:39:26.332Z"
+  },
+  "Temperature_C": 22.6,
+  "Humidity_%": 79.8,
+  "Light_Lux": 658.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R114"
+ },
+ {
+  "Reading_ID": "RD115",
+  "DateTime": {
+   "$date": "2025-01-14T03:29:41.963Z"
+  },
+  "Temperature_C": 21.0,
+  "Humidity_%": 44.2,
+  "Light_Lux": 573.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R115"
+ },
+ {
+  "Reading_ID": "RD116",
+  "DateTime": {
+   "$date": "2025-01-14T06:19:57.595Z"
+  },
+  "Temperature_C": 26.7,
+  "Humidity_%": 33.3,
+  "Light_Lux": 222.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R116"
+ },
+ {
+  "Reading_ID": "RD117",
+  "DateTime": {
+   "$date": "2025-01-14T09:10:13.226Z"
+  },
+  "Temperature_C": 30.2,
+  "Humidity_%": 45.1,
+  "Light_Lux": 978.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R117"
+ },
+ {
+  "Reading_ID": "RD118",
+  "DateTime": {
+   "$date": "2025-01-14T12:00:28.857Z"
+  },
+  "Temperature_C": 29.2,
+  "Humidity_%": 55.3,
+  "Light_Lux": 636.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R118"
+ },
+ {
+  "Reading_ID": "RD119",
+  "DateTime": {
+   "$date": "2025-01-14T14:50:44.488Z"
+  },
+  "Temperature_C": 15.7,
+  "Humidity_%": 65.7,
+  "Light_Lux": 746.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R119"
+ },
+ {
+  "Reading_ID": "RD120",
+  "DateTime": {
+   "$date": "2025-01-14T17:41:00.120Z"
+  },
+  "Temperature_C": 31.8,
+  "Humidity_%": 54.1,
+  "Light_Lux": 423.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R120"
+ },
+ {
+  "Reading_ID": "RD121",
+  "DateTime": {
+   "$date": "2025-01-14T20:31:15.751Z"
+  },
+  "Temperature_C": 16.2,
+  "Humidity_%": 50.1,
+  "Light_Lux": 342.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R121"
+ },
+ {
+  "Reading_ID": "RD122",
+  "DateTime": {
+   "$date": "2025-01-14T23:21:31.382Z"
+  },
+  "Temperature_C": 32.5,
+  "Humidity_%": 79.1,
+  "Light_Lux": 835.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R122"
+ },
+ {
+  "Reading_ID": "RD123",
+  "DateTime": {
+   "$date": "2025-01-15T02:11:47.014Z"
+  },
+  "Temperature_C": 21.0,
+  "Humidity_%": 59.4,
+  "Light_Lux": 756.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R123"
+ },
+ {
+  "Reading_ID": "RD124",
+  "DateTime": {
+   "$date": "2025-01-15T05:02:02.645Z"
+  },
+  "Temperature_C": 16.2,
+  "Humidity_%": 39.8,
+  "Light_Lux": 271.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R124"
+ },
+ {
+  "Reading_ID": "RD125",
+  "DateTime": {
+   "$date": "2025-01-15T07:52:18.276Z"
+  },
+  "Temperature_C": 32.2,
+  "Humidity_%": 57.7,
+  "Light_Lux": 541.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R125"
+ },
+ {
+  "Reading_ID": "RD126",
+  "DateTime": {
+   "$date": "2025-01-15T10:42:33.907Z"
+  },
+  "Temperature_C": 17.5,
+  "Humidity_%": 70.3,
+  "Light_Lux": 926.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R126"
+ },
+ {
+  "Reading_ID": "RD127",
+  "DateTime": {
+   "$date": "2025-01-15T13:32:49.539Z"
+  },
+  "Temperature_C": 32.4,
+  "Humidity_%": 51.0,
+  "Light_Lux": 832.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R127"
+ },
+ {
+  "Reading_ID": "RD128",
+  "DateTime": {
+   "$date": "2025-01-15T16:23:05.170Z"
+  },
+  "Temperature_C": 34.0,
+  "Humidity_%": 31.0,
+  "Light_Lux": 816.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R128"
+ },
+ {
+  "Reading_ID": "RD129",
+  "DateTime": {
+   "$date": "2025-01-15T19:13:20.801Z"
+  },
+  "Temperature_C": 21.7,
+  "Humidity_%": 41.8,
+  "Light_Lux": 620.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R129"
+ },
+ {
+  "Reading_ID": "RD130",
+  "DateTime": {
+   "$date": "2025-01-15T22:03:36.432Z"
+  },
+  "Temperature_C": 19.5,
+  "Humidity_%": 34.8,
+  "Light_Lux": 551.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R130"
+ },
+ {
+  "Reading_ID": "RD131",
+  "DateTime": {
+   "$date": "2025-01-16T00:53:52.064Z"
+  },
+  "Temperature_C": 27.4,
+  "Humidity_%": 44.1,
+  "Light_Lux": 135.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R131"
+ },
+ {
+  "Reading_ID": "RD132",
+  "DateTime": {
+   "$date": "2025-01-16T03:44:07.695Z"
+  },
+  "Temperature_C": 19.1,
+  "Humidity_%": 78.2,
+  "Light_Lux": 509.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R132"
+ },
+ {
+  "Reading_ID": "RD133",
+  "DateTime": {
+   "$date": "2025-01-16T06:34:23.326Z"
+  },
+  "Temperature_C": 15.1,
+  "Humidity_%": 46.3,
+  "Light_Lux": 781.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R133"
+ },
+ {
+  "Reading_ID": "RD134",
+  "DateTime": {
+   "$date": "2025-01-16T09:24:38.957Z"
+  },
+  "Temperature_C": 29.8,
+  "Humidity_%": 76.3,
+  "Light_Lux": 221.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R134"
+ },
+ {
+  "Reading_ID": "RD135",
+  "DateTime": {
+   "$date": "2025-01-16T12:14:54.589Z"
+  },
+  "Temperature_C": 16.7,
+  "Humidity_%": 53.5,
+  "Light_Lux": 678.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R135"
+ },
+ {
+  "Reading_ID": "RD136",
+  "DateTime": {
+   "$date": "2025-01-16T15:05:10.220Z"
+  },
+  "Temperature_C": 22.2,
+  "Humidity_%": 69.8,
+  "Light_Lux": 756.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R136"
+ },
+ {
+  "Reading_ID": "RD137",
+  "DateTime": {
+   "$date": "2025-01-16T17:55:25.851Z"
+  },
+  "Temperature_C": 15.5,
+  "Humidity_%": 65.4,
+  "Light_Lux": 135.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R137"
+ },
+ {
+  "Reading_ID": "RD138",
+  "DateTime": {
+   "$date": "2025-01-16T20:45:41.482Z"
+  },
+  "Temperature_C": 25.7,
+  "Humidity_%": 59.7,
+  "Light_Lux": 825.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R138"
+ },
+ {
+  "Reading_ID": "RD139",
+  "DateTime": {
+   "$date": "2025-01-16T23:35:57.114Z"
+  },
+  "Temperature_C": 18.3,
+  "Humidity_%": 54.6,
+  "Light_Lux": 449.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R139"
+ },
+ {
+  "Reading_ID": "RD140",
+  "DateTime": {
+   "$date": "2025-01-17T02:26:12.745Z"
+  },
+  "Temperature_C": 15.3,
+  "Humidity_%": 47.5,
+  "Light_Lux": 409.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R140"
+ },
+ {
+  "Reading_ID": "RD141",
+  "DateTime": {
+   "$date": "2025-01-17T05:16:28.376Z"
+  },
+  "Temperature_C": 34.8,
+  "Humidity_%": 57.2,
+  "Light_Lux": 262.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R141"
+ },
+ {
+  "Reading_ID": "RD142",
+  "DateTime": {
+   "$date": "2025-01-17T08:06:44.008Z"
+  },
+  "Temperature_C": 27.2,
+  "Humidity_%": 48.5,
+  "Light_Lux": 280.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R142"
+ },
+ {
+  "Reading_ID": "RD143",
+  "DateTime": {
+   "$date": "2025-01-17T10:56:59.639Z"
+  },
+  "Temperature_C": 30.1,
+  "Humidity_%": 62.4,
+  "Light_Lux": 455.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R143"
+ },
+ {
+  "Reading_ID": "RD144",
+  "DateTime": {
+   "$date": "2025-01-17T13:47:15.270Z"
+  },
+  "Temperature_C": 29.5,
+  "Humidity_%": 52.1,
+  "Light_Lux": 837.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R144"
+ },
+ {
+  "Reading_ID": "RD145",
+  "DateTime": {
+   "$date": "2025-01-17T16:37:30.901Z"
+  },
+  "Temperature_C": 23.7,
+  "Humidity_%": 45.1,
+  "Light_Lux": 844.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R145"
+ },
+ {
+  "Reading_ID": "RD146",
+  "DateTime": {
+   "$date": "2025-01-17T19:27:46.533Z"
+  },
+  "Temperature_C": 32.2,
+  "Humidity_%": 57.1,
+  "Light_Lux": 621.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R146"
+ },
+ {
+  "Reading_ID": "RD147",
+  "DateTime": {
+   "$date": "2025-01-17T22:18:02.164Z"
+  },
+  "Temperature_C": 23.0,
+  "Humidity_%": 71.9,
+  "Light_Lux": 194.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R147"
+ },
+ {
+  "Reading_ID": "RD148",
+  "DateTime": {
+   "$date": "2025-01-18T01:08:17.795Z"
+  },
+  "Temperature_C": 25.0,
+  "Humidity_%": 61.7,
+  "Light_Lux": 333.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R148"
+ },
+ {
+  "Reading_ID": "RD149",
+  "DateTime": {
+   "$date": "2025-01-18T03:58:33.426Z"
+  },
+  "Temperature_C": 22.6,
+  "Humidity_%": 33.1,
+  "Light_Lux": 213.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R149"
+ },
+ {
+  "Reading_ID": "RD150",
+  "DateTime": {
+   "$date": "2025-01-18T06:48:49.058Z"
+  },
+  "Temperature_C": 23.3,
+  "Humidity_%": 62.9,
+  "Light_Lux": 601.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R150"
+ },
+ {
+  "Reading_ID": "RD151",
+  "DateTime": {
+   "$date": "2025-01-18T09:39:04.689Z"
+  },
+  "Temperature_C": 27.4,
+  "Humidity_%": 58.2,
+  "Light_Lux": 654.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R151"
+ },
+ {
+  "Reading_ID": "RD152",
+  "DateTime": {
+   "$date": "2025-01-18T12:29:20.320Z"
+  },
+  "Temperature_C": 26.8,
+  "Humidity_%": 63.8,
+  "Light_Lux": 189.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R152"
+ },
+ {
+  "Reading_ID": "RD153",
+  "DateTime": {
+   "$date": "2025-01-18T15:19:35.951Z"
+  },
+  "Temperature_C": 26.0,
+  "Humidity_%": 37.1,
+  "Light_Lux": 235.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R153"
+ },
+ {
+  "Reading_ID": "RD154",
+  "DateTime": {
+   "$date": "2025-01-18T18:09:51.583Z"
+  },
+  "Temperature_C": 17.8,
+  "Humidity_%": 32.1,
+  "Light_Lux": 862.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R154"
+ },
+ {
+  "Reading_ID": "RD155",
+  "DateTime": {
+   "$date": "2025-01-18T21:00:07.214Z"
+  },
+  "Temperature_C": 28.5,
+  "Humidity_%": 33.3,
+  "Light_Lux": 518.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R155"
+ },
+ {
+  "Reading_ID": "RD156",
+  "DateTime": {
+   "$date": "2025-01-18T23:50:22.845Z"
+  },
+  "Temperature_C": 16.3,
+  "Humidity_%": 53.2,
+  "Light_Lux": 819.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R156"
+ },
+ {
+  "Reading_ID": "RD157",
+  "DateTime": {
+   "$date": "2025-01-19T02:40:38.476Z"
+  },
+  "Temperature_C": 16.4,
+  "Humidity_%": 56.7,
+  "Light_Lux": 655.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R157"
+ },
+ {
+  "Reading_ID": "RD158",
+  "DateTime": {
+   "$date": "2025-01-19T05:30:54.108Z"
+  },
+  "Temperature_C": 15.3,
+  "Humidity_%": 55.3,
+  "Light_Lux": 735.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R158"
+ },
+ {
+  "Reading_ID": "RD159",
+  "DateTime": {
+   "$date": "2025-01-19T08:21:09.739Z"
+  },
+  "Temperature_C": 30.6,
+  "Humidity_%": 41.7,
+  "Light_Lux": 220.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R159"
+ },
+ {
+  "Reading_ID": "RD160",
+  "DateTime": {
+   "$date": "2025-01-19T11:11:25.370Z"
+  },
+  "Temperature_C": 31.6,
+  "Humidity_%": 47.4,
+  "Light_Lux": 423.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R160"
+ },
+ {
+  "Reading_ID": "RD161",
+  "DateTime": {
+   "$date": "2025-01-19T14:01:41.002Z"
+  },
+  "Temperature_C": 28.4,
+  "Humidity_%": 32.3,
+  "Light_Lux": 561.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R161"
+ },
+ {
+  "Reading_ID": "RD162",
+  "DateTime": {
+   "$date": "2025-01-19T16:51:56.633Z"
+  },
+  "Temperature_C": 29.6,
+  "Humidity_%": 59.8,
+  "Light_Lux": 150.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R162"
+ },
+ {
+  "Reading_ID": "RD163",
+  "DateTime": {
+   "$date": "2025-01-19T19:42:12.264Z"
+  },
+  "Temperature_C": 21.6,
+  "Humidity_%": 47.2,
+  "Light_Lux": 674.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R163"
+ },
+ {
+  "Reading_ID": "RD164",
+  "DateTime": {
+   "$date": "2025-01-19T22:32:27.895Z"
+  },
+  "Temperature_C": 20.8,
+  "Humidity_%": 55.8,
+  "Light_Lux": 198.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R164"
+ },
+ {
+  "Reading_ID": "RD165",
+  "DateTime": {
+   "$date": "2025-01-20T01:22:43.527Z"
+  },
+  "Temperature_C": 17.6,
+  "Humidity_%": 52.1,
+  "Light_Lux": 929.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R165"
+ },
+ {
+  "Reading_ID": "RD166",
+  "DateTime": {
+   "$date": "2025-01-20T04:12:59.158Z"
+  },
+  "Temperature_C": 18.4,
+  "Humidity_%": 45.8,
+  "Light_Lux": 537.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R166"
+ },
+ {
+  "Reading_ID": "RD167",
+  "DateTime": {
+   "$date": "2025-01-20T07:03:14.789Z"
+  },
+  "Temperature_C": 16.4,
+  "Humidity_%": 42.4,
+  "Light_Lux": 508.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R167"
+ },
+ {
+  "Reading_ID": "RD168",
+  "DateTime": {
+   "$date": "2025-01-20T09:53:30.420Z"
+  },
+  "Temperature_C": 20.1,
+  "Humidity_%": 79.6,
+  "Light_Lux": 268.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R168"
+ },
+ {
+  "Reading_ID": "RD169",
+  "DateTime": {
+   "$date": "2025-01-20T12:43:46.052Z"
+  },
+  "Temperature_C": 25.4,
+  "Humidity_%": 72.9,
+  "Light_Lux": 733.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R169"
+ },
+ {
+  "Reading_ID": "RD170",
+  "DateTime": {
+   "$date": "2025-01-20T15:34:01.683Z"
+  },
+  "Temperature_C": 19.8,
+  "Humidity_%": 32.4,
+  "Light_Lux": 807.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R170"
+ },
+ {
+  "Reading_ID": "RD171",
+  "DateTime": {
+   "$date": "2025-01-20T18:24:17.314Z"
+  },
+  "Temperature_C": 34.0,
+  "Humidity_%": 58.6,
+  "Light_Lux": 336.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R171"
+ },
+ {
+  "Reading_ID": "RD172",
+  "DateTime": {
+   "$date": "2025-01-20T21:14:32.945Z"
+  },
+  "Temperature_C": 32.9,
+  "Humidity_%": 37.1,
+  "Light_Lux": 349.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R172"
+ },
+ {
+  "Reading_ID": "RD173",
+  "DateTime": {
+   "$date": "2025-01-21T00:04:48.577Z"
+  },
+  "Temperature_C": 22.7,
+  "Humidity_%": 68.5,
+  "Light_Lux": 971.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R173"
+ },
+ {
+  "Reading_ID": "RD174",
+  "DateTime": {
+   "$date": "2025-01-21T02:55:04.208Z"
+  },
+  "Temperature_C": 33.0,
+  "Humidity_%": 54.5,
+  "Light_Lux": 330.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R174"
+ },
+ {
+  "Reading_ID": "RD175",
+  "DateTime": {
+   "$date": "2025-01-21T05:45:19.839Z"
+  },
+  "Temperature_C": 21.7,
+  "Humidity_%": 32.6,
+  "Light_Lux": 511.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R175"
+ },
+ {
+  "Reading_ID": "RD176",
+  "DateTime": {
+   "$date": "2025-01-21T08:35:35.470Z"
+  },
+  "Temperature_C": 26.3,
+  "Humidity_%": 33.4,
+  "Light_Lux": 500.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R176"
+ },
+ {
+  "Reading_ID": "RD177",
+  "DateTime": {
+   "$date": "2025-01-21T11:25:51.102Z"
+  },
+  "Temperature_C": 32.0,
+  "Humidity_%": 66.0,
+  "Light_Lux": 808.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R177"
+ },
+ {
+  "Reading_ID": "RD178",
+  "DateTime": {
+   "$date": "2025-01-21T14:16:06.733Z"
+  },
+  "Temperature_C": 24.2,
+  "Humidity_%": 72.4,
+  "Light_Lux": 863.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R178"
+ },
+ {
+  "Reading_ID": "RD179",
+  "DateTime": {
+   "$date": "2025-01-21T17:06:22.364Z"
+  },
+  "Temperature_C": 26.8,
+  "Humidity_%": 75.2,
+  "Light_Lux": 368.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R179"
+ },
+ {
+  "Reading_ID": "RD180",
+  "DateTime": {
+   "$date": "2025-01-21T19:56:37.995Z"
+  },
+  "Temperature_C": 17.1,
+  "Humidity_%": 47.6,
+  "Light_Lux": 459.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R180"
+ },
+ {
+  "Reading_ID": "RD181",
+  "DateTime": {
+   "$date": "2025-01-21T22:46:53.627Z"
+  },
+  "Temperature_C": 20.9,
+  "Humidity_%": 40.0,
+  "Light_Lux": 444.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R181"
+ },
+ {
+  "Reading_ID": "RD182",
+  "DateTime": {
+   "$date": "2025-01-22T01:37:09.258Z"
+  },
+  "Temperature_C": 34.8,
+  "Humidity_%": 30.6,
+  "Light_Lux": 975.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R182"
+ },
+ {
+  "Reading_ID": "RD183",
+  "DateTime": {
+   "$date": "2025-01-22T04:27:24.889Z"
+  },
+  "Temperature_C": 15.6,
+  "Humidity_%": 50.9,
+  "Light_Lux": 622.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R183"
+ },
+ {
+  "Reading_ID": "RD184",
+  "DateTime": {
+   "$date": "2025-01-22T07:17:40.521Z"
+  },
+  "Temperature_C": 25.1,
+  "Humidity_%": 66.0,
+  "Light_Lux": 547.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R184"
+ },
+ {
+  "Reading_ID": "RD185",
+  "DateTime": {
+   "$date": "2025-01-22T10:07:56.152Z"
+  },
+  "Temperature_C": 33.6,
+  "Humidity_%": 61.6,
+  "Light_Lux": 894.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R185"
+ },
+ {
+  "Reading_ID": "RD186",
+  "DateTime": {
+   "$date": "2025-01-22T12:58:11.783Z"
+  },
+  "Temperature_C": 18.6,
+  "Humidity_%": 66.0,
+  "Light_Lux": 194.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R186"
+ },
+ {
+  "Reading_ID": "RD187",
+  "DateTime": {
+   "$date": "2025-01-22T15:48:27.414Z"
+  },
+  "Temperature_C": 18.0,
+  "Humidity_%": 70.1,
+  "Light_Lux": 870.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R187"
+ },
+ {
+  "Reading_ID": "RD188",
+  "DateTime": {
+   "$date": "2025-01-22T18:38:43.046Z"
+  },
+  "Temperature_C": 16.3,
+  "Humidity_%": 58.9,
+  "Light_Lux": 923.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R188"
+ },
+ {
+  "Reading_ID": "RD189",
+  "DateTime": {
+   "$date": "2025-01-22T21:28:58.677Z"
+  },
+  "Temperature_C": 21.9,
+  "Humidity_%": 45.7,
+  "Light_Lux": 319.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R189"
+ },
+ {
+  "Reading_ID": "RD190",
+  "DateTime": {
+   "$date": "2025-01-23T00:19:14.308Z"
+  },
+  "Temperature_C": 20.2,
+  "Humidity_%": 31.2,
+  "Light_Lux": 214.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R190"
+ },
+ {
+  "Reading_ID": "RD191",
+  "DateTime": {
+   "$date": "2025-01-23T03:09:29.939Z"
+  },
+  "Temperature_C": 26.6,
+  "Humidity_%": 79.6,
+  "Light_Lux": 600.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R191"
+ },
+ {
+  "Reading_ID": "RD192",
+  "DateTime": {
+   "$date": "2025-01-23T05:59:45.571Z"
+  },
+  "Temperature_C": 24.3,
+  "Humidity_%": 79.3,
+  "Light_Lux": 175.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R192"
+ },
+ {
+  "Reading_ID": "RD193",
+  "DateTime": {
+   "$date": "2025-01-23T08:50:01.202Z"
+  },
+  "Temperature_C": 31.8,
+  "Humidity_%": 52.2,
+  "Light_Lux": 638.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R193"
+ },
+ {
+  "Reading_ID": "RD194",
+  "DateTime": {
+   "$date": "2025-01-23T11:40:16.833Z"
+  },
+  "Temperature_C": 34.6,
+  "Humidity_%": 77.8,
+  "Light_Lux": 292.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R194"
+ },
+ {
+  "Reading_ID": "RD195",
+  "DateTime": {
+   "$date": "2025-01-23T14:30:32.464Z"
+  },
+  "Temperature_C": 29.0,
+  "Humidity_%": 37.1,
+  "Light_Lux": 854.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R195"
+ },
+ {
+  "Reading_ID": "RD196",
+  "DateTime": {
+   "$date": "2025-01-23T17:20:48.096Z"
+  },
+  "Temperature_C": 29.0,
+  "Humidity_%": 73.0,
+  "Light_Lux": 695.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R196"
+ },
+ {
+  "Reading_ID": "RD197",
+  "DateTime": {
+   "$date": "2025-01-23T20:11:03.727Z"
+  },
+  "Temperature_C": 32.1,
+  "Humidity_%": 35.6,
+  "Light_Lux": 527.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R197"
+ },
+ {
+  "Reading_ID": "RD198",
+  "DateTime": {
+   "$date": "2025-01-23T23:01:19.358Z"
+  },
+  "Temperature_C": 32.5,
+  "Humidity_%": 70.5,
+  "Light_Lux": 754.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R198"
+ },
+ {
+  "Reading_ID": "RD199",
+  "DateTime": {
+   "$date": "2025-01-24T01:51:34.989Z"
+  },
+  "Temperature_C": 24.9,
+  "Humidity_%": 79.1,
+  "Light_Lux": 138.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R199"
+ },
+ {
+  "Reading_ID": "RD200",
+  "DateTime": {
+   "$date": "2025-01-24T04:41:50.621Z"
+  },
+  "Temperature_C": 31.0,
+  "Humidity_%": 48.5,
+  "Light_Lux": 937.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R200"
+ },
+ {
+  "Reading_ID": "RD201",
+  "DateTime": {
+   "$date": "2025-01-24T07:32:06.252Z"
+  },
+  "Temperature_C": 15.7,
+  "Humidity_%": 40.7,
+  "Light_Lux": 678.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R201"
+ },
+ {
+  "Reading_ID": "RD202",
+  "DateTime": {
+   "$date": "2025-01-24T10:22:21.883Z"
+  },
+  "Temperature_C": 21.8,
+  "Humidity_%": 72.9,
+  "Light_Lux": 838.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R202"
+ },
+ {
+  "Reading_ID": "RD203",
+  "DateTime": {
+   "$date": "2025-01-24T13:12:37.515Z"
+  },
+  "Temperature_C": 34.8,
+  "Humidity_%": 76.3,
+  "Light_Lux": 621.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R203"
+ },
+ {
+  "Reading_ID": "RD204",
+  "DateTime": {
+   "$date": "2025-01-24T16:02:53.146Z"
+  },
+  "Temperature_C": 29.5,
+  "Humidity_%": 62.4,
+  "Light_Lux": 847.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R204"
+ },
+ {
+  "Reading_ID": "RD205",
+  "DateTime": {
+   "$date": "2025-01-24T18:53:08.777Z"
+  },
+  "Temperature_C": 24.5,
+  "Humidity_%": 34.1,
+  "Light_Lux": 221.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R205"
+ },
+ {
+  "Reading_ID": "RD206",
+  "DateTime": {
+   "$date": "2025-01-24T21:43:24.408Z"
+  },
+  "Temperature_C": 20.1,
+  "Humidity_%": 66.4,
+  "Light_Lux": 612.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R206"
+ },
+ {
+  "Reading_ID": "RD207",
+  "DateTime": {
+   "$date": "2025-01-25T00:33:40.040Z"
+  },
+  "Temperature_C": 32.9,
+  "Humidity_%": 72.9,
+  "Light_Lux": 746.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R207"
+ },
+ {
+  "Reading_ID": "RD208",
+  "DateTime": {
+   "$date": "2025-01-25T03:23:55.671Z"
+  },
+  "Temperature_C": 28.2,
+  "Humidity_%": 61.5,
+  "Light_Lux": 736.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R208"
+ },
+ {
+  "Reading_ID": "RD209",
+  "DateTime": {
+   "$date": "2025-01-25T06:14:11.302Z"
+  },
+  "Temperature_C": 23.0,
+  "Humidity_%": 71.4,
+  "Light_Lux": 943.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R209"
+ },
+ {
+  "Reading_ID": "RD210",
+  "DateTime": {
+   "$date": "2025-01-25T09:04:26.933Z"
+  },
+  "Temperature_C": 22.1,
+  "Humidity_%": 68.8,
+  "Light_Lux": 605.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R210"
+ },
+ {
+  "Reading_ID": "RD211",
+  "DateTime": {
+   "$date": "2025-01-25T11:54:42.565Z"
+  },
+  "Temperature_C": 32.1,
+  "Humidity_%": 57.9,
+  "Light_Lux": 103.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R211"
+ },
+ {
+  "Reading_ID": "RD212",
+  "DateTime": {
+   "$date": "2025-01-25T14:44:58.196Z"
+  },
+  "Temperature_C": 30.9,
+  "Humidity_%": 59.2,
+  "Light_Lux": 258.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R212"
+ },
+ {
+  "Reading_ID": "RD213",
+  "DateTime": {
+   "$date": "2025-01-25T17:35:13.827Z"
+  },
+  "Temperature_C": 26.7,
+  "Humidity_%": 73.0,
+  "Light_Lux": 553.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R213"
+ },
+ {
+  "Reading_ID": "RD214",
+  "DateTime": {
+   "$date": "2025-01-25T20:25:29.458Z"
+  },
+  "Temperature_C": 29.6,
+  "Humidity_%": 31.5,
+  "Light_Lux": 537.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R214"
+ },
+ {
+  "Reading_ID": "RD215",
+  "DateTime": {
+   "$date": "2025-01-25T23:15:45.090Z"
+  },
+  "Temperature_C": 30.6,
+  "Humidity_%": 31.1,
+  "Light_Lux": 667.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R215"
+ },
+ {
+  "Reading_ID": "RD216",
+  "DateTime": {
+   "$date": "2025-01-26T02:06:00.721Z"
+  },
+  "Temperature_C": 16.4,
+  "Humidity_%": 44.3,
+  "Light_Lux": 583.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R216"
+ },
+ {
+  "Reading_ID": "RD217",
+  "DateTime": {
+   "$date": "2025-01-26T04:56:16.352Z"
+  },
+  "Temperature_C": 17.2,
+  "Humidity_%": 73.2,
+  "Light_Lux": 886.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R217"
+ },
+ {
+  "Reading_ID": "RD218",
+  "DateTime": {
+   "$date": "2025-01-26T07:46:31.983Z"
+  },
+  "Temperature_C": 25.5,
+  "Humidity_%": 36.2,
+  "Light_Lux": 272.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R218"
+ },
+ {
+  "Reading_ID": "RD219",
+  "DateTime": {
+   "$date": "2025-01-26T10:36:47.615Z"
+  },
+  "Temperature_C": 27.1,
+  "Humidity_%": 58.4,
+  "Light_Lux": 240.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R219"
+ },
+ {
+  "Reading_ID": "RD220",
+  "DateTime": {
+   "$date": "2025-01-26T13:27:03.246Z"
+  },
+  "Temperature_C": 33.7,
+  "Humidity_%": 75.8,
+  "Light_Lux": 843.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R220"
+ },
+ {
+  "Reading_ID": "RD221",
+  "DateTime": {
+   "$date": "2025-01-26T16:17:18.877Z"
+  },
+  "Temperature_C": 23.5,
+  "Humidity_%": 44.4,
+  "Light_Lux": 256.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R221"
+ },
+ {
+  "Reading_ID": "RD222",
+  "DateTime": {
+   "$date": "2025-01-26T19:07:34.509Z"
+  },
+  "Temperature_C": 15.7,
+  "Humidity_%": 64.1,
+  "Light_Lux": 848.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R222"
+ },
+ {
+  "Reading_ID": "RD223",
+  "DateTime": {
+   "$date": "2025-01-26T21:57:50.140Z"
+  },
+  "Temperature_C": 21.3,
+  "Humidity_%": 46.8,
+  "Light_Lux": 956.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R223"
+ },
+ {
+  "Reading_ID": "RD224",
+  "DateTime": {
+   "$date": "2025-01-27T00:48:05.771Z"
+  },
+  "Temperature_C": 26.3,
+  "Humidity_%": 46.5,
+  "Light_Lux": 552.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R224"
+ },
+ {
+  "Reading_ID": "RD225",
+  "DateTime": {
+   "$date": "2025-01-27T03:38:21.402Z"
+  },
+  "Temperature_C": 31.3,
+  "Humidity_%": 58.8,
+  "Light_Lux": 577.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R225"
+ },
+ {
+  "Reading_ID": "RD226",
+  "DateTime": {
+   "$date": "2025-01-27T06:28:37.034Z"
+  },
+  "Temperature_C": 18.6,
+  "Humidity_%": 55.0,
+  "Light_Lux": 375.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R226"
+ },
+ {
+  "Reading_ID": "RD227",
+  "DateTime": {
+   "$date": "2025-01-27T09:18:52.665Z"
+  },
+  "Temperature_C": 33.3,
+  "Humidity_%": 56.5,
+  "Light_Lux": 457.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R227"
+ },
+ {
+  "Reading_ID": "RD228",
+  "DateTime": {
+   "$date": "2025-01-27T12:09:08.296Z"
+  },
+  "Temperature_C": 29.6,
+  "Humidity_%": 58.1,
+  "Light_Lux": 974.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R228"
+ },
+ {
+  "Reading_ID": "RD229",
+  "DateTime": {
+   "$date": "2025-01-27T14:59:23.927Z"
+  },
+  "Temperature_C": 17.5,
+  "Humidity_%": 54.4,
+  "Light_Lux": 558.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R229"
+ },
+ {
+  "Reading_ID": "RD230",
+  "DateTime": {
+   "$date": "2025-01-27T17:49:39.559Z"
+  },
+  "Temperature_C": 18.0,
+  "Humidity_%": 79.3,
+  "Light_Lux": 332.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R230"
+ },
+ {
+  "Reading_ID": "RD231",
+  "DateTime": {
+   "$date": "2025-01-27T20:39:55.190Z"
+  },
+  "Temperature_C": 25.7,
+  "Humidity_%": 60.5,
+  "Light_Lux": 834.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R231"
+ },
+ {
+  "Reading_ID": "RD232",
+  "DateTime": {
+   "$date": "2025-01-27T23:30:10.821Z"
+  },
+  "Temperature_C": 18.5,
+  "Humidity_%": 32.5,
+  "Light_Lux": 757.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R232"
+ },
+ {
+  "Reading_ID": "RD233",
+  "DateTime": {
+   "$date": "2025-01-28T02:20:26.452Z"
+  },
+  "Temperature_C": 31.0,
+  "Humidity_%": 69.8,
+  "Light_Lux": 357.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R233"
+ },
+ {
+  "Reading_ID": "RD234",
+  "DateTime": {
+   "$date": "2025-01-28T05:10:42.084Z"
+  },
+  "Temperature_C": 21.5,
+  "Humidity_%": 34.4,
+  "Light_Lux": 848.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R234"
+ },
+ {
+  "Reading_ID": "RD235",
+  "DateTime": {
+   "$date": "2025-01-28T08:00:57.715Z"
+  },
+  "Temperature_C": 22.0,
+  "Humidity_%": 70.0,
+  "Light_Lux": 170.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R235"
+ },
+ {
+  "Reading_ID": "RD236",
+  "DateTime": {
+   "$date": "2025-01-28T10:51:13.346Z"
+  },
+  "Temperature_C": 21.0,
+  "Humidity_%": 62.0,
+  "Light_Lux": 125.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R236"
+ },
+ {
+  "Reading_ID": "RD237",
+  "DateTime": {
+   "$date": "2025-01-28T13:41:28.977Z"
+  },
+  "Temperature_C": 27.7,
+  "Humidity_%": 77.3,
+  "Light_Lux": 369.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R237"
+ },
+ {
+  "Reading_ID": "RD238",
+  "DateTime": {
+   "$date": "2025-01-28T16:31:44.609Z"
+  },
+  "Temperature_C": 22.9,
+  "Humidity_%": 43.7,
+  "Light_Lux": 918.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R238"
+ },
+ {
+  "Reading_ID": "RD239",
+  "DateTime": {
+   "$date": "2025-01-28T19:22:00.240Z"
+  },
+  "Temperature_C": 29.9,
+  "Humidity_%": 64.7,
+  "Light_Lux": 995.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R239"
+ },
+ {
+  "Reading_ID": "RD240",
+  "DateTime": {
+   "$date": "2025-01-28T22:12:15.871Z"
+  },
+  "Temperature_C": 19.1,
+  "Humidity_%": 38.7,
+  "Light_Lux": 809.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R240"
+ },
+ {
+  "Reading_ID": "RD241",
+  "DateTime": {
+   "$date": "2025-01-29T01:02:31.503Z"
+  },
+  "Temperature_C": 15.3,
+  "Humidity_%": 66.4,
+  "Light_Lux": 448.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R241"
+ },
+ {
+  "Reading_ID": "RD242",
+  "DateTime": {
+   "$date": "2025-01-29T03:52:47.134Z"
+  },
+  "Temperature_C": 20.7,
+  "Humidity_%": 74.9,
+  "Light_Lux": 271.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R242"
+ },
+ {
+  "Reading_ID": "RD243",
+  "DateTime": {
+   "$date": "2025-01-29T06:43:02.765Z"
+  },
+  "Temperature_C": 29.3,
+  "Humidity_%": 49.6,
+  "Light_Lux": 538.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R243"
+ },
+ {
+  "Reading_ID": "RD244",
+  "DateTime": {
+   "$date": "2025-01-29T09:33:18.396Z"
+  },
+  "Temperature_C": 31.5,
+  "Humidity_%": 41.5,
+  "Light_Lux": 329.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R244"
+ },
+ {
+  "Reading_ID": "RD245",
+  "DateTime": {
+   "$date": "2025-01-29T12:23:34.028Z"
+  },
+  "Temperature_C": 22.5,
+  "Humidity_%": 54.3,
+  "Light_Lux": 851.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R245"
+ },
+ {
+  "Reading_ID": "RD246",
+  "DateTime": {
+   "$date": "2025-01-29T15:13:49.659Z"
+  },
+  "Temperature_C": 29.8,
+  "Humidity_%": 72.2,
+  "Light_Lux": 845.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R246"
+ },
+ {
+  "Reading_ID": "RD247",
+  "DateTime": {
+   "$date": "2025-01-29T18:04:05.290Z"
+  },
+  "Temperature_C": 31.1,
+  "Humidity_%": 36.7,
+  "Light_Lux": 512.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R247"
+ },
+ {
+  "Reading_ID": "RD248",
+  "DateTime": {
+   "$date": "2025-01-29T20:54:20.921Z"
+  },
+  "Temperature_C": 26.9,
+  "Humidity_%": 62.9,
+  "Light_Lux": 598.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R248"
+ },
+ {
+  "Reading_ID": "RD249",
+  "DateTime": {
+   "$date": "2025-01-29T23:44:36.553Z"
+  },
+  "Temperature_C": 25.9,
+  "Humidity_%": 67.4,
+  "Light_Lux": 149.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R249"
+ },
+ {
+  "Reading_ID": "RD250",
+  "DateTime": {
+   "$date": "2025-01-30T02:34:52.184Z"
+  },
+  "Temperature_C": 15.4,
+  "Humidity_%": 75.8,
+  "Light_Lux": 459.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R250"
+ },
+ {
+  "Reading_ID": "RD251",
+  "DateTime": {
+   "$date": "2025-01-30T05:25:07.815Z"
+  },
+  "Temperature_C": 23.2,
+  "Humidity_%": 68.3,
+  "Light_Lux": 282.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R251"
+ },
+ {
+  "Reading_ID": "RD252",
+  "DateTime": {
+   "$date": "2025-01-30T08:15:23.446Z"
+  },
+  "Temperature_C": 29.7,
+  "Humidity_%": 55.8,
+  "Light_Lux": 337.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R252"
+ },
+ {
+  "Reading_ID": "RD253",
+  "DateTime": {
+   "$date": "2025-01-30T11:05:39.078Z"
+  },
+  "Temperature_C": 26.9,
+  "Humidity_%": 42.0,
+  "Light_Lux": 572.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R253"
+ },
+ {
+  "Reading_ID": "RD254",
+  "DateTime": {
+   "$date": "2025-01-30T13:55:54.709Z"
+  },
+  "Temperature_C": 32.2,
+  "Humidity_%": 52.5,
+  "Light_Lux": 617.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R254"
+ },
+ {
+  "Reading_ID": "RD255",
+  "DateTime": {
+   "$date": "2025-01-30T16:46:10.340Z"
+  },
+  "Temperature_C": 22.8,
+  "Humidity_%": 46.4,
+  "Light_Lux": 342.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R255"
+ },
+ {
+  "Reading_ID": "RD256",
+  "DateTime": {
+   "$date": "2025-01-30T19:36:25.971Z"
+  },
+  "Temperature_C": 33.9,
+  "Humidity_%": 59.2,
+  "Light_Lux": 109.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R256"
+ },
+ {
+  "Reading_ID": "RD257",
+  "DateTime": {
+   "$date": "2025-01-30T22:26:41.603Z"
+  },
+  "Temperature_C": 27.0,
+  "Humidity_%": 46.3,
+  "Light_Lux": 355.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R257"
+ },
+ {
+  "Reading_ID": "RD258",
+  "DateTime": {
+   "$date": "2025-01-31T01:16:57.234Z"
+  },
+  "Temperature_C": 29.6,
+  "Humidity_%": 70.6,
+  "Light_Lux": 521.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R258"
+ },
+ {
+  "Reading_ID": "RD259",
+  "DateTime": {
+   "$date": "2025-01-31T04:07:12.865Z"
+  },
+  "Temperature_C": 29.3,
+  "Humidity_%": 49.9,
+  "Light_Lux": 833.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R259"
+ },
+ {
+  "Reading_ID": "RD260",
+  "DateTime": {
+   "$date": "2025-01-31T06:57:28.496Z"
+  },
+  "Temperature_C": 18.8,
+  "Humidity_%": 60.4,
+  "Light_Lux": 756.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R260"
+ },
+ {
+  "Reading_ID": "RD261",
+  "DateTime": {
+   "$date": "2025-01-31T09:47:44.128Z"
+  },
+  "Temperature_C": 20.2,
+  "Humidity_%": 68.9,
+  "Light_Lux": 212.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R261"
+ },
+ {
+  "Reading_ID": "RD262",
+  "DateTime": {
+   "$date": "2025-01-31T12:37:59.759Z"
+  },
+  "Temperature_C": 25.2,
+  "Humidity_%": 41.6,
+  "Light_Lux": 979.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R262"
+ },
+ {
+  "Reading_ID": "RD263",
+  "DateTime": {
+   "$date": "2025-01-31T15:28:15.390Z"
+  },
+  "Temperature_C": 34.2,
+  "Humidity_%": 54.6,
+  "Light_Lux": 958.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R263"
+ },
+ {
+  "Reading_ID": "RD264",
+  "DateTime": {
+   "$date": "2025-01-31T18:18:31.022Z"
+  },
+  "Temperature_C": 31.2,
+  "Humidity_%": 69.1,
+  "Light_Lux": 183.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R264"
+ },
+ {
+  "Reading_ID": "RD265",
+  "DateTime": {
+   "$date": "2025-01-31T21:08:46.653Z"
+  },
+  "Temperature_C": 31.4,
+  "Humidity_%": 30.1,
+  "Light_Lux": 228.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R265"
+ },
+ {
+  "Reading_ID": "RD266",
+  "DateTime": {
+   "$date": "2025-01-31T23:59:02.284Z"
+  },
+  "Temperature_C": 17.2,
+  "Humidity_%": 40.0,
+  "Light_Lux": 367.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R266"
+ },
+ {
+  "Reading_ID": "RD267",
+  "DateTime": {
+   "$date": "2025-02-01T02:49:17.915Z"
+  },
+  "Temperature_C": 33.3,
+  "Humidity_%": 48.8,
+  "Light_Lux": 402.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R267"
+ },
+ {
+  "Reading_ID": "RD268",
+  "DateTime": {
+   "$date": "2025-02-01T05:39:33.547Z"
+  },
+  "Temperature_C": 24.4,
+  "Humidity_%": 71.4,
+  "Light_Lux": 669.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R268"
+ },
+ {
+  "Reading_ID": "RD269",
+  "DateTime": {
+   "$date": "2025-02-01T08:29:49.178Z"
+  },
+  "Temperature_C": 29.0,
+  "Humidity_%": 79.9,
+  "Light_Lux": 457.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R269"
+ },
+ {
+  "Reading_ID": "RD270",
+  "DateTime": {
+   "$date": "2025-02-01T11:20:04.809Z"
+  },
+  "Temperature_C": 16.9,
+  "Humidity_%": 69.6,
+  "Light_Lux": 709.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R270"
+ },
+ {
+  "Reading_ID": "RD271",
+  "DateTime": {
+   "$date": "2025-02-01T14:10:20.440Z"
+  },
+  "Temperature_C": 32.0,
+  "Humidity_%": 71.4,
+  "Light_Lux": 784.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R271"
+ },
+ {
+  "Reading_ID": "RD272",
+  "DateTime": {
+   "$date": "2025-02-01T17:00:36.072Z"
+  },
+  "Temperature_C": 17.1,
+  "Humidity_%": 72.4,
+  "Light_Lux": 411.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R272"
+ },
+ {
+  "Reading_ID": "RD273",
+  "DateTime": {
+   "$date": "2025-02-01T19:50:51.703Z"
+  },
+  "Temperature_C": 29.2,
+  "Humidity_%": 62.2,
+  "Light_Lux": 182.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R273"
+ },
+ {
+  "Reading_ID": "RD274",
+  "DateTime": {
+   "$date": "2025-02-01T22:41:07.334Z"
+  },
+  "Temperature_C": 18.7,
+  "Humidity_%": 57.3,
+  "Light_Lux": 498.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R274"
+ },
+ {
+  "Reading_ID": "RD275",
+  "DateTime": {
+   "$date": "2025-02-02T01:31:22.965Z"
+  },
+  "Temperature_C": 20.9,
+  "Humidity_%": 39.9,
+  "Light_Lux": 654.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R275"
+ },
+ {
+  "Reading_ID": "RD276",
+  "DateTime": {
+   "$date": "2025-02-02T04:21:38.597Z"
+  },
+  "Temperature_C": 23.1,
+  "Humidity_%": 68.4,
+  "Light_Lux": 600.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R276"
+ },
+ {
+  "Reading_ID": "RD277",
+  "DateTime": {
+   "$date": "2025-02-02T07:11:54.228Z"
+  },
+  "Temperature_C": 29.3,
+  "Humidity_%": 75.9,
+  "Light_Lux": 301.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R277"
+ },
+ {
+  "Reading_ID": "RD278",
+  "DateTime": {
+   "$date": "2025-02-02T10:02:09.859Z"
+  },
+  "Temperature_C": 22.1,
+  "Humidity_%": 56.9,
+  "Light_Lux": 891.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R278"
+ },
+ {
+  "Reading_ID": "RD279",
+  "DateTime": {
+   "$date": "2025-02-02T12:52:25.490Z"
+  },
+  "Temperature_C": 16.0,
+  "Humidity_%": 64.6,
+  "Light_Lux": 416.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R279"
+ },
+ {
+  "Reading_ID": "RD280",
+  "DateTime": {
+   "$date": "2025-02-02T15:42:41.122Z"
+  },
+  "Temperature_C": 31.6,
+  "Humidity_%": 69.8,
+  "Light_Lux": 396.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R280"
+ },
+ {
+  "Reading_ID": "RD281",
+  "DateTime": {
+   "$date": "2025-02-02T18:32:56.753Z"
+  },
+  "Temperature_C": 32.3,
+  "Humidity_%": 45.7,
+  "Light_Lux": 766.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R281"
+ },
+ {
+  "Reading_ID": "RD282",
+  "DateTime": {
+   "$date": "2025-02-02T21:23:12.384Z"
+  },
+  "Temperature_C": 21.4,
+  "Humidity_%": 36.1,
+  "Light_Lux": 582.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R282"
+ },
+ {
+  "Reading_ID": "RD283",
+  "DateTime": {
+   "$date": "2025-02-03T00:13:28.016Z"
+  },
+  "Temperature_C": 26.8,
+  "Humidity_%": 58.3,
+  "Light_Lux": 230.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R283"
+ },
+ {
+  "Reading_ID": "RD284",
+  "DateTime": {
+   "$date": "2025-02-03T03:03:43.647Z"
+  },
+  "Temperature_C": 30.1,
+  "Humidity_%": 79.9,
+  "Light_Lux": 233.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R284"
+ },
+ {
+  "Reading_ID": "RD285",
+  "DateTime": {
+   "$date": "2025-02-03T05:53:59.278Z"
+  },
+  "Temperature_C": 25.8,
+  "Humidity_%": 47.2,
+  "Light_Lux": 224.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R285"
+ },
+ {
+  "Reading_ID": "RD286",
+  "DateTime": {
+   "$date": "2025-02-03T08:44:14.909Z"
+  },
+  "Temperature_C": 20.9,
+  "Humidity_%": 76.7,
+  "Light_Lux": 596.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R286"
+ },
+ {
+  "Reading_ID": "RD287",
+  "DateTime": {
+   "$date": "2025-02-03T11:34:30.541Z"
+  },
+  "Temperature_C": 29.2,
+  "Humidity_%": 79.5,
+  "Light_Lux": 529.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R287"
+ },
+ {
+  "Reading_ID": "RD288",
+  "DateTime": {
+   "$date": "2025-02-03T14:24:46.172Z"
+  },
+  "Temperature_C": 22.8,
+  "Humidity_%": 53.1,
+  "Light_Lux": 837.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R288"
+ },
+ {
+  "Reading_ID": "RD289",
+  "DateTime": {
+   "$date": "2025-02-03T17:15:01.803Z"
+  },
+  "Temperature_C": 29.1,
+  "Humidity_%": 39.9,
+  "Light_Lux": 285.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R289"
+ },
+ {
+  "Reading_ID": "RD290",
+  "DateTime": {
+   "$date": "2025-02-03T20:05:17.434Z"
+  },
+  "Temperature_C": 24.9,
+  "Humidity_%": 58.2,
+  "Light_Lux": 339.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R290"
+ },
+ {
+  "Reading_ID": "RD291",
+  "DateTime": {
+   "$date": "2025-02-03T22:55:33.066Z"
+  },
+  "Temperature_C": 32.6,
+  "Humidity_%": 45.3,
+  "Light_Lux": 538.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R291"
+ },
+ {
+  "Reading_ID": "RD292",
+  "DateTime": {
+   "$date": "2025-02-04T01:45:48.697Z"
+  },
+  "Temperature_C": 33.3,
+  "Humidity_%": 72.6,
+  "Light_Lux": 543.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R292"
+ },
+ {
+  "Reading_ID": "RD293",
+  "DateTime": {
+   "$date": "2025-02-04T04:36:04.328Z"
+  },
+  "Temperature_C": 27.6,
+  "Humidity_%": 51.9,
+  "Light_Lux": 161.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R293"
+ },
+ {
+  "Reading_ID": "RD294",
+  "DateTime": {
+   "$date": "2025-02-04T07:26:19.959Z"
+  },
+  "Temperature_C": 22.6,
+  "Humidity_%": 60.3,
+  "Light_Lux": 958.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R294"
+ },
+ {
+  "Reading_ID": "RD295",
+  "DateTime": {
+   "$date": "2025-02-04T10:16:35.591Z"
+  },
+  "Temperature_C": 29.4,
+  "Humidity_%": 55.0,
+  "Light_Lux": 441.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R295"
+ },
+ {
+  "Reading_ID": "RD296",
+  "DateTime": {
+   "$date": "2025-02-04T13:06:51.222Z"
+  },
+  "Temperature_C": 29.7,
+  "Humidity_%": 30.9,
+  "Light_Lux": 992.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R296"
+ },
+ {
+  "Reading_ID": "RD297",
+  "DateTime": {
+   "$date": "2025-02-04T15:57:06.853Z"
+  },
+  "Temperature_C": 22.9,
+  "Humidity_%": 41.1,
+  "Light_Lux": 584.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R297"
+ },
+ {
+  "Reading_ID": "RD298",
+  "DateTime": {
+   "$date": "2025-02-04T18:47:22.484Z"
+  },
+  "Temperature_C": 24.0,
+  "Humidity_%": 34.1,
+  "Light_Lux": 513.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R298"
+ },
+ {
+  "Reading_ID": "RD299",
+  "DateTime": {
+   "$date": "2025-02-04T21:37:38.116Z"
+  },
+  "Temperature_C": 34.9,
+  "Humidity_%": 77.2,
+  "Light_Lux": 886.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R299"
+ },
+ {
+  "Reading_ID": "RD300",
+  "DateTime": {
+   "$date": "2025-02-05T00:27:53.747Z"
+  },
+  "Temperature_C": 33.3,
+  "Humidity_%": 62.1,
+  "Light_Lux": 703.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R300"
+ },
+ {
+  "Reading_ID": "RD301",
+  "DateTime": {
+   "$date": "2025-02-05T03:18:09.378Z"
+  },
+  "Temperature_C": 30.4,
+  "Humidity_%": 51.0,
+  "Light_Lux": 675.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R301"
+ },
+ {
+  "Reading_ID": "RD302",
+  "DateTime": {
+   "$date": "2025-02-05T06:08:25.010Z"
+  },
+  "Temperature_C": 23.5,
+  "Humidity_%": 53.9,
+  "Light_Lux": 721.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R302"
+ },
+ {
+  "Reading_ID": "RD303",
+  "DateTime": {
+   "$date": "2025-02-05T08:58:40.641Z"
+  },
+  "Temperature_C": 16.2,
+  "Humidity_%": 74.7,
+  "Light_Lux": 517.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R303"
+ },
+ {
+  "Reading_ID": "RD304",
+  "DateTime": {
+   "$date": "2025-02-05T11:48:56.272Z"
+  },
+  "Temperature_C": 27.7,
+  "Humidity_%": 44.8,
+  "Light_Lux": 214.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R304"
+ },
+ {
+  "Reading_ID": "RD305",
+  "DateTime": {
+   "$date": "2025-02-05T14:39:11.903Z"
+  },
+  "Temperature_C": 19.0,
+  "Humidity_%": 49.7,
+  "Light_Lux": 582.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R305"
+ },
+ {
+  "Reading_ID": "RD306",
+  "DateTime": {
+   "$date": "2025-02-05T17:29:27.535Z"
+  },
+  "Temperature_C": 16.0,
+  "Humidity_%": 42.6,
+  "Light_Lux": 320.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R306"
+ },
+ {
+  "Reading_ID": "RD307",
+  "DateTime": {
+   "$date": "2025-02-05T20:19:43.166Z"
+  },
+  "Temperature_C": 18.1,
+  "Humidity_%": 49.4,
+  "Light_Lux": 713.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R307"
+ },
+ {
+  "Reading_ID": "RD308",
+  "DateTime": {
+   "$date": "2025-02-05T23:09:58.797Z"
+  },
+  "Temperature_C": 21.5,
+  "Humidity_%": 46.2,
+  "Light_Lux": 142.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R308"
+ },
+ {
+  "Reading_ID": "RD309",
+  "DateTime": {
+   "$date": "2025-02-06T02:00:14.428Z"
+  },
+  "Temperature_C": 32.9,
+  "Humidity_%": 31.6,
+  "Light_Lux": 698.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R309"
+ },
+ {
+  "Reading_ID": "RD310",
+  "DateTime": {
+   "$date": "2025-02-06T04:50:30.060Z"
+  },
+  "Temperature_C": 23.7,
+  "Humidity_%": 31.4,
+  "Light_Lux": 936.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R310"
+ },
+ {
+  "Reading_ID": "RD311",
+  "DateTime": {
+   "$date": "2025-02-06T07:40:45.691Z"
+  },
+  "Temperature_C": 26.0,
+  "Humidity_%": 36.7,
+  "Light_Lux": 715.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R311"
+ },
+ {
+  "Reading_ID": "RD312",
+  "DateTime": {
+   "$date": "2025-02-06T10:31:01.322Z"
+  },
+  "Temperature_C": 21.0,
+  "Humidity_%": 60.8,
+  "Light_Lux": 268.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R312"
+ },
+ {
+  "Reading_ID": "RD313",
+  "DateTime": {
+   "$date": "2025-02-06T13:21:16.953Z"
+  },
+  "Temperature_C": 21.0,
+  "Humidity_%": 52.6,
+  "Light_Lux": 544.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R313"
+ },
+ {
+  "Reading_ID": "RD314",
+  "DateTime": {
+   "$date": "2025-02-06T16:11:32.585Z"
+  },
+  "Temperature_C": 18.5,
+  "Humidity_%": 69.2,
+  "Light_Lux": 956.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R314"
+ },
+ {
+  "Reading_ID": "RD315",
+  "DateTime": {
+   "$date": "2025-02-06T19:01:48.216Z"
+  },
+  "Temperature_C": 19.9,
+  "Humidity_%": 33.3,
+  "Light_Lux": 762.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R315"
+ },
+ {
+  "Reading_ID": "RD316",
+  "DateTime": {
+   "$date": "2025-02-06T21:52:03.847Z"
+  },
+  "Temperature_C": 31.6,
+  "Humidity_%": 48.0,
+  "Light_Lux": 656.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R316"
+ },
+ {
+  "Reading_ID": "RD317",
+  "DateTime": {
+   "$date": "2025-02-07T00:42:19.478Z"
+  },
+  "Temperature_C": 29.6,
+  "Humidity_%": 67.6,
+  "Light_Lux": 301.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R317"
+ },
+ {
+  "Reading_ID": "RD318",
+  "DateTime": {
+   "$date": "2025-02-07T03:32:35.110Z"
+  },
+  "Temperature_C": 19.1,
+  "Humidity_%": 46.3,
+  "Light_Lux": 328.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R318"
+ },
+ {
+  "Reading_ID": "RD319",
+  "DateTime": {
+   "$date": "2025-02-07T06:22:50.741Z"
+  },
+  "Temperature_C": 25.1,
+  "Humidity_%": 74.6,
+  "Light_Lux": 400.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R319"
+ },
+ {
+  "Reading_ID": "RD320",
+  "DateTime": {
+   "$date": "2025-02-07T09:13:06.372Z"
+  },
+  "Temperature_C": 17.7,
+  "Humidity_%": 30.7,
+  "Light_Lux": 522.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R320"
+ },
+ {
+  "Reading_ID": "RD321",
+  "DateTime": {
+   "$date": "2025-02-07T12:03:22.004Z"
+  },
+  "Temperature_C": 25.8,
+  "Humidity_%": 33.3,
+  "Light_Lux": 530.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R321"
+ },
+ {
+  "Reading_ID": "RD322",
+  "DateTime": {
+   "$date": "2025-02-07T14:53:37.635Z"
+  },
+  "Temperature_C": 20.0,
+  "Humidity_%": 43.6,
+  "Light_Lux": 416.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R322"
+ },
+ {
+  "Reading_ID": "RD323",
+  "DateTime": {
+   "$date": "2025-02-07T17:43:53.266Z"
+  },
+  "Temperature_C": 27.4,
+  "Humidity_%": 74.4,
+  "Light_Lux": 377.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R323"
+ },
+ {
+  "Reading_ID": "RD324",
+  "DateTime": {
+   "$date": "2025-02-07T20:34:08.897Z"
+  },
+  "Temperature_C": 30.4,
+  "Humidity_%": 34.5,
+  "Light_Lux": 786.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R324"
+ },
+ {
+  "Reading_ID": "RD325",
+  "DateTime": {
+   "$date": "2025-02-07T23:24:24.529Z"
+  },
+  "Temperature_C": 19.3,
+  "Humidity_%": 63.1,
+  "Light_Lux": 381.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R325"
+ },
+ {
+  "Reading_ID": "RD326",
+  "DateTime": {
+   "$date": "2025-02-08T02:14:40.160Z"
+  },
+  "Temperature_C": 29.6,
+  "Humidity_%": 40.4,
+  "Light_Lux": 909.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R326"
+ },
+ {
+  "Reading_ID": "RD327",
+  "DateTime": {
+   "$date": "2025-02-08T05:04:55.791Z"
+  },
+  "Temperature_C": 30.2,
+  "Humidity_%": 36.7,
+  "Light_Lux": 129.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R327"
+ },
+ {
+  "Reading_ID": "RD328",
+  "DateTime": {
+   "$date": "2025-02-08T07:55:11.422Z"
+  },
+  "Temperature_C": 29.1,
+  "Humidity_%": 75.3,
+  "Light_Lux": 544.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R328"
+ },
+ {
+  "Reading_ID": "RD329",
+  "DateTime": {
+   "$date": "2025-02-08T10:45:27.054Z"
+  },
+  "Temperature_C": 17.5,
+  "Humidity_%": 68.8,
+  "Light_Lux": 509.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R329"
+ },
+ {
+  "Reading_ID": "RD330",
+  "DateTime": {
+   "$date": "2025-02-08T13:35:42.685Z"
+  },
+  "Temperature_C": 30.7,
+  "Humidity_%": 52.5,
+  "Light_Lux": 780.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R330"
+ },
+ {
+  "Reading_ID": "RD331",
+  "DateTime": {
+   "$date": "2025-02-08T16:25:58.316Z"
+  },
+  "Temperature_C": 26.8,
+  "Humidity_%": 75.5,
+  "Light_Lux": 851.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R331"
+ },
+ {
+  "Reading_ID": "RD332",
+  "DateTime": {
+   "$date": "2025-02-08T19:16:13.947Z"
+  },
+  "Temperature_C": 32.4,
+  "Humidity_%": 52.4,
+  "Light_Lux": 481.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R332"
+ },
+ {
+  "Reading_ID": "RD333",
+  "DateTime": {
+   "$date": "2025-02-08T22:06:29.579Z"
+  },
+  "Temperature_C": 25.6,
+  "Humidity_%": 30.1,
+  "Light_Lux": 644.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R333"
+ },
+ {
+  "Reading_ID": "RD334",
+  "DateTime": {
+   "$date": "2025-02-09T00:56:45.210Z"
+  },
+  "Temperature_C": 22.8,
+  "Humidity_%": 57.7,
+  "Light_Lux": 458.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R334"
+ },
+ {
+  "Reading_ID": "RD335",
+  "DateTime": {
+   "$date": "2025-02-09T03:47:00.841Z"
+  },
+  "Temperature_C": 19.1,
+  "Humidity_%": 73.2,
+  "Light_Lux": 887.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R335"
+ },
+ {
+  "Reading_ID": "RD336",
+  "DateTime": {
+   "$date": "2025-02-09T06:37:16.472Z"
+  },
+  "Temperature_C": 23.1,
+  "Humidity_%": 57.8,
+  "Light_Lux": 546.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R336"
+ },
+ {
+  "Reading_ID": "RD337",
+  "DateTime": {
+   "$date": "2025-02-09T09:27:32.104Z"
+  },
+  "Temperature_C": 15.7,
+  "Humidity_%": 60.6,
+  "Light_Lux": 783.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R337"
+ },
+ {
+  "Reading_ID": "RD338",
+  "DateTime": {
+   "$date": "2025-02-09T12:17:47.735Z"
+  },
+  "Temperature_C": 27.7,
+  "Humidity_%": 42.2,
+  "Light_Lux": 851.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R338"
+ },
+ {
+  "Reading_ID": "RD339",
+  "DateTime": {
+   "$date": "2025-02-09T15:08:03.366Z"
+  },
+  "Temperature_C": 18.2,
+  "Humidity_%": 70.3,
+  "Light_Lux": 510.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R339"
+ },
+ {
+  "Reading_ID": "RD340",
+  "DateTime": {
+   "$date": "2025-02-09T17:58:18.997Z"
+  },
+  "Temperature_C": 27.4,
+  "Humidity_%": 45.7,
+  "Light_Lux": 216.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R340"
+ },
+ {
+  "Reading_ID": "RD341",
+  "DateTime": {
+   "$date": "2025-02-09T20:48:34.629Z"
+  },
+  "Temperature_C": 15.9,
+  "Humidity_%": 32.0,
+  "Light_Lux": 449.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R341"
+ },
+ {
+  "Reading_ID": "RD342",
+  "DateTime": {
+   "$date": "2025-02-09T23:38:50.260Z"
+  },
+  "Temperature_C": 18.1,
+  "Humidity_%": 48.1,
+  "Light_Lux": 374.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R342"
+ },
+ {
+  "Reading_ID": "RD343",
+  "DateTime": {
+   "$date": "2025-02-10T02:29:05.891Z"
+  },
+  "Temperature_C": 30.7,
+  "Humidity_%": 43.2,
+  "Light_Lux": 842.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R343"
+ },
+ {
+  "Reading_ID": "RD344",
+  "DateTime": {
+   "$date": "2025-02-10T05:19:21.523Z"
+  },
+  "Temperature_C": 26.5,
+  "Humidity_%": 66.5,
+  "Light_Lux": 996.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R344"
+ },
+ {
+  "Reading_ID": "RD345",
+  "DateTime": {
+   "$date": "2025-02-10T08:09:37.154Z"
+  },
+  "Temperature_C": 25.1,
+  "Humidity_%": 69.0,
+  "Light_Lux": 121.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R345"
+ },
+ {
+  "Reading_ID": "RD346",
+  "DateTime": {
+   "$date": "2025-02-10T10:59:52.785Z"
+  },
+  "Temperature_C": 25.7,
+  "Humidity_%": 54.0,
+  "Light_Lux": 443.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R346"
+ },
+ {
+  "Reading_ID": "RD347",
+  "DateTime": {
+   "$date": "2025-02-10T13:50:08.416Z"
+  },
+  "Temperature_C": 29.7,
+  "Humidity_%": 61.8,
+  "Light_Lux": 760.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R347"
+ },
+ {
+  "Reading_ID": "RD348",
+  "DateTime": {
+   "$date": "2025-02-10T16:40:24.048Z"
+  },
+  "Temperature_C": 27.4,
+  "Humidity_%": 64.6,
+  "Light_Lux": 165.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R348"
+ },
+ {
+  "Reading_ID": "RD349",
+  "DateTime": {
+   "$date": "2025-02-10T19:30:39.679Z"
+  },
+  "Temperature_C": 20.4,
+  "Humidity_%": 58.0,
+  "Light_Lux": 878.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R349"
+ },
+ {
+  "Reading_ID": "RD350",
+  "DateTime": {
+   "$date": "2025-02-10T22:20:55.310Z"
+  },
+  "Temperature_C": 21.8,
+  "Humidity_%": 46.2,
+  "Light_Lux": 809.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R350"
+ },
+ {
+  "Reading_ID": "RD351",
+  "DateTime": {
+   "$date": "2025-02-11T01:11:10.941Z"
+  },
+  "Temperature_C": 26.9,
+  "Humidity_%": 61.7,
+  "Light_Lux": 225.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R351"
+ },
+ {
+  "Reading_ID": "RD352",
+  "DateTime": {
+   "$date": "2025-02-11T04:01:26.573Z"
+  },
+  "Temperature_C": 28.8,
+  "Humidity_%": 57.5,
+  "Light_Lux": 669.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R352"
+ },
+ {
+  "Reading_ID": "RD353",
+  "DateTime": {
+   "$date": "2025-02-11T06:51:42.204Z"
+  },
+  "Temperature_C": 29.6,
+  "Humidity_%": 46.9,
+  "Light_Lux": 874.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R353"
+ },
+ {
+  "Reading_ID": "RD354",
+  "DateTime": {
+   "$date": "2025-02-11T09:41:57.835Z"
+  },
+  "Temperature_C": 32.9,
+  "Humidity_%": 78.1,
+  "Light_Lux": 226.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R354"
+ },
+ {
+  "Reading_ID": "RD355",
+  "DateTime": {
+   "$date": "2025-02-11T12:32:13.466Z"
+  },
+  "Temperature_C": 16.8,
+  "Humidity_%": 67.6,
+  "Light_Lux": 870.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R355"
+ },
+ {
+  "Reading_ID": "RD356",
+  "DateTime": {
+   "$date": "2025-02-11T15:22:29.098Z"
+  },
+  "Temperature_C": 27.6,
+  "Humidity_%": 74.8,
+  "Light_Lux": 119.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R356"
+ },
+ {
+  "Reading_ID": "RD357",
+  "DateTime": {
+   "$date": "2025-02-11T18:12:44.729Z"
+  },
+  "Temperature_C": 34.6,
+  "Humidity_%": 34.8,
+  "Light_Lux": 639.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R357"
+ },
+ {
+  "Reading_ID": "RD358",
+  "DateTime": {
+   "$date": "2025-02-11T21:03:00.360Z"
+  },
+  "Temperature_C": 15.3,
+  "Humidity_%": 47.3,
+  "Light_Lux": 608.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R358"
+ },
+ {
+  "Reading_ID": "RD359",
+  "DateTime": {
+   "$date": "2025-02-11T23:53:15.991Z"
+  },
+  "Temperature_C": 26.4,
+  "Humidity_%": 46.8,
+  "Light_Lux": 826.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R359"
+ },
+ {
+  "Reading_ID": "RD360",
+  "DateTime": {
+   "$date": "2025-02-12T02:43:31.623Z"
+  },
+  "Temperature_C": 24.4,
+  "Humidity_%": 78.6,
+  "Light_Lux": 175.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R360"
+ },
+ {
+  "Reading_ID": "RD361",
+  "DateTime": {
+   "$date": "2025-02-12T05:33:47.254Z"
+  },
+  "Temperature_C": 22.8,
+  "Humidity_%": 36.5,
+  "Light_Lux": 891.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R361"
+ },
+ {
+  "Reading_ID": "RD362",
+  "DateTime": {
+   "$date": "2025-02-12T08:24:02.885Z"
+  },
+  "Temperature_C": 18.3,
+  "Humidity_%": 72.6,
+  "Light_Lux": 182.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R362"
+ },
+ {
+  "Reading_ID": "RD363",
+  "DateTime": {
+   "$date": "2025-02-12T11:14:18.517Z"
+  },
+  "Temperature_C": 19.9,
+  "Humidity_%": 67.6,
+  "Light_Lux": 671.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R363"
+ },
+ {
+  "Reading_ID": "RD364",
+  "DateTime": {
+   "$date": "2025-02-12T14:04:34.148Z"
+  },
+  "Temperature_C": 28.9,
+  "Humidity_%": 46.3,
+  "Light_Lux": 821.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R364"
+ },
+ {
+  "Reading_ID": "RD365",
+  "DateTime": {
+   "$date": "2025-02-12T16:54:49.779Z"
+  },
+  "Temperature_C": 26.2,
+  "Humidity_%": 47.8,
+  "Light_Lux": 234.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R365"
+ },
+ {
+  "Reading_ID": "RD366",
+  "DateTime": {
+   "$date": "2025-02-12T19:45:05.410Z"
+  },
+  "Temperature_C": 34.6,
+  "Humidity_%": 37.9,
+  "Light_Lux": 862.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R366"
+ },
+ {
+  "Reading_ID": "RD367",
+  "DateTime": {
+   "$date": "2025-02-12T22:35:21.042Z"
+  },
+  "Temperature_C": 28.0,
+  "Humidity_%": 64.5,
+  "Light_Lux": 511.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R367"
+ },
+ {
+  "Reading_ID": "RD368",
+  "DateTime": {
+   "$date": "2025-02-13T01:25:36.673Z"
+  },
+  "Temperature_C": 29.8,
+  "Humidity_%": 58.6,
+  "Light_Lux": 342.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R368"
+ },
+ {
+  "Reading_ID": "RD369",
+  "DateTime": {
+   "$date": "2025-02-13T04:15:52.304Z"
+  },
+  "Temperature_C": 30.2,
+  "Humidity_%": 43.0,
+  "Light_Lux": 500.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R369"
+ },
+ {
+  "Reading_ID": "RD370",
+  "DateTime": {
+   "$date": "2025-02-13T07:06:07.935Z"
+  },
+  "Temperature_C": 16.3,
+  "Humidity_%": 73.3,
+  "Light_Lux": 108.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R370"
+ },
+ {
+  "Reading_ID": "RD371",
+  "DateTime": {
+   "$date": "2025-02-13T09:56:23.567Z"
+  },
+  "Temperature_C": 33.8,
+  "Humidity_%": 67.3,
+  "Light_Lux": 783.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R371"
+ },
+ {
+  "Reading_ID": "RD372",
+  "DateTime": {
+   "$date": "2025-02-13T12:46:39.198Z"
+  },
+  "Temperature_C": 31.2,
+  "Humidity_%": 79.2,
+  "Light_Lux": 402.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R372"
+ },
+ {
+  "Reading_ID": "RD373",
+  "DateTime": {
+   "$date": "2025-02-13T15:36:54.829Z"
+  },
+  "Temperature_C": 32.0,
+  "Humidity_%": 33.2,
+  "Light_Lux": 209.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R373"
+ },
+ {
+  "Reading_ID": "RD374",
+  "DateTime": {
+   "$date": "2025-02-13T18:27:10.460Z"
+  },
+  "Temperature_C": 34.8,
+  "Humidity_%": 39.8,
+  "Light_Lux": 806.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R374"
+ },
+ {
+  "Reading_ID": "RD375",
+  "DateTime": {
+   "$date": "2025-02-13T21:17:26.092Z"
+  },
+  "Temperature_C": 23.5,
+  "Humidity_%": 49.5,
+  "Light_Lux": 157.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R375"
+ },
+ {
+  "Reading_ID": "RD376",
+  "DateTime": {
+   "$date": "2025-02-14T00:07:41.723Z"
+  },
+  "Temperature_C": 23.8,
+  "Humidity_%": 42.7,
+  "Light_Lux": 210.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R376"
+ },
+ {
+  "Reading_ID": "RD377",
+  "DateTime": {
+   "$date": "2025-02-14T02:57:57.354Z"
+  },
+  "Temperature_C": 19.5,
+  "Humidity_%": 39.6,
+  "Light_Lux": 664.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R377"
+ },
+ {
+  "Reading_ID": "RD378",
+  "DateTime": {
+   "$date": "2025-02-14T05:48:12.985Z"
+  },
+  "Temperature_C": 29.1,
+  "Humidity_%": 66.0,
+  "Light_Lux": 130.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R378"
+ },
+ {
+  "Reading_ID": "RD379",
+  "DateTime": {
+   "$date": "2025-02-14T08:38:28.617Z"
+  },
+  "Temperature_C": 17.2,
+  "Humidity_%": 32.7,
+  "Light_Lux": 139.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R379"
+ },
+ {
+  "Reading_ID": "RD380",
+  "DateTime": {
+   "$date": "2025-02-14T11:28:44.248Z"
+  },
+  "Temperature_C": 29.1,
+  "Humidity_%": 38.3,
+  "Light_Lux": 595.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R380"
+ },
+ {
+  "Reading_ID": "RD381",
+  "DateTime": {
+   "$date": "2025-02-14T14:18:59.879Z"
+  },
+  "Temperature_C": 17.9,
+  "Humidity_%": 36.9,
+  "Light_Lux": 128.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R381"
+ },
+ {
+  "Reading_ID": "RD382",
+  "DateTime": {
+   "$date": "2025-02-14T17:09:15.511Z"
+  },
+  "Temperature_C": 22.9,
+  "Humidity_%": 63.6,
+  "Light_Lux": 722.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R382"
+ },
+ {
+  "Reading_ID": "RD383",
+  "DateTime": {
+   "$date": "2025-02-14T19:59:31.142Z"
+  },
+  "Temperature_C": 29.6,
+  "Humidity_%": 64.1,
+  "Light_Lux": 776.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R383"
+ },
+ {
+  "Reading_ID": "RD384",
+  "DateTime": {
+   "$date": "2025-02-14T22:49:46.773Z"
+  },
+  "Temperature_C": 17.1,
+  "Humidity_%": 30.3,
+  "Light_Lux": 304.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R384"
+ },
+ {
+  "Reading_ID": "RD385",
+  "DateTime": {
+   "$date": "2025-02-15T01:40:02.404Z"
+  },
+  "Temperature_C": 17.4,
+  "Humidity_%": 45.5,
+  "Light_Lux": 616.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R385"
+ },
+ {
+  "Reading_ID": "RD386",
+  "DateTime": {
+   "$date": "2025-02-15T04:30:18.036Z"
+  },
+  "Temperature_C": 20.0,
+  "Humidity_%": 42.2,
+  "Light_Lux": 923.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R386"
+ },
+ {
+  "Reading_ID": "RD387",
+  "DateTime": {
+   "$date": "2025-02-15T07:20:33.667Z"
+  },
+  "Temperature_C": 30.9,
+  "Humidity_%": 60.5,
+  "Light_Lux": 713.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R387"
+ },
+ {
+  "Reading_ID": "RD388",
+  "DateTime": {
+   "$date": "2025-02-15T10:10:49.298Z"
+  },
+  "Temperature_C": 26.3,
+  "Humidity_%": 68.4,
+  "Light_Lux": 613.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R388"
+ },
+ {
+  "Reading_ID": "RD389",
+  "DateTime": {
+   "$date": "2025-02-15T13:01:04.929Z"
+  },
+  "Temperature_C": 29.7,
+  "Humidity_%": 42.0,
+  "Light_Lux": 607.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R389"
+ },
+ {
+  "Reading_ID": "RD390",
+  "DateTime": {
+   "$date": "2025-02-15T15:51:20.561Z"
+  },
+  "Temperature_C": 32.5,
+  "Humidity_%": 74.8,
+  "Light_Lux": 108.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R390"
+ },
+ {
+  "Reading_ID": "RD391",
+  "DateTime": {
+   "$date": "2025-02-15T18:41:36.192Z"
+  },
+  "Temperature_C": 34.9,
+  "Humidity_%": 31.1,
+  "Light_Lux": 199.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R391"
+ },
+ {
+  "Reading_ID": "RD392",
+  "DateTime": {
+   "$date": "2025-02-15T21:31:51.823Z"
+  },
+  "Temperature_C": 28.5,
+  "Humidity_%": 51.1,
+  "Light_Lux": 189.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R392"
+ },
+ {
+  "Reading_ID": "RD393",
+  "DateTime": {
+   "$date": "2025-02-16T00:22:07.454Z"
+  },
+  "Temperature_C": 23.8,
+  "Humidity_%": 36.5,
+  "Light_Lux": 269.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R393"
+ },
+ {
+  "Reading_ID": "RD394",
+  "DateTime": {
+   "$date": "2025-02-16T03:12:23.086Z"
+  },
+  "Temperature_C": 23.3,
+  "Humidity_%": 48.8,
+  "Light_Lux": 421.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R394"
+ },
+ {
+  "Reading_ID": "RD395",
+  "DateTime": {
+   "$date": "2025-02-16T06:02:38.717Z"
+  },
+  "Temperature_C": 28.0,
+  "Humidity_%": 52.1,
+  "Light_Lux": 678.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R395"
+ },
+ {
+  "Reading_ID": "RD396",
+  "DateTime": {
+   "$date": "2025-02-16T08:52:54.348Z"
+  },
+  "Temperature_C": 33.4,
+  "Humidity_%": 65.4,
+  "Light_Lux": 328.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R396"
+ },
+ {
+  "Reading_ID": "RD397",
+  "DateTime": {
+   "$date": "2025-02-16T11:43:09.979Z"
+  },
+  "Temperature_C": 33.9,
+  "Humidity_%": 38.3,
+  "Light_Lux": 134.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R397"
+ },
+ {
+  "Reading_ID": "RD398",
+  "DateTime": {
+   "$date": "2025-02-16T14:33:25.611Z"
+  },
+  "Temperature_C": 18.1,
+  "Humidity_%": 66.0,
+  "Light_Lux": 421.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R398"
+ },
+ {
+  "Reading_ID": "RD399",
+  "DateTime": {
+   "$date": "2025-02-16T17:23:41.242Z"
+  },
+  "Temperature_C": 17.8,
+  "Humidity_%": 55.8,
+  "Light_Lux": 789.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R399"
+ },
+ {
+  "Reading_ID": "RD400",
+  "DateTime": {
+   "$date": "2025-02-16T20:13:56.873Z"
+  },
+  "Temperature_C": 22.8,
+  "Humidity_%": 62.4,
+  "Light_Lux": 146.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R400"
+ },
+ {
+  "Reading_ID": "RD401",
+  "DateTime": {
+   "$date": "2025-02-16T23:04:12.505Z"
+  },
+  "Temperature_C": 21.3,
+  "Humidity_%": 70.4,
+  "Light_Lux": 191.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R401"
+ },
+ {
+  "Reading_ID": "RD402",
+  "DateTime": {
+   "$date": "2025-02-17T01:54:28.136Z"
+  },
+  "Temperature_C": 30.8,
+  "Humidity_%": 79.6,
+  "Light_Lux": 291.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R402"
+ },
+ {
+  "Reading_ID": "RD403",
+  "DateTime": {
+   "$date": "2025-02-17T04:44:43.767Z"
+  },
+  "Temperature_C": 30.8,
+  "Humidity_%": 68.6,
+  "Light_Lux": 633.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R403"
+ },
+ {
+  "Reading_ID": "RD404",
+  "DateTime": {
+   "$date": "2025-02-17T07:34:59.398Z"
+  },
+  "Temperature_C": 16.8,
+  "Humidity_%": 68.1,
+  "Light_Lux": 808.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R404"
+ },
+ {
+  "Reading_ID": "RD405",
+  "DateTime": {
+   "$date": "2025-02-17T10:25:15.030Z"
+  },
+  "Temperature_C": 16.6,
+  "Humidity_%": 53.1,
+  "Light_Lux": 401.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R405"
+ },
+ {
+  "Reading_ID": "RD406",
+  "DateTime": {
+   "$date": "2025-02-17T13:15:30.661Z"
+  },
+  "Temperature_C": 25.0,
+  "Humidity_%": 40.8,
+  "Light_Lux": 287.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R406"
+ },
+ {
+  "Reading_ID": "RD407",
+  "DateTime": {
+   "$date": "2025-02-17T16:05:46.292Z"
+  },
+  "Temperature_C": 24.3,
+  "Humidity_%": 38.8,
+  "Light_Lux": 300.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R407"
+ },
+ {
+  "Reading_ID": "RD408",
+  "DateTime": {
+   "$date": "2025-02-17T18:56:01.923Z"
+  },
+  "Temperature_C": 20.7,
+  "Humidity_%": 34.0,
+  "Light_Lux": 112.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R408"
+ },
+ {
+  "Reading_ID": "RD409",
+  "DateTime": {
+   "$date": "2025-02-17T21:46:17.555Z"
+  },
+  "Temperature_C": 28.6,
+  "Humidity_%": 70.0,
+  "Light_Lux": 400.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R409"
+ },
+ {
+  "Reading_ID": "RD410",
+  "DateTime": {
+   "$date": "2025-02-18T00:36:33.186Z"
+  },
+  "Temperature_C": 15.2,
+  "Humidity_%": 74.1,
+  "Light_Lux": 502.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R410"
+ },
+ {
+  "Reading_ID": "RD411",
+  "DateTime": {
+   "$date": "2025-02-18T03:26:48.817Z"
+  },
+  "Temperature_C": 26.7,
+  "Humidity_%": 56.0,
+  "Light_Lux": 167.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R411"
+ },
+ {
+  "Reading_ID": "RD412",
+  "DateTime": {
+   "$date": "2025-02-18T06:17:04.448Z"
+  },
+  "Temperature_C": 31.4,
+  "Humidity_%": 77.4,
+  "Light_Lux": 811.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R412"
+ },
+ {
+  "Reading_ID": "RD413",
+  "DateTime": {
+   "$date": "2025-02-18T09:07:20.080Z"
+  },
+  "Temperature_C": 30.6,
+  "Humidity_%": 70.6,
+  "Light_Lux": 294.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R413"
+ },
+ {
+  "Reading_ID": "RD414",
+  "DateTime": {
+   "$date": "2025-02-18T11:57:35.711Z"
+  },
+  "Temperature_C": 15.1,
+  "Humidity_%": 63.0,
+  "Light_Lux": 849.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R414"
+ },
+ {
+  "Reading_ID": "RD415",
+  "DateTime": {
+   "$date": "2025-02-18T14:47:51.342Z"
+  },
+  "Temperature_C": 26.1,
+  "Humidity_%": 42.6,
+  "Light_Lux": 788.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R415"
+ },
+ {
+  "Reading_ID": "RD416",
+  "DateTime": {
+   "$date": "2025-02-18T17:38:06.973Z"
+  },
+  "Temperature_C": 33.1,
+  "Humidity_%": 47.0,
+  "Light_Lux": 547.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R416"
+ },
+ {
+  "Reading_ID": "RD417",
+  "DateTime": {
+   "$date": "2025-02-18T20:28:22.605Z"
+  },
+  "Temperature_C": 24.7,
+  "Humidity_%": 77.5,
+  "Light_Lux": 169.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R417"
+ },
+ {
+  "Reading_ID": "RD418",
+  "DateTime": {
+   "$date": "2025-02-18T23:18:38.236Z"
+  },
+  "Temperature_C": 19.8,
+  "Humidity_%": 61.9,
+  "Light_Lux": 998.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R418"
+ },
+ {
+  "Reading_ID": "RD419",
+  "DateTime": {
+   "$date": "2025-02-19T02:08:53.867Z"
+  },
+  "Temperature_C": 18.8,
+  "Humidity_%": 76.1,
+  "Light_Lux": 255.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R419"
+ },
+ {
+  "Reading_ID": "RD420",
+  "DateTime": {
+   "$date": "2025-02-19T04:59:09.498Z"
+  },
+  "Temperature_C": 21.6,
+  "Humidity_%": 31.1,
+  "Light_Lux": 421.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R420"
+ },
+ {
+  "Reading_ID": "RD421",
+  "DateTime": {
+   "$date": "2025-02-19T07:49:25.130Z"
+  },
+  "Temperature_C": 33.0,
+  "Humidity_%": 36.9,
+  "Light_Lux": 194.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R421"
+ },
+ {
+  "Reading_ID": "RD422",
+  "DateTime": {
+   "$date": "2025-02-19T10:39:40.761Z"
+  },
+  "Temperature_C": 30.2,
+  "Humidity_%": 66.2,
+  "Light_Lux": 421.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R422"
+ },
+ {
+  "Reading_ID": "RD423",
+  "DateTime": {
+   "$date": "2025-02-19T13:29:56.392Z"
+  },
+  "Temperature_C": 28.1,
+  "Humidity_%": 39.5,
+  "Light_Lux": 808.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R423"
+ },
+ {
+  "Reading_ID": "RD424",
+  "DateTime": {
+   "$date": "2025-02-19T16:20:12.024Z"
+  },
+  "Temperature_C": 18.3,
+  "Humidity_%": 54.0,
+  "Light_Lux": 870.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R424"
+ },
+ {
+  "Reading_ID": "RD425",
+  "DateTime": {
+   "$date": "2025-02-19T19:10:27.655Z"
+  },
+  "Temperature_C": 29.4,
+  "Humidity_%": 68.1,
+  "Light_Lux": 255.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R425"
+ },
+ {
+  "Reading_ID": "RD426",
+  "DateTime": {
+   "$date": "2025-02-19T22:00:43.286Z"
+  },
+  "Temperature_C": 17.2,
+  "Humidity_%": 42.8,
+  "Light_Lux": 914.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R426"
+ },
+ {
+  "Reading_ID": "RD427",
+  "DateTime": {
+   "$date": "2025-02-20T00:50:58.917Z"
+  },
+  "Temperature_C": 19.8,
+  "Humidity_%": 67.8,
+  "Light_Lux": 557.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R427"
+ },
+ {
+  "Reading_ID": "RD428",
+  "DateTime": {
+   "$date": "2025-02-20T03:41:14.549Z"
+  },
+  "Temperature_C": 24.9,
+  "Humidity_%": 35.2,
+  "Light_Lux": 501.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R428"
+ },
+ {
+  "Reading_ID": "RD429",
+  "DateTime": {
+   "$date": "2025-02-20T06:31:30.180Z"
+  },
+  "Temperature_C": 34.9,
+  "Humidity_%": 70.9,
+  "Light_Lux": 411.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R429"
+ },
+ {
+  "Reading_ID": "RD430",
+  "DateTime": {
+   "$date": "2025-02-20T09:21:45.811Z"
+  },
+  "Temperature_C": 31.8,
+  "Humidity_%": 72.0,
+  "Light_Lux": 866.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R430"
+ },
+ {
+  "Reading_ID": "RD431",
+  "DateTime": {
+   "$date": "2025-02-20T12:12:01.442Z"
+  },
+  "Temperature_C": 34.1,
+  "Humidity_%": 70.5,
+  "Light_Lux": 267.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R431"
+ },
+ {
+  "Reading_ID": "RD432",
+  "DateTime": {
+   "$date": "2025-02-20T15:02:17.074Z"
+  },
+  "Temperature_C": 26.8,
+  "Humidity_%": 78.8,
+  "Light_Lux": 132.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R432"
+ },
+ {
+  "Reading_ID": "RD433",
+  "DateTime": {
+   "$date": "2025-02-20T17:52:32.705Z"
+  },
+  "Temperature_C": 15.9,
+  "Humidity_%": 53.2,
+  "Light_Lux": 567.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R433"
+ },
+ {
+  "Reading_ID": "RD434",
+  "DateTime": {
+   "$date": "2025-02-20T20:42:48.336Z"
+  },
+  "Temperature_C": 34.2,
+  "Humidity_%": 56.1,
+  "Light_Lux": 189.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R434"
+ },
+ {
+  "Reading_ID": "RD435",
+  "DateTime": {
+   "$date": "2025-02-20T23:33:03.967Z"
+  },
+  "Temperature_C": 28.4,
+  "Humidity_%": 60.3,
+  "Light_Lux": 588.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R435"
+ },
+ {
+  "Reading_ID": "RD436",
+  "DateTime": {
+   "$date": "2025-02-21T02:23:19.599Z"
+  },
+  "Temperature_C": 31.6,
+  "Humidity_%": 53.5,
+  "Light_Lux": 524.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R436"
+ },
+ {
+  "Reading_ID": "RD437",
+  "DateTime": {
+   "$date": "2025-02-21T05:13:35.230Z"
+  },
+  "Temperature_C": 23.8,
+  "Humidity_%": 77.9,
+  "Light_Lux": 378.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R437"
+ },
+ {
+  "Reading_ID": "RD438",
+  "DateTime": {
+   "$date": "2025-02-21T08:03:50.861Z"
+  },
+  "Temperature_C": 19.9,
+  "Humidity_%": 55.2,
+  "Light_Lux": 227.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R438"
+ },
+ {
+  "Reading_ID": "RD439",
+  "DateTime": {
+   "$date": "2025-02-21T10:54:06.492Z"
+  },
+  "Temperature_C": 21.2,
+  "Humidity_%": 76.1,
+  "Light_Lux": 522.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R439"
+ },
+ {
+  "Reading_ID": "RD440",
+  "DateTime": {
+   "$date": "2025-02-21T13:44:22.124Z"
+  },
+  "Temperature_C": 30.3,
+  "Humidity_%": 77.2,
+  "Light_Lux": 615.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R440"
+ },
+ {
+  "Reading_ID": "RD441",
+  "DateTime": {
+   "$date": "2025-02-21T16:34:37.755Z"
+  },
+  "Temperature_C": 31.9,
+  "Humidity_%": 71.0,
+  "Light_Lux": 345.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R441"
+ },
+ {
+  "Reading_ID": "RD442",
+  "DateTime": {
+   "$date": "2025-02-21T19:24:53.386Z"
+  },
+  "Temperature_C": 15.4,
+  "Humidity_%": 67.4,
+  "Light_Lux": 151.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R442"
+ },
+ {
+  "Reading_ID": "RD443",
+  "DateTime": {
+   "$date": "2025-02-21T22:15:09.018Z"
+  },
+  "Temperature_C": 17.5,
+  "Humidity_%": 69.1,
+  "Light_Lux": 288.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R443"
+ },
+ {
+  "Reading_ID": "RD444",
+  "DateTime": {
+   "$date": "2025-02-22T01:05:24.649Z"
+  },
+  "Temperature_C": 20.7,
+  "Humidity_%": 54.4,
+  "Light_Lux": 560.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R444"
+ },
+ {
+  "Reading_ID": "RD445",
+  "DateTime": {
+   "$date": "2025-02-22T03:55:40.280Z"
+  },
+  "Temperature_C": 31.0,
+  "Humidity_%": 66.9,
+  "Light_Lux": 363.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R445"
+ },
+ {
+  "Reading_ID": "RD446",
+  "DateTime": {
+   "$date": "2025-02-22T06:45:55.911Z"
+  },
+  "Temperature_C": 19.4,
+  "Humidity_%": 57.3,
+  "Light_Lux": 645.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R446"
+ },
+ {
+  "Reading_ID": "RD447",
+  "DateTime": {
+   "$date": "2025-02-22T09:36:11.543Z"
+  },
+  "Temperature_C": 26.8,
+  "Humidity_%": 71.4,
+  "Light_Lux": 452.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R447"
+ },
+ {
+  "Reading_ID": "RD448",
+  "DateTime": {
+   "$date": "2025-02-22T12:26:27.174Z"
+  },
+  "Temperature_C": 26.4,
+  "Humidity_%": 51.1,
+  "Light_Lux": 774.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R448"
+ },
+ {
+  "Reading_ID": "RD449",
+  "DateTime": {
+   "$date": "2025-02-22T15:16:42.805Z"
+  },
+  "Temperature_C": 17.7,
+  "Humidity_%": 62.7,
+  "Light_Lux": 443.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R449"
+ },
+ {
+  "Reading_ID": "RD450",
+  "DateTime": {
+   "$date": "2025-02-22T18:06:58.436Z"
+  },
+  "Temperature_C": 33.1,
+  "Humidity_%": 72.3,
+  "Light_Lux": 862.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R450"
+ },
+ {
+  "Reading_ID": "RD451",
+  "DateTime": {
+   "$date": "2025-02-22T20:57:14.068Z"
+  },
+  "Temperature_C": 28.8,
+  "Humidity_%": 46.7,
+  "Light_Lux": 692.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R451"
+ },
+ {
+  "Reading_ID": "RD452",
+  "DateTime": {
+   "$date": "2025-02-22T23:47:29.699Z"
+  },
+  "Temperature_C": 26.6,
+  "Humidity_%": 46.0,
+  "Light_Lux": 950.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R452"
+ },
+ {
+  "Reading_ID": "RD453",
+  "DateTime": {
+   "$date": "2025-02-23T02:37:45.330Z"
+  },
+  "Temperature_C": 33.7,
+  "Humidity_%": 57.0,
+  "Light_Lux": 853.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R453"
+ },
+ {
+  "Reading_ID": "RD454",
+  "DateTime": {
+   "$date": "2025-02-23T05:28:00.961Z"
+  },
+  "Temperature_C": 21.8,
+  "Humidity_%": 54.9,
+  "Light_Lux": 546.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R454"
+ },
+ {
+  "Reading_ID": "RD455",
+  "DateTime": {
+   "$date": "2025-02-23T08:18:16.593Z"
+  },
+  "Temperature_C": 29.5,
+  "Humidity_%": 51.6,
+  "Light_Lux": 644.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R455"
+ },
+ {
+  "Reading_ID": "RD456",
+  "DateTime": {
+   "$date": "2025-02-23T11:08:32.224Z"
+  },
+  "Temperature_C": 34.1,
+  "Humidity_%": 65.3,
+  "Light_Lux": 336.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R456"
+ },
+ {
+  "Reading_ID": "RD457",
+  "DateTime": {
+   "$date": "2025-02-23T13:58:47.855Z"
+  },
+  "Temperature_C": 23.7,
+  "Humidity_%": 68.8,
+  "Light_Lux": 865.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R457"
+ },
+ {
+  "Reading_ID": "RD458",
+  "DateTime": {
+   "$date": "2025-02-23T16:49:03.486Z"
+  },
+  "Temperature_C": 16.9,
+  "Humidity_%": 68.2,
+  "Light_Lux": 939.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R458"
+ },
+ {
+  "Reading_ID": "RD459",
+  "DateTime": {
+   "$date": "2025-02-23T19:39:19.118Z"
+  },
+  "Temperature_C": 24.8,
+  "Humidity_%": 59.1,
+  "Light_Lux": 364.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R459"
+ },
+ {
+  "Reading_ID": "RD460",
+  "DateTime": {
+   "$date": "2025-02-23T22:29:34.749Z"
+  },
+  "Temperature_C": 19.2,
+  "Humidity_%": 30.4,
+  "Light_Lux": 781.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R460"
+ },
+ {
+  "Reading_ID": "RD461",
+  "DateTime": {
+   "$date": "2025-02-24T01:19:50.380Z"
+  },
+  "Temperature_C": 24.1,
+  "Humidity_%": 51.2,
+  "Light_Lux": 582.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R461"
+ },
+ {
+  "Reading_ID": "RD462",
+  "DateTime": {
+   "$date": "2025-02-24T04:10:06.012Z"
+  },
+  "Temperature_C": 17.8,
+  "Humidity_%": 65.0,
+  "Light_Lux": 130.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R462"
+ },
+ {
+  "Reading_ID": "RD463",
+  "DateTime": {
+   "$date": "2025-02-24T07:00:21.643Z"
+  },
+  "Temperature_C": 20.3,
+  "Humidity_%": 44.2,
+  "Light_Lux": 974.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R463"
+ },
+ {
+  "Reading_ID": "RD464",
+  "DateTime": {
+   "$date": "2025-02-24T09:50:37.274Z"
+  },
+  "Temperature_C": 33.7,
+  "Humidity_%": 47.4,
+  "Light_Lux": 465.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R464"
+ },
+ {
+  "Reading_ID": "RD465",
+  "DateTime": {
+   "$date": "2025-02-24T12:40:52.905Z"
+  },
+  "Temperature_C": 22.0,
+  "Humidity_%": 31.6,
+  "Light_Lux": 564.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R465"
+ },
+ {
+  "Reading_ID": "RD466",
+  "DateTime": {
+   "$date": "2025-02-24T15:31:08.537Z"
+  },
+  "Temperature_C": 19.8,
+  "Humidity_%": 71.8,
+  "Light_Lux": 748.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R466"
+ },
+ {
+  "Reading_ID": "RD467",
+  "DateTime": {
+   "$date": "2025-02-24T18:21:24.168Z"
+  },
+  "Temperature_C": 24.9,
+  "Humidity_%": 44.0,
+  "Light_Lux": 692.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R467"
+ },
+ {
+  "Reading_ID": "RD468",
+  "DateTime": {
+   "$date": "2025-02-24T21:11:39.799Z"
+  },
+  "Temperature_C": 17.7,
+  "Humidity_%": 30.6,
+  "Light_Lux": 393.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R468"
+ },
+ {
+  "Reading_ID": "RD469",
+  "DateTime": {
+   "$date": "2025-02-25T00:01:55.430Z"
+  },
+  "Temperature_C": 19.1,
+  "Humidity_%": 73.1,
+  "Light_Lux": 337.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R469"
+ },
+ {
+  "Reading_ID": "RD470",
+  "DateTime": {
+   "$date": "2025-02-25T02:52:11.062Z"
+  },
+  "Temperature_C": 30.8,
+  "Humidity_%": 41.6,
+  "Light_Lux": 925.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R470"
+ },
+ {
+  "Reading_ID": "RD471",
+  "DateTime": {
+   "$date": "2025-02-25T05:42:26.693Z"
+  },
+  "Temperature_C": 16.5,
+  "Humidity_%": 65.1,
+  "Light_Lux": 657.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R471"
+ },
+ {
+  "Reading_ID": "RD472",
+  "DateTime": {
+   "$date": "2025-02-25T08:32:42.324Z"
+  },
+  "Temperature_C": 27.2,
+  "Humidity_%": 64.8,
+  "Light_Lux": 894.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R472"
+ },
+ {
+  "Reading_ID": "RD473",
+  "DateTime": {
+   "$date": "2025-02-25T11:22:57.955Z"
+  },
+  "Temperature_C": 18.9,
+  "Humidity_%": 73.8,
+  "Light_Lux": 677.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bedroom",
+  "Room_ID": "R473"
+ },
+ {
+  "Reading_ID": "RD474",
+  "DateTime": {
+   "$date": "2025-02-25T14:13:13.587Z"
+  },
+  "Temperature_C": 31.6,
+  "Humidity_%": 58.0,
+  "Light_Lux": 975.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R474"
+ },
+ {
+  "Reading_ID": "RD475",
+  "DateTime": {
+   "$date": "2025-02-25T17:03:29.218Z"
+  },
+  "Temperature_C": 25.9,
+  "Humidity_%": 54.4,
+  "Light_Lux": 588.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R475"
+ },
+ {
+  "Reading_ID": "RD476",
+  "DateTime": {
+   "$date": "2025-02-25T19:53:44.849Z"
+  },
+  "Temperature_C": 22.7,
+  "Humidity_%": 33.7,
+  "Light_Lux": 406.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R476"
+ },
+ {
+  "Reading_ID": "RD477",
+  "DateTime": {
+   "$date": "2025-02-25T22:44:00.480Z"
+  },
+  "Temperature_C": 23.6,
+  "Humidity_%": 63.3,
+  "Light_Lux": 969.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R477"
+ },
+ {
+  "Reading_ID": "RD478",
+  "DateTime": {
+   "$date": "2025-02-26T01:34:16.112Z"
+  },
+  "Temperature_C": 21.8,
+  "Humidity_%": 71.3,
+  "Light_Lux": 204.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R478"
+ },
+ {
+  "Reading_ID": "RD479",
+  "DateTime": {
+   "$date": "2025-02-26T04:24:31.743Z"
+  },
+  "Temperature_C": 20.4,
+  "Humidity_%": 35.1,
+  "Light_Lux": 504.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R479"
+ },
+ {
+  "Reading_ID": "RD480",
+  "DateTime": {
+   "$date": "2025-02-26T07:14:47.374Z"
+  },
+  "Temperature_C": 16.4,
+  "Humidity_%": 47.8,
+  "Light_Lux": 550.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R480"
+ },
+ {
+  "Reading_ID": "RD481",
+  "DateTime": {
+   "$date": "2025-02-26T10:05:03.006Z"
+  },
+  "Temperature_C": 31.7,
+  "Humidity_%": 53.9,
+  "Light_Lux": 689.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R481"
+ },
+ {
+  "Reading_ID": "RD482",
+  "DateTime": {
+   "$date": "2025-02-26T12:55:18.637Z"
+  },
+  "Temperature_C": 21.7,
+  "Humidity_%": 62.3,
+  "Light_Lux": 988.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R482"
+ },
+ {
+  "Reading_ID": "RD483",
+  "DateTime": {
+   "$date": "2025-02-26T15:45:34.268Z"
+  },
+  "Temperature_C": 15.6,
+  "Humidity_%": 32.0,
+  "Light_Lux": 524.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R483"
+ },
+ {
+  "Reading_ID": "RD484",
+  "DateTime": {
+   "$date": "2025-02-26T18:35:49.899Z"
+  },
+  "Temperature_C": 28.0,
+  "Humidity_%": 59.9,
+  "Light_Lux": 732.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R484"
+ },
+ {
+  "Reading_ID": "RD485",
+  "DateTime": {
+   "$date": "2025-02-26T21:26:05.531Z"
+  },
+  "Temperature_C": 34.2,
+  "Humidity_%": 44.6,
+  "Light_Lux": 724.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R485"
+ },
+ {
+  "Reading_ID": "RD486",
+  "DateTime": {
+   "$date": "2025-02-27T00:16:21.162Z"
+  },
+  "Temperature_C": 27.4,
+  "Humidity_%": 45.4,
+  "Light_Lux": 838.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R486"
+ },
+ {
+  "Reading_ID": "RD487",
+  "DateTime": {
+   "$date": "2025-02-27T03:06:36.793Z"
+  },
+  "Temperature_C": 15.8,
+  "Humidity_%": 35.1,
+  "Light_Lux": 574.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R487"
+ },
+ {
+  "Reading_ID": "RD488",
+  "DateTime": {
+   "$date": "2025-02-27T05:56:52.424Z"
+  },
+  "Temperature_C": 30.7,
+  "Humidity_%": 52.8,
+  "Light_Lux": 406.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R488"
+ },
+ {
+  "Reading_ID": "RD489",
+  "DateTime": {
+   "$date": "2025-02-27T08:47:08.056Z"
+  },
+  "Temperature_C": 15.2,
+  "Humidity_%": 67.4,
+  "Light_Lux": 195.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Kitchen",
+  "Room_ID": "R489"
+ },
+ {
+  "Reading_ID": "RD490",
+  "DateTime": {
+   "$date": "2025-02-27T11:37:23.687Z"
+  },
+  "Temperature_C": 22.1,
+  "Humidity_%": 35.8,
+  "Light_Lux": 835.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bathroom",
+  "Room_ID": "R490"
+ },
+ {
+  "Reading_ID": "RD491",
+  "DateTime": {
+   "$date": "2025-02-27T14:27:39.318Z"
+  },
+  "Temperature_C": 17.4,
+  "Humidity_%": 73.2,
+  "Light_Lux": 313.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R491"
+ },
+ {
+  "Reading_ID": "RD492",
+  "DateTime": {
+   "$date": "2025-02-27T17:17:54.949Z"
+  },
+  "Temperature_C": 28.9,
+  "Humidity_%": 76.2,
+  "Light_Lux": 954.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R492"
+ },
+ {
+  "Reading_ID": "RD493",
+  "DateTime": {
+   "$date": "2025-02-27T20:08:10.581Z"
+  },
+  "Temperature_C": 26.1,
+  "Humidity_%": 36.6,
+  "Light_Lux": 580.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R493"
+ },
+ {
+  "Reading_ID": "RD494",
+  "DateTime": {
+   "$date": "2025-02-27T22:58:26.212Z"
+  },
+  "Temperature_C": 31.5,
+  "Humidity_%": 54.0,
+  "Light_Lux": 843.0,
+  "Motion_Sensor": "Active",
+  "Room": "Kitchen",
+  "Room_ID": "R494"
+ },
+ {
+  "Reading_ID": "RD495",
+  "DateTime": {
+   "$date": "2025-02-28T01:48:41.843Z"
+  },
+  "Temperature_C": 33.2,
+  "Humidity_%": 34.1,
+  "Light_Lux": 459.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R495"
+ },
+ {
+  "Reading_ID": "RD496",
+  "DateTime": {
+   "$date": "2025-02-28T04:38:57.474Z"
+  },
+  "Temperature_C": 15.8,
+  "Humidity_%": 38.1,
+  "Light_Lux": 389.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R496"
+ },
+ {
+  "Reading_ID": "RD497",
+  "DateTime": {
+   "$date": "2025-02-28T07:29:13.106Z"
+  },
+  "Temperature_C": 29.9,
+  "Humidity_%": 58.0,
+  "Light_Lux": 798.0,
+  "Motion_Sensor": "Active",
+  "Room": "Bathroom",
+  "Room_ID": "R497"
+ },
+ {
+  "Reading_ID": "RD498",
+  "DateTime": {
+   "$date": "2025-02-28T10:19:28.737Z"
+  },
+  "Temperature_C": 30.3,
+  "Humidity_%": 34.7,
+  "Light_Lux": 427.0,
+  "Motion_Sensor": "Active",
+  "Room": "Living Room",
+  "Room_ID": "R498"
+ },
+ {
+  "Reading_ID": "RD499",
+  "DateTime": {
+   "$date": "2025-02-28T13:09:44.368Z"
+  },
+  "Temperature_C": 19.0,
+  "Humidity_%": 75.5,
+  "Light_Lux": 121.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Living Room",
+  "Room_ID": "R499"
+ },
+ {
+  "Reading_ID": "RD500",
+  "DateTime": {
+   "$date": "2025-02-28T16:00:00.000Z"
+  },
+  "Temperature_C": 22.0,
+  "Humidity_%": 32.3,
+  "Light_Lux": 725.0,
+  "Motion_Sensor": "Inactive",
+  "Room": "Bedroom",
+  "Room_ID": "R500"
+ }
+]

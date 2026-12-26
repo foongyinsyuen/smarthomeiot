@@ -1,0 +1,112 @@
+rate=0.00 seed=1 A_baseline det=0.000 inv=0.000 comp=1.000 acc=1.0000 eps=99011
+rate=0.00 seed=1 B_native   det=0.000 inv=0.000 comp=1.000 acc=1.0000 eps=57248
+rate=0.00 seed=1 C_strict   det=0.000 inv=0.000 comp=1.000 acc=1.0000 eps=34099
+rate=0.00 seed=1 C_impute   det=0.000 inv=0.000 comp=1.000 acc=1.0000 eps=27922
+rate=0.00 seed=2 A_baseline det=0.000 inv=0.000 comp=1.000 acc=1.0000 eps=111846
+rate=0.00 seed=2 B_native   det=0.000 inv=0.000 comp=1.000 acc=1.0000 eps=56874
+rate=0.00 seed=2 C_strict   det=0.000 inv=0.000 comp=1.000 acc=1.0000 eps=33038
+rate=0.00 seed=2 C_impute   det=0.000 inv=0.000 comp=1.000 acc=1.0000 eps=31184
+rate=0.00 seed=3 A_baseline det=0.000 inv=0.000 comp=1.000 acc=1.0000 eps=104665
+rate=0.00 seed=3 B_native   det=0.000 inv=0.000 comp=1.000 acc=1.0000 eps=50920
+rate=0.00 seed=3 C_strict   det=0.000 inv=0.000 comp=1.000 acc=1.0000 eps=30183
+rate=0.00 seed=3 C_impute   det=0.000 inv=0.000 comp=1.000 acc=1.0000 eps=23883
+rate=0.00 seed=4 A_baseline det=0.000 inv=0.000 comp=1.000 acc=1.0000 eps=70157
+rate=0.00 seed=4 B_native   det=0.000 inv=0.000 comp=1.000 acc=1.0000 eps=34878
+rate=0.00 seed=4 C_strict   det=0.000 inv=0.000 comp=1.000 acc=1.0000 eps=22024
+rate=0.00 seed=4 C_impute   det=0.000 inv=0.000 comp=1.000 acc=1.0000 eps=24408
+rate=0.00 seed=5 A_baseline det=0.000 inv=0.000 comp=1.000 acc=1.0000 eps=73081
+rate=0.00 seed=5 B_native   det=0.000 inv=0.000 comp=1.000 acc=1.0000 eps=38583
+rate=0.00 seed=5 C_strict   det=0.000 inv=0.000 comp=1.000 acc=1.0000 eps=22059
+rate=0.00 seed=5 C_impute   det=0.000 inv=0.000 comp=1.000 acc=1.0000 eps=22406
+rate=0.05 seed=1 A_baseline det=0.000 inv=0.050 comp=0.956 acc=0.9957 eps=55396
+rate=0.05 seed=1 B_native   det=0.720 inv=0.014 comp=0.956 acc=0.9987 eps=20729
+rate=0.05 seed=1 C_strict   det=1.000 inv=0.000 comp=0.974 acc=1.0000 eps=13807
+rate=0.05 seed=1 C_impute   det=1.000 inv=0.000 comp=0.982 acc=0.9993 eps=15709
+rate=0.05 seed=2 A_baseline det=0.000 inv=0.050 comp=0.956 acc=0.9958 eps=70522
+rate=0.05 seed=2 B_native   det=0.600 inv=0.020 comp=0.956 acc=0.9981 eps=24711
+rate=0.05 seed=2 C_strict   det=1.000 inv=0.000 comp=0.982 acc=1.0000 eps=17946
+rate=0.05 seed=2 C_impute   det=1.000 inv=0.000 comp=0.986 acc=0.9996 eps=16659
+rate=0.05 seed=3 A_baseline det=0.000 inv=0.049 comp=0.970 acc=0.9961 eps=61640
+rate=0.05 seed=3 B_native   det=0.840 inv=0.008 comp=0.970 acc=0.9993 eps=26446
+rate=0.05 seed=3 C_strict   det=1.000 inv=0.000 comp=0.992 acc=1.0000 eps=15280
+rate=0.05 seed=3 C_impute   det=1.000 inv=0.000 comp=0.996 acc=0.9996 eps=17713
+rate=0.05 seed=4 A_baseline det=0.000 inv=0.050 comp=0.956 acc=0.9957 eps=73279
+rate=0.05 seed=4 B_native   det=0.800 inv=0.010 comp=0.956 acc=0.9991 eps=32164
+rate=0.05 seed=4 C_strict   det=1.000 inv=0.000 comp=0.980 acc=1.0000 eps=21134
+rate=0.05 seed=4 C_impute   det=1.000 inv=0.000 comp=0.994 acc=0.9987 eps=24083
+rate=0.05 seed=5 A_baseline det=0.000 inv=0.050 comp=0.954 acc=0.9957 eps=78214
+rate=0.05 seed=5 B_native   det=0.840 inv=0.008 comp=0.954 acc=0.9992 eps=24405
+rate=0.05 seed=5 C_strict   det=1.000 inv=0.000 comp=0.976 acc=1.0000 eps=17286
+rate=0.05 seed=5 C_impute   det=1.000 inv=0.000 comp=0.994 acc=0.9984 eps=16167
+rate=0.10 seed=1 A_baseline det=0.000 inv=0.098 comp=0.920 acc=0.9922 eps=60135
+rate=0.10 seed=1 B_native   det=0.680 inv=0.034 comp=0.920 acc=0.9969 eps=22299
+rate=0.10 seed=1 C_strict   det=1.000 inv=0.000 comp=0.950 acc=1.0000 eps=15826
+rate=0.10 seed=1 C_impute   det=1.000 inv=0.000 comp=0.962 acc=0.9989 eps=18844
+rate=0.10 seed=2 A_baseline det=0.000 inv=0.098 comp=0.920 acc=0.9916 eps=76387
+rate=0.10 seed=2 B_native   det=0.740 inv=0.027 comp=0.920 acc=0.9975 eps=31004
+rate=0.10 seed=2 C_strict   det=1.000 inv=0.000 comp=0.960 acc=1.0000 eps=19844
+rate=0.10 seed=2 C_impute   det=1.000 inv=0.000 comp=0.978 acc=0.9983 eps=18934
+rate=0.10 seed=3 A_baseline det=0.000 inv=0.097 comp=0.926 acc=0.9922 eps=83141
+rate=0.10 seed=3 B_native   det=0.800 inv=0.021 comp=0.926 acc=0.9981 eps=32717
+rate=0.10 seed=3 C_strict   det=1.000 inv=0.000 comp=0.972 acc=1.0000 eps=19514
+rate=0.10 seed=3 C_impute   det=1.000 inv=0.000 comp=0.984 acc=0.9989 eps=19179
+rate=0.10 seed=4 A_baseline det=0.000 inv=0.098 comp=0.922 acc=0.9922 eps=65772
+rate=0.10 seed=4 B_native   det=0.680 inv=0.034 comp=0.922 acc=0.9970 eps=26009
+rate=0.10 seed=4 C_strict   det=1.000 inv=0.000 comp=0.960 acc=1.0000 eps=20373
+rate=0.10 seed=4 C_impute   det=1.000 inv=0.000 comp=0.976 acc=0.9985 eps=22468
+rate=0.10 seed=5 A_baseline det=0.000 inv=0.099 comp=0.906 acc=0.9911 eps=83002
+rate=0.10 seed=5 B_native   det=0.700 inv=0.032 comp=0.906 acc=0.9971 eps=33314
+rate=0.10 seed=5 C_strict   det=1.000 inv=0.000 comp=0.944 acc=1.0000 eps=21812
+rate=0.10 seed=5 C_impute   det=1.000 inv=0.000 comp=0.966 acc=0.9979 eps=22373
+rate=0.20 seed=1 A_baseline det=0.000 inv=0.192 comp=0.842 acc=0.9846 eps=88605
+rate=0.20 seed=1 B_native   det=0.730 inv=0.060 comp=0.842 acc=0.9945 eps=29077
+rate=0.20 seed=1 C_strict   det=1.000 inv=0.000 comp=0.908 acc=1.0000 eps=22495
+rate=0.20 seed=1 C_impute   det=1.000 inv=0.000 comp=0.948 acc=0.9964 eps=18523
+rate=0.20 seed=2 A_baseline det=0.000 inv=0.194 comp=0.832 acc=0.9836 eps=83250
+rate=0.20 seed=2 B_native   det=0.760 inv=0.055 comp=0.832 acc=0.9950 eps=28815
+rate=0.20 seed=2 C_strict   det=1.000 inv=0.000 comp=0.898 acc=1.0000 eps=22498
+rate=0.20 seed=2 C_impute   det=1.000 inv=0.000 comp=0.948 acc=0.9952 eps=22638
+rate=0.20 seed=3 A_baseline det=0.000 inv=0.190 comp=0.854 acc=0.9850 eps=73183
+rate=0.20 seed=3 B_native   det=0.770 inv=0.051 comp=0.854 acc=0.9954 eps=24940
+rate=0.20 seed=3 C_strict   det=1.000 inv=0.000 comp=0.932 acc=1.0000 eps=21725
+rate=0.20 seed=3 C_impute   det=1.000 inv=0.000 comp=0.966 acc=0.9968 eps=22142
+rate=0.20 seed=4 A_baseline det=0.000 inv=0.193 comp=0.838 acc=0.9842 eps=81868
+rate=0.20 seed=4 B_native   det=0.730 inv=0.061 comp=0.838 acc=0.9945 eps=29896
+rate=0.20 seed=4 C_strict   det=1.000 inv=0.000 comp=0.908 acc=1.0000 eps=22070
+rate=0.20 seed=4 C_impute   det=1.000 inv=0.000 comp=0.958 acc=0.9953 eps=20902
+rate=0.20 seed=5 A_baseline det=0.000 inv=0.195 comp=0.824 acc=0.9831 eps=65235
+rate=0.20 seed=5 B_native   det=0.630 inv=0.082 comp=0.824 acc=0.9925 eps=21901
+rate=0.20 seed=5 C_strict   det=1.000 inv=0.000 comp=0.906 acc=1.0000 eps=16775
+rate=0.20 seed=5 C_impute   det=1.000 inv=0.000 comp=0.926 acc=0.9980 eps=17541
+rate=0.30 seed=1 A_baseline det=0.000 inv=0.286 comp=0.748 acc=0.9762 eps=60953
+rate=0.30 seed=1 B_native   det=0.733 inv=0.097 comp=0.748 acc=0.9912 eps=22798
+rate=0.30 seed=1 C_strict   det=1.000 inv=0.000 comp=0.854 acc=1.0000 eps=18947
+rate=0.30 seed=1 C_impute   det=1.000 inv=0.000 comp=0.920 acc=0.9935 eps=19226
+rate=0.30 seed=2 A_baseline det=0.000 inv=0.283 comp=0.760 acc=0.9765 eps=69386
+rate=0.30 seed=2 B_native   det=0.780 inv=0.080 comp=0.760 acc=0.9927 eps=17737
+rate=0.30 seed=2 C_strict   det=1.000 inv=0.000 comp=0.866 acc=1.0000 eps=17540
+rate=0.30 seed=2 C_impute   det=1.000 inv=0.000 comp=0.934 acc=0.9934 eps=22227
+rate=0.30 seed=3 A_baseline det=0.000 inv=0.280 comp=0.772 acc=0.9778 eps=100955
+rate=0.30 seed=3 B_native   det=0.740 inv=0.092 comp=0.772 acc=0.9917 eps=29601
+rate=0.30 seed=3 C_strict   det=1.000 inv=0.000 comp=0.884 acc=1.0000 eps=25675
+rate=0.30 seed=3 C_impute   det=1.000 inv=0.000 comp=0.944 acc=0.9942 eps=19128
+rate=0.30 seed=4 A_baseline det=0.000 inv=0.281 comp=0.766 acc=0.9777 eps=62857
+rate=0.30 seed=4 B_native   det=0.780 inv=0.079 comp=0.766 acc=0.9928 eps=16381
+rate=0.30 seed=4 C_strict   det=1.000 inv=0.000 comp=0.882 acc=1.0000 eps=14497
+rate=0.30 seed=4 C_impute   det=1.000 inv=0.000 comp=0.954 acc=0.9931 eps=18760
+rate=0.30 seed=5 A_baseline det=0.000 inv=0.288 comp=0.740 acc=0.9752 eps=72214
+rate=0.30 seed=5 B_native   det=0.660 inv=0.121 comp=0.740 acc=0.9890 eps=21464
+rate=0.30 seed=5 C_strict   det=1.000 inv=0.000 comp=0.870 acc=1.0000 eps=17707
+rate=0.30 seed=5 C_impute   det=1.000 inv=0.000 comp=0.916 acc=0.9954 eps=17010
+{'approach': 'A_baseline', 'factor': 1, 'events': 510, 'stored': 510, 'eps_mean': 63879.45983385226, 'eps_sd': 2129.2359918777806, 'storage_bytes': 61440, 'data_bytes': 166480, 'index_bytes': 20480}
+{'approach': 'B_native', 'factor': 1, 'events': 510, 'stored': 476, 'eps_mean': 23177.675178323403, 'eps_sd': 1565.3464113206924, 'storage_bytes': 57344, 'data_bytes': 155304, 'index_bytes': 40960}
+{'approach': 'C_impute', 'factor': 1, 'events': 510, 'stored': 483, 'eps_mean': 16013.174414281295, 'eps_sd': 1136.713142492205, 'storage_bytes': 61440, 'data_bytes': 177616, 'index_bytes': 40960}
+{'approach': 'A_baseline', 'factor': 10, 'events': 5101, 'stored': 5101, 'eps_mean': 75327.81151321344, 'eps_sd': 5869.125908679847, 'storage_bytes': 856064, 'data_bytes': 1709104, 'index_bytes': 126976}
+{'approach': 'B_native', 'factor': 10, 'events': 5101, 'stored': 4724, 'eps_mean': 21112.25425950682, 'eps_sd': 2280.8562356299894, 'storage_bytes': 409600, 'data_bytes': 1582424, 'index_bytes': 131072}
+{'approach': 'C_impute', 'factor': 10, 'events': 5101, 'stored': 4901, 'eps_mean': 20529.01168369529, 'eps_sd': 1931.4951636971286, 'storage_bytes': 471040, 'data_bytes': 1846888, 'index_bytes': 135168}
+{'approach': 'A_baseline', 'factor': 50, 'events': 25425, 'stored': 25425, 'eps_mean': 95638.52348894205, 'eps_sd': 7925.216736523184, 'storage_bytes': 2121728, 'data_bytes': 8523783, 'index_bytes': 266240}
+{'approach': 'B_native', 'factor': 50, 'events': 25425, 'stored': 23629, 'eps_mean': 30282.29373086475, 'eps_sd': 1408.8269594737649, 'storage_bytes': 1974272, 'data_bytes': 7920830, 'index_bytes': 536576}
+{'approach': 'C_impute', 'factor': 50, 'events': 25425, 'stored': 24381, 'eps_mean': 20937.34986393654, 'eps_sd': 505.08459641055856, 'storage_bytes': 2277376, 'data_bytes': 9192848, 'index_bytes': 552960}
+{'approach': 'A_baseline', 'factor': 100, 'events': 50830, 'stored': 50830, 'eps_mean': 85731.87918643889, 'eps_sd': 4137.436899448633, 'storage_bytes': 4231168, 'data_bytes': 17043601, 'index_bytes': 520192}
+{'approach': 'B_native', 'factor': 100, 'events': 50830, 'stored': 47216, 'eps_mean': 27233.439958689287, 'eps_sd': 2967.8292690647318, 'storage_bytes': 3928064, 'data_bytes': 15828650, 'index_bytes': 1044480}
+{'approach': 'C_impute', 'factor': 100, 'events': 50830, 'stored': 48796, 'eps_mean': 20541.660719866682, 'eps_sd': 847.5899033699121, 'storage_bytes': 4546560, 'data_bytes': 18401501, 'index_bytes': 1085440}

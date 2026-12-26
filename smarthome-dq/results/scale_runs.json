@@ -1,0 +1,134 @@
+[
+ {
+  "approach": "A_baseline",
+  "factor": 1,
+  "events": 510,
+  "stored": 510,
+  "eps_mean": 63879.45983385226,
+  "eps_sd": 2129.2359918777806,
+  "storage_bytes": 61440,
+  "data_bytes": 166480,
+  "index_bytes": 20480
+ },
+ {
+  "approach": "B_native",
+  "factor": 1,
+  "events": 510,
+  "stored": 476,
+  "eps_mean": 23177.675178323403,
+  "eps_sd": 1565.3464113206924,
+  "storage_bytes": 57344,
+  "data_bytes": 155304,
+  "index_bytes": 40960
+ },
+ {
+  "approach": "C_impute",
+  "factor": 1,
+  "events": 510,
+  "stored": 483,
+  "eps_mean": 16013.174414281295,
+  "eps_sd": 1136.713142492205,
+  "storage_bytes": 61440,
+  "data_bytes": 177616,
+  "index_bytes": 40960
+ },
+ {
+  "approach": "A_baseline",
+  "factor": 10,
+  "events": 5101,
+  "stored": 5101,
+  "eps_mean": 75327.81151321344,
+  "eps_sd": 5869.125908679847,
+  "storage_bytes": 856064,
+  "data_bytes": 1709104,
+  "index_bytes": 126976
+ },
+ {
+  "approach": "B_native",
+  "factor": 10,
+  "events": 5101,
+  "stored": 4724,
+  "eps_mean": 21112.25425950682,
+  "eps_sd": 2280.8562356299894,
+  "storage_bytes": 409600,
+  "data_bytes": 1582424,
+  "index_bytes": 131072
+ },
+ {
+  "approach": "C_impute",
+  "factor": 10,
+  "events": 5101,
+  "stored": 4901,
+  "eps_mean": 20529.01168369529,
+  "eps_sd": 1931.4951636971286,
+  "storage_bytes": 471040,
+  "data_bytes": 1846888,
+  "index_bytes": 135168
+ },
+ {
+  "approach": "A_baseline",
+  "factor": 50,
+  "events": 25425,
+  "stored": 25425,
+  "eps_mean": 95638.52348894205,
+  "eps_sd": 7925.216736523184,
+  "storage_bytes": 2121728,
+  "data_bytes": 8523783,
+  "index_bytes": 266240
+ },
+ {
+  "approach": "B_native",
+  "factor": 50,
+  "events": 25425,
+  "stored": 23629,
+  "eps_mean": 30282.29373086475,
+  "eps_sd": 1408.8269594737649,
+  "storage_bytes": 1974272,
+  "data_bytes": 7920830,
+  "index_bytes": 536576
+ },
+ {
+  "approach": "C_impute",
+  "factor": 50,
+  "events": 25425,
+  "stored": 24381,
+  "eps_mean": 20937.34986393654,
+  "eps_sd": 505.08459641055856,
+  "storage_bytes": 2277376,
+  "data_bytes": 9192848,
+  "index_bytes": 552960
+ },
+ {
+  "approach": "A_baseline",
+  "factor": 100,
+  "events": 50830,
+  "stored": 50830,
+  "eps_mean": 85731.87918643889,
+  "eps_sd": 4137.436899448633,
+  "storage_bytes": 4231168,
+  "data_bytes": 17043601,
+  "index_bytes": 520192
+ },
+ {
+  "approach": "B_native",
+  "factor": 100,
+  "events": 50830,
+  "stored": 47216,
+  "eps_mean": 27233.439958689287,
+  "eps_sd": 2967.8292690647318,
+  "storage_bytes": 3928064,
+  "data_bytes": 15828650,
+  "index_bytes": 1044480
+ },
+ {
+  "approach": "C_impute",
+  "factor": 100,
+  "events": 50830,
+  "stored": 48796,
+  "eps_mean": 20541.660719866682,
+  "eps_sd": 847.5899033699121,
+  "storage_bytes": 4546560,
+  "data_bytes": 18401501,
+  "index_bytes": 1085440
+ }
+]

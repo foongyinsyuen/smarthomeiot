@@ -1,0 +1,870 @@
+{
+ "summary": {
+  "A_baseline|0.0": {
+   "detection_rate": [
+    0.0,
+    0.0
+   ],
+   "false_positive_rate": [
+    0.0,
+    0.0
+   ],
+   "duplicate_removal_rate": [
+    1.0,
+    0.0
+   ],
+   "invalid_stored_rate": [
+    0.0,
+    0.0
+   ],
+   "completeness": [
+    1.0,
+    0.0
+   ],
+   "accuracy": [
+    1.0,
+    0.0
+   ],
+   "exact_record_rate": [
+    1.0,
+    0.0
+   ],
+   "throughput_eps": [
+    82010.102404556,
+    11308.550037378922
+   ]
+  },
+  "B_native|0.0": {
+   "detection_rate": [
+    0.0,
+    0.0
+   ],
+   "false_positive_rate": [
+    0.0,
+    0.0
+   ],
+   "duplicate_removal_rate": [
+    1.0,
+    0.0
+   ],
+   "invalid_stored_rate": [
+    0.0,
+    0.0
+   ],
+   "completeness": [
+    1.0,
+    0.0
+   ],
+   "accuracy": [
+    1.0,
+    0.0
+   ],
+   "exact_record_rate": [
+    1.0,
+    0.0
+   ],
+   "throughput_eps": [
+    42027.9277430078,
+    5941.768759155743
+   ]
+  },
+  "C_impute|0.0": {
+   "detection_rate": [
+    0.0,
+    0.0
+   ],
+   "false_positive_rate": [
+    0.0,
+    0.0
+   ],
+   "duplicate_removal_rate": [
+    1.0,
+    0.0
+   ],
+   "invalid_stored_rate": [
+    0.0,
+    0.0
+   ],
+   "completeness": [
+    1.0,
+    0.0
+   ],
+   "accuracy": [
+    1.0,
+    0.0
+   ],
+   "exact_record_rate": [
+    1.0,
+    0.0
+   ],
+   "throughput_eps": [
+    23625.121525060804,
+    4189.9497551818895
+   ]
+  },
+  "C_strict|0.0": {
+   "detection_rate": [
+    0.0,
+    0.0
+   ],
+   "false_positive_rate": [
+    0.0,
+    0.0
+   ],
+   "duplicate_removal_rate": [
+    1.0,
+    0.0
+   ],
+   "invalid_stored_rate": [
+    0.0,
+    0.0
+   ],
+   "completeness": [
+    1.0,
+    0.0
+   ],
+   "accuracy": [
+    1.0,
+    0.0
+   ],
+   "exact_record_rate": [
+    1.0,
+    0.0
+   ],
+   "throughput_eps": [
+    25245.444690869364,
+    1317.904141492762
+   ]
+  },
+  "A_baseline|0.05": {
+   "detection_rate": [
+    0.0,
+    0.0
+   ],
+   "false_positive_rate": [
+    0.0,
+    0.0
+   ],
+   "duplicate_removal_rate": [
+    0.0,
+    0.0
+   ],
+   "invalid_stored_rate": [
+    0.04958515448982537,
+    0.00031904374031853345
+   ],
+   "completeness": [
+    0.9583999999999999,
+    0.006542170893518456
+   ],
+   "accuracy": [
+    0.9957800163390339,
+    0.00018483084474160688
+   ],
+   "exact_record_rate": [
+    0.9616,
+    0.008173126696681026
+   ],
+   "throughput_eps": [
+    88029.88545860711,
+    10127.871217729373
+   ]
+  },
+  "B_native|0.05": {
+   "detection_rate": [
+    0.76,
+    0.1019803902718557
+   ],
+   "false_positive_rate": [
+    0.0,
+    0.0
+   ],
+   "duplicate_removal_rate": [
+    1.0,
+    0.0
+   ],
+   "invalid_stored_rate": [
+    0.012354545451865798,
+    0.005202935944279489
+   ],
+   "completeness": [
+    0.9583999999999999,
+    0.006542170893518456
+   ],
+   "accuracy": [
+    0.9988768595043758,
+    0.00047299417675269074
+   ],
+   "exact_record_rate": [
+    0.9583999999999999,
+    0.006542170893518456
+   ],
+   "throughput_eps": [
+    32132.618399441482,
+    5870.232285834509
+   ]
+  },
+  "C_impute|0.05": {
+   "detection_rate": [
+    1.0,
+    0.0
+   ],
+   "false_positive_rate": [
+    0.0,
+    0.0
+   ],
+   "duplicate_removal_rate": [
+    1.0,
+    0.0
+   ],
+   "invalid_stored_rate": [
+    0.0,
+    0.0
+   ],
+   "completeness": [
+    0.9904,
+    0.0060663003552412454
+   ],
+   "accuracy": [
+    0.9991197698572036,
+    0.0005686245888688662
+   ],
+   "exact_record_rate": [
+    0.9808,
+    0.007014271166700079
+   ],
+   "throughput_eps": [
+    19509.641136643688,
+    4362.9070319599505
+   ]
+  },
+  "C_strict|0.05": {
+   "detection_rate": [
+    1.0,
+    0.0
+   ],
+   "false_positive_rate": [
+    0.0,
+    0.0
+   ],
+   "duplicate_removal_rate": [
+    1.0,
+    0.0
+   ],
+   "invalid_stored_rate": [
+    0.0,
+    0.0
+   ],
+   "completeness": [
+    0.9808,
+    0.007014271166700079
+   ],
+   "accuracy": [
+    1.0,
+    0.0
+   ],
+   "exact_record_rate": [
+    0.9808,
+    0.007014271166700079
+   ],
+   "throughput_eps": [
+    19700.462236842966,
+    2829.1162863178192
+   ]
+  },
+  "A_baseline|0.1": {
+   "detection_rate": [
+    0.0,
+    0.0
+   ],
+   "false_positive_rate": [
+    0.0,
+    0.0
+   ],
+   "duplicate_removal_rate": [
+    0.0,
+    0.0
+   ],
+   "invalid_stored_rate": [
+    0.09815905099245559,
+    0.0007340297405628542
+   ],
+   "completeness": [
+    0.9188000000000001,
+    0.0075630681604756216
+   ],
+   "accuracy": [
+    0.9918595902698025,
+    0.0004669722665649817
+   ],
+   "exact_record_rate": [
+    0.9276,
+    0.011781341180018499
+   ],
+   "throughput_eps": [
+    73643.80065357819,
+    20494.537861775538
+   ]
+  },
+  "B_native|0.1": {
+   "detection_rate": [
+    0.72,
+    0.05099019513592785
+   ],
+   "false_positive_rate": [
+    0.0,
+    0.0
+   ],
+   "duplicate_removal_rate": [
+    1.0,
+    0.0
+   ],
+   "invalid_stored_rate": [
+    0.029566699436095197,
+    0.005331008310700002
+   ],
+   "completeness": [
+    0.9188000000000001,
+    0.0075630681604756216
+   ],
+   "accuracy": [
+    0.9973121182330822,
+    0.0004846371191545412
+   ],
+   "exact_record_rate": [
+    0.9188000000000001,
+    0.0075630681604756216
+   ],
+   "throughput_eps": [
+    27944.832594333006,
+    5744.810795873107
+   ]
+  },
+  "C_impute|0.1": {
+   "detection_rate": [
+    1.0,
+    0.0
+   ],
+   "false_positive_rate": [
+    0.0,
+    0.0
+   ],
+   "duplicate_removal_rate": [
+    1.0,
+    0.0
+   ],
+   "invalid_stored_rate": [
+    0.0,
+    0.0
+   ],
+   "completeness": [
+    0.9732,
+    0.009011104260855055
+   ],
+   "accuracy": [
+    0.9985046943246219,
+    0.00040075968171938113
+   ],
+   "exact_record_rate": [
+    0.9571999999999999,
+    0.010733126291999
+   ],
+   "throughput_eps": [
+    18802.440028693636,
+    1907.0058481893793
+   ]
+  },
+  "C_strict|0.1": {
+   "detection_rate": [
+    1.0,
+    0.0
+   ],
+   "false_positive_rate": [
+    0.0,
+    0.0
+   ],
+   "duplicate_removal_rate": [
+    1.0,
+    0.0
+   ],
+   "invalid_stored_rate": [
+    0.0,
+    0.0
+   ],
+   "completeness": [
+    0.9571999999999999,
+    0.010733126291999
+   ],
+   "accuracy": [
+    1.0,
+    0.0
+   ],
+   "exact_record_rate": [
+    0.9571999999999999,
+    0.010733126291999
+   ],
+   "throughput_eps": [
+    19097.0960418821,
+    2228.0902462951994
+   ]
+  },
+  "A_baseline|0.2": {
+   "detection_rate": [
+    0.0,
+    0.0
+   ],
+   "false_positive_rate": [
+    0.0,
+    0.0
+   ],
+   "duplicate_removal_rate": [
+    0.0,
+    0.0
+   ],
+   "invalid_stored_rate": [
+    0.19269621546206678,
+    0.002079352674168808
+   ],
+   "completeness": [
+    0.838,
+    0.011224972160321834
+   ],
+   "accuracy": [
+    0.9841239786026529,
+    0.0007550359611975796
+   ],
+   "exact_record_rate": [
+    0.8568,
+    0.017753872816937733
+   ],
+   "throughput_eps": [
+    94948.92623157028,
+    12558.33703796796
+   ]
+  },
+  "B_native|0.2": {
+   "detection_rate": [
+    0.724,
+    0.055497747702046435
+   ],
+   "false_positive_rate": [
+    0.0,
+    0.0
+   ],
+   "duplicate_removal_rate": [
+    1.0,
+    0.0
+   ],
+   "invalid_stored_rate": [
+    0.061773576920586465,
+    0.012200382650701436
+   ],
+   "completeness": [
+    0.838,
+    0.011224972160321834
+   ],
+   "accuracy": [
+    0.9943842202799467,
+    0.00110912569551832
+   ],
+   "exact_record_rate": [
+    0.838,
+    0.011224972160321834
+   ],
+   "throughput_eps": [
+    27638.434266349494,
+    2639.7129157712625
+   ]
+  },
+  "C_impute|0.2": {
+   "detection_rate": [
+    1.0,
+    0.0
+   ],
+   "false_positive_rate": [
+    0.0,
+    0.0
+   ],
+   "duplicate_removal_rate": [
+    1.0,
+    0.0
+   ],
+   "invalid_stored_rate": [
+    0.0,
+    0.0
+   ],
+   "completeness": [
+    0.9491999999999999,
+    0.015006665185843227
+   ],
+   "accuracy": [
+    0.9963306539902894,
+    0.001178373596297663
+   ],
+   "exact_record_rate": [
+    0.9108,
+    0.012696456198483114
+   ],
+   "throughput_eps": [
+    20372.07065332406,
+    1622.0582960490406
+   ]
+  },
+  "C_strict|0.2": {
+   "detection_rate": [
+    1.0,
+    0.0
+   ],
+   "false_positive_rate": [
+    0.0,
+    0.0
+   ],
+   "duplicate_removal_rate": [
+    1.0,
+    0.0
+   ],
+   "invalid_stored_rate": [
+    0.0,
+    0.0
+   ],
+   "completeness": [
+    0.9104,
+    0.012759310326189276
+   ],
+   "accuracy": [
+    1.0,
+    0.0
+   ],
+   "exact_record_rate": [
+    0.9104,
+    0.012759310326189276
+   ],
+   "throughput_eps": [
+    20803.949668888174,
+    2225.5596815351396
+   ]
+  },
+  "A_baseline|0.3": {
+   "detection_rate": [
+    0.0,
+    0.0
+   ],
+   "false_positive_rate": [
+    0.0,
+    0.0
+   ],
+   "duplicate_removal_rate": [
+    0.0,
+    0.0
+   ],
+   "invalid_stored_rate": [
+    0.28380331716428897,
+    0.0035221583446371873
+   ],
+   "completeness": [
+    0.7572,
+    0.013084341787036912
+   ],
+   "accuracy": [
+    0.9766691005908918,
+    0.0010799172549223665
+   ],
+   "exact_record_rate": [
+    0.786,
+    0.02204540768504862
+   ],
+   "throughput_eps": [
+    92279.82920416252,
+    8434.560048824567
+   ]
+  },
+  "B_native|0.3": {
+   "detection_rate": [
+    0.7386666666666667,
+    0.049080432851482565
+   ],
+   "false_positive_rate": [
+    0.0,
+    0.0
+   ],
+   "duplicate_removal_rate": [
+    1.0,
+    0.0
+   ],
+   "invalid_stored_rate": [
+    0.09375065533295426,
+    0.01704515502250344
+   ],
+   "completeness": [
+    0.7572,
+    0.013084341787036912
+   ],
+   "accuracy": [
+    0.9914772131515497,
+    0.0015495595475003086
+   ],
+   "exact_record_rate": [
+    0.7572,
+    0.013084341787036912
+   ],
+   "throughput_eps": [
+    25875.730187464604,
+    5274.699146549312
+   ]
+  },
+  "C_impute|0.3": {
+   "detection_rate": [
+    1.0,
+    0.0
+   ],
+   "false_positive_rate": [
+    0.0,
+    0.0
+   ],
+   "duplicate_removal_rate": [
+    1.0,
+    0.0
+   ],
+   "invalid_stored_rate": [
+    0.0,
+    0.0
+   ],
+   "completeness": [
+    0.9336,
+    0.015962455951387892
+   ],
+   "accuracy": [
+    0.9939310249021902,
+    0.0009327600099941262
+   ],
+   "exact_record_rate": [
+    0.8712,
+    0.012296340919151529
+   ],
+   "throughput_eps": [
+    19756.21936899424,
+    2055.0093834840927
+   ]
+  },
+  "C_strict|0.3": {
+   "detection_rate": [
+    1.0,
+    0.0
+   ],
+   "false_positive_rate": [
+    0.0,
+    0.0
+   ],
+   "duplicate_removal_rate": [
+    1.0,
+    0.0
+   ],
+   "invalid_stored_rate": [
+    0.0,
+    0.0
+   ],
+   "completeness": [
+    0.8712,
+    0.012296340919151529
+   ],
+   "accuracy": [
+    1.0,
+    0.0
+   ],
+   "exact_record_rate": [
+    0.8712,
+    0.012296340919151529
+   ],
+   "throughput_eps": [
+    22227.83562406268,
+    2137.8927004701377
+   ]
+  }
+ },
+ "per_type": {
+  "A_baseline": {
+   "missing_value": [
+    0,
+    149
+   ],
+   "type_garbage": [
+    0,
+    131
+   ],
+   "ts_future": [
+    0,
+    140
+   ],
+   "category_variant": [
+    0,
+    151
+   ],
+   "energy_inconsistent": [
+    0,
+    147
+   ],
+   "orphan_room": [
+    0,
+    149
+   ],
+   "ts_string": [
+    0,
+    166
+   ],
+   "type_string_num": [
+    0,
+    154
+   ],
+   "duplicate_conflict": [
+    0,
+    157
+   ],
+   "out_of_range": [
+    0,
+    132
+   ],
+   "duplicate_exact": [
+    0,
+    149
+   ]
+  },
+  "B_native": {
+   "missing_value": [
+    149,
+    149
+   ],
+   "type_garbage": [
+    131,
+    131
+   ],
+   "ts_future": [
+    0,
+    140
+   ],
+   "category_variant": [
+    151,
+    151
+   ],
+   "energy_inconsistent": [
+    2,
+    147
+   ],
+   "orphan_room": [
+    0,
+    149
+   ],
+   "ts_string": [
+    166,
+    166
+   ],
+   "type_string_num": [
+    154,
+    154
+   ],
+   "duplicate_conflict": [
+    157,
+    157
+   ],
+   "out_of_range": [
+    132,
+    132
+   ],
+   "duplicate_exact": [
+    149,
+    149
+   ]
+  },
+  "C_strict": {
+   "missing_value": [
+    149,
+    149
+   ],
+   "type_garbage": [
+    131,
+    131
+   ],
+   "ts_future": [
+    140,
+    140
+   ],
+   "category_variant": [
+    151,
+    151
+   ],
+   "energy_inconsistent": [
+    147,
+    147
+   ],
+   "orphan_room": [
+    149,
+    149
+   ],
+   "ts_string": [
+    166,
+    166
+   ],
+   "type_string_num": [
+    154,
+    154
+   ],
+   "duplicate_conflict": [
+    157,
+    157
+   ],
+   "out_of_range": [
+    132,
+    132
+   ],
+   "duplicate_exact": [
+    149,
+    149
+   ]
+  },
+  "C_impute": {
+   "missing_value": [
+    149,
+    149
+   ],
+   "type_garbage": [
+    131,
+    131
+   ],
+   "ts_future": [
+    140,
+    140
+   ],
+   "category_variant": [
+    151,
+    151
+   ],
+   "energy_inconsistent": [
+    147,
+    147
+   ],
+   "orphan_room": [
+    149,
+    149
+   ],
+   "ts_string": [
+    166,
+    166
+   ],
+   "type_string_num": [
+    154,
+    154
+   ],
+   "duplicate_conflict": [
+    157,
+    157
+   ],
+   "out_of_range": [
+    132,
+    132
+   ],
+   "duplicate_exact": [
+    149,
+    149
+   ]
+  }
+ }
+}

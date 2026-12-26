@@ -1,0 +1,17 @@
+digraph G { rankdir=TB; dpi=300; size="3.45,5"; nodesep=0.25; ranksep=0.2; newrank=true;
+ node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=8.5, margin="0.07,0.03"];
+ edge [color="#666666", arrowsize=0.55, fontname="DejaVu Sans", fontsize=7];
+ gw [label="Smart-home gateways\n(sensor + energy events, batches of 100)", fillcolor="#f2f2f2", color="#666666"];
+ subgraph cluster_v { label="VCIL (application layer)"; fontname="DejaVu Sans"; fontsize=8; color="#f2a600"; style="rounded";
+  s1 [label="1  Canonicalise types, timestamps, categories", fillcolor="#fff6e0", color="#f2a600"];
+  s2 [label="2  Deduplicate (Reading_ID + SHA-1 fingerprint)", fillcolor="#fff6e0", color="#f2a600"];
+  s3 [label="3  Rule checks: completeness, validity, timeliness,\nreferential integrity, cross-field consistency", fillcolor="#fff6e0", color="#f2a600"];
+  s4 [label="4  Repair / impute + dq metadata;\nroute each event", fillcolor="#fff6e0", color="#f2a600"];
+  s1->s2->s3->s4; }
+ ref [label="Room collection\n(reference cache)", fillcolor="#e3f7f2", color="#00b894"];
+ r [label="readings\n$jsonSchema + unique index\n(defence in depth)", fillcolor="#e3f7f2", color="#00b894"];
+ q [label="quarantine\nraw payload + reason codes", fillcolor="#fdecec", color="#ec4647"];
+ {rank=same; s3; ref}
+ {rank=same; r; q}
+ gw->s1; ref->s3 [style=dashed, label="lookup"];
+ s4->r [label=" valid / repaired /\n imputed"]; s4->q [label=" unrepairable /\n conflict"]; }

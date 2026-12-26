@@ -1,0 +1,12 @@
+{'approach': 'A_baseline', 'factor': 1, 'events': 510, 'stored': 510, 'eps_mean': 90916.16833166574, 'eps_sd': 6302.435854103933, 'storage_bytes': 57344, 'data_bytes': 164448, 'index_bytes': 20480}
+{'approach': 'B_native', 'factor': 1, 'events': 510, 'stored': 476, 'eps_mean': 17560.27116545379, 'eps_sd': 5202.869330699033, 'storage_bytes': 57344, 'data_bytes': 153400, 'index_bytes': 45056}
+{'approach': 'C_impute', 'factor': 1, 'events': 510, 'stored': 483, 'eps_mean': 13046.24519022608, 'eps_sd': 1188.5958821316922, 'storage_bytes': 57344, 'data_bytes': 175684, 'index_bytes': 40960}
+{'approach': 'A_baseline', 'factor': 10, 'events': 5101, 'stored': 5101, 'eps_mean': 87831.96640713126, 'eps_sd': 15148.463305884763, 'storage_bytes': 434176, 'data_bytes': 1688880, 'index_bytes': 65536}
+{'approach': 'B_native', 'factor': 10, 'events': 5101, 'stored': 4724, 'eps_mean': 30152.94913432198, 'eps_sd': 3642.1553241088445, 'storage_bytes': 401408, 'data_bytes': 1563528, 'index_bytes': 131072}
+{'approach': 'C_impute', 'factor': 10, 'events': 5101, 'stored': 4901, 'eps_mean': 27708.488843203308, 'eps_sd': 2346.9229665760417, 'storage_bytes': 466944, 'data_bytes': 1827284, 'index_bytes': 135168}
+{'approach': 'A_baseline', 'factor': 50, 'events': 25425, 'stored': 25425, 'eps_mean': 79198.72442507792, 'eps_sd': 15133.147546337728, 'storage_bytes': 2097152, 'data_bytes': 8423025, 'index_bytes': 266240}
+{'approach': 'B_native', 'factor': 50, 'events': 25425, 'stored': 23629, 'eps_mean': 27198.226669615568, 'eps_sd': 2191.5626870356837, 'storage_bytes': 1949696, 'data_bytes': 7826314, 'index_bytes': 536576}
+{'approach': 'C_impute', 'factor': 50, 'events': 25425, 'stored': 24381, 'eps_mean': 22418.666069945866, 'eps_sd': 613.0401401491503, 'storage_bytes': 2252800, 'data_bytes': 9095324, 'index_bytes': 552960}
+{'approach': 'A_baseline', 'factor': 100, 'events': 50830, 'stored': 50830, 'eps_mean': 76664.30952417284, 'eps_sd': 2589.7295557671987, 'storage_bytes': 4173824, 'data_bytes': 16841949, 'index_bytes': 520192}
+{'approach': 'B_native', 'factor': 100, 'events': 50830, 'stored': 47216, 'eps_mean': 26118.82694104295, 'eps_sd': 1977.9101922824063, 'storage_bytes': 3874816, 'data_bytes': 15639786, 'index_bytes': 1048576}
+{'approach': 'C_impute', 'factor': 100, 'events': 50830, 'stored': 48796, 'eps_mean': 20397.657394135396, 'eps_sd': 1389.2592340100607, 'storage_bytes': 5992448, 'data_bytes': 18206317, 'index_bytes': 1286144}

@@ -1,0 +1,4002 @@
+[
+ {
+  "Appliance_Usage_kWh": 1.31,
+  "HVAC_Usage_kWh": 2.39,
+  "Water_Heater_kWh": 1.15,
+  "Total_Energy_kWh": 4.85,
+  "Energy_ID": "E001",
+  "Reading_ID": "RD001"
+ },
+ {
+  "Appliance_Usage_kWh": 4.19,
+  "HVAC_Usage_kWh": 5.96,
+  "Water_Heater_kWh": 3.62,
+  "Total_Energy_kWh": 13.77,
+  "Energy_ID": "E002",
+  "Reading_ID": "RD002"
+ },
+ {
+  "Appliance_Usage_kWh": 1.69,
+  "HVAC_Usage_kWh": 4.98,
+  "Water_Heater_kWh": 3.18,
+  "Total_Energy_kWh": 9.85,
+  "Energy_ID": "E003",
+  "Reading_ID": "RD003"
+ },
+ {
+  "Appliance_Usage_kWh": 4.71,
+  "HVAC_Usage_kWh": 2.36,
+  "Water_Heater_kWh": 3.49,
+  "Total_Energy_kWh": 10.56,
+  "Energy_ID": "E004",
+  "Reading_ID": "RD004"
+ },
+ {
+  "Appliance_Usage_kWh": 0.31,
+  "HVAC_Usage_kWh": 6.11,
+  "Water_Heater_kWh": 5.9,
+  "Total_Energy_kWh": 12.32,
+  "Energy_ID": "E005",
+  "Reading_ID": "RD005"
+ },
+ {
+  "Appliance_Usage_kWh": 0.64,
+  "HVAC_Usage_kWh": 9.29,
+  "Water_Heater_kWh": 2.61,
+  "Total_Energy_kWh": 12.54,
+  "Energy_ID": "E006",
+  "Reading_ID": "RD006"
+ },
+ {
+  "Appliance_Usage_kWh": 1.51,
+  "HVAC_Usage_kWh": 6.5,
+  "Water_Heater_kWh": 3.26,
+  "Total_Energy_kWh": 11.27,
+  "Energy_ID": "E007",
+  "Reading_ID": "RD007"
+ },
+ {
+  "Appliance_Usage_kWh": 4.86,
+  "HVAC_Usage_kWh": 0.74,
+  "Water_Heater_kWh": 3.34,
+  "Total_Energy_kWh": 8.94,
+  "Energy_ID": "E008",
+  "Reading_ID": "RD008"
+ },
+ {
+  "Appliance_Usage_kWh": 1.3,
+  "HVAC_Usage_kWh": 6.81,
+  "Water_Heater_kWh": 3.42,
+  "Total_Energy_kWh": 11.53,
+  "Energy_ID": "E009",
+  "Reading_ID": "RD009"
+ },
+ {
+  "Appliance_Usage_kWh": 2.85,
+  "HVAC_Usage_kWh": 9.29,
+  "Water_Heater_kWh": 2.25,
+  "Total_Energy_kWh": 14.39,
+  "Energy_ID": "E010",
+  "Reading_ID": "RD010"
+ },
+ {
+  "Appliance_Usage_kWh": 4.09,
+  "HVAC_Usage_kWh": 1.02,
+  "Water_Heater_kWh": 4.41,
+  "Total_Energy_kWh": 9.52,
+  "Energy_ID": "E011",
+  "Reading_ID": "RD011"
+ },
+ {
+  "Appliance_Usage_kWh": 1.6,
+  "HVAC_Usage_kWh": 8.89,
+  "Water_Heater_kWh": 3.66,
+  "Total_Energy_kWh": 14.15,
+  "Energy_ID": "E012",
+  "Reading_ID": "RD012"
+ },
+ {
+  "Appliance_Usage_kWh": 1.59,
+  "HVAC_Usage_kWh": 2.22,
+  "Water_Heater_kWh": 5.95,
+  "Total_Energy_kWh": 9.76,
+  "Energy_ID": "E013",
+  "Reading_ID": "RD013"
+ },
+ {
+  "Appliance_Usage_kWh": 1.95,
+  "HVAC_Usage_kWh": 2.84,
+  "Water_Heater_kWh": 1.39,
+  "Total_Energy_kWh": 6.18,
+  "Energy_ID": "E014",
+  "Reading_ID": "RD014"
+ },
+ {
+  "Appliance_Usage_kWh": 2.69,
+  "HVAC_Usage_kWh": 6.91,
+  "Water_Heater_kWh": 4.97,
+  "Total_Energy_kWh": 14.57,
+  "Energy_ID": "E015",
+  "Reading_ID": "RD015"
+ },
+ {
+  "Appliance_Usage_kWh": 2.91,
+  "HVAC_Usage_kWh": 6.46,
+  "Water_Heater_kWh": 5.87,
+  "Total_Energy_kWh": 15.24,
+  "Energy_ID": "E016",
+  "Reading_ID": "RD016"
+ },
+ {
+  "Appliance_Usage_kWh": 4.94,
+  "HVAC_Usage_kWh": 9.9,
+  "Water_Heater_kWh": 5.84,
+  "Total_Energy_kWh": 20.68,
+  "Energy_ID": "E017",
+  "Reading_ID": "RD017"
+ },
+ {
+  "Appliance_Usage_kWh": 0.85,
+  "HVAC_Usage_kWh": 7.15,
+  "Water_Heater_kWh": 1.21,
+  "Total_Energy_kWh": 9.21,
+  "Energy_ID": "E018",
+  "Reading_ID": "RD018"
+ },
+ {
+  "Appliance_Usage_kWh": 4.69,
+  "HVAC_Usage_kWh": 1.37,
+  "Water_Heater_kWh": 5.17,
+  "Total_Energy_kWh": 11.23,
+  "Energy_ID": "E019",
+  "Reading_ID": "RD019"
+ },
+ {
+  "Appliance_Usage_kWh": 0.63,
+  "HVAC_Usage_kWh": 9.04,
+  "Water_Heater_kWh": 1.88,
+  "Total_Energy_kWh": 11.55,
+  "Energy_ID": "E020",
+  "Reading_ID": "RD020"
+ },
+ {
+  "Appliance_Usage_kWh": 1.89,
+  "HVAC_Usage_kWh": 4.97,
+  "Water_Heater_kWh": 4.5,
+  "Total_Energy_kWh": 11.36,
+  "Energy_ID": "E021",
+  "Reading_ID": "RD021"
+ },
+ {
+  "Appliance_Usage_kWh": 2.75,
+  "HVAC_Usage_kWh": 4.21,
+  "Water_Heater_kWh": 5.18,
+  "Total_Energy_kWh": 12.14,
+  "Energy_ID": "E022",
+  "Reading_ID": "RD022"
+ },
+ {
+  "Appliance_Usage_kWh": 1.69,
+  "HVAC_Usage_kWh": 1.13,
+  "Water_Heater_kWh": 5.87,
+  "Total_Energy_kWh": 8.69,
+  "Energy_ID": "E023",
+  "Reading_ID": "RD023"
+ },
+ {
+  "Appliance_Usage_kWh": 3.28,
+  "HVAC_Usage_kWh": 6.95,
+  "Water_Heater_kWh": 3.73,
+  "Total_Energy_kWh": 13.96,
+  "Energy_ID": "E024",
+  "Reading_ID": "RD024"
+ },
+ {
+  "Appliance_Usage_kWh": 1.39,
+  "HVAC_Usage_kWh": 4.72,
+  "Water_Heater_kWh": 2.06,
+  "Total_Energy_kWh": 8.17,
+  "Energy_ID": "E025",
+  "Reading_ID": "RD025"
+ },
+ {
+  "Appliance_Usage_kWh": 4.85,
+  "HVAC_Usage_kWh": 8.87,
+  "Water_Heater_kWh": 1.81,
+  "Total_Energy_kWh": 15.53,
+  "Energy_ID": "E026",
+  "Reading_ID": "RD026"
+ },
+ {
+  "Appliance_Usage_kWh": 4.86,
+  "HVAC_Usage_kWh": 7.11,
+  "Water_Heater_kWh": 1.13,
+  "Total_Energy_kWh": 13.1,
+  "Energy_ID": "E027",
+  "Reading_ID": "RD027"
+ },
+ {
+  "Appliance_Usage_kWh": 1.77,
+  "HVAC_Usage_kWh": 1.47,
+  "Water_Heater_kWh": 2.46,
+  "Total_Energy_kWh": 5.7,
+  "Energy_ID": "E028",
+  "Reading_ID": "RD028"
+ },
+ {
+  "Appliance_Usage_kWh": 0.13,
+  "HVAC_Usage_kWh": 6.35,
+  "Water_Heater_kWh": 1.56,
+  "Total_Energy_kWh": 8.04,
+  "Energy_ID": "E029",
+  "Reading_ID": "RD029"
+ },
+ {
+  "Appliance_Usage_kWh": 4.8,
+  "HVAC_Usage_kWh": 0.9,
+  "Water_Heater_kWh": 2.77,
+  "Total_Energy_kWh": 8.47,
+  "Energy_ID": "E030",
+  "Reading_ID": "RD030"
+ },
+ {
+  "Appliance_Usage_kWh": 1.41,
+  "HVAC_Usage_kWh": 5.62,
+  "Water_Heater_kWh": 5.38,
+  "Total_Energy_kWh": 12.41,
+  "Energy_ID": "E031",
+  "Reading_ID": "RD031"
+ },
+ {
+  "Appliance_Usage_kWh": 4.24,
+  "HVAC_Usage_kWh": 9.83,
+  "Water_Heater_kWh": 3.36,
+  "Total_Energy_kWh": 17.43,
+  "Energy_ID": "E032",
+  "Reading_ID": "RD032"
+ },
+ {
+  "Appliance_Usage_kWh": 4.91,
+  "HVAC_Usage_kWh": 4.62,
+  "Water_Heater_kWh": 5.9,
+  "Total_Energy_kWh": 15.43,
+  "Energy_ID": "E033",
+  "Reading_ID": "RD033"
+ },
+ {
+  "Appliance_Usage_kWh": 0.11,
+  "HVAC_Usage_kWh": 4.57,
+  "Water_Heater_kWh": 1.89,
+  "Total_Energy_kWh": 6.57,
+  "Energy_ID": "E034",
+  "Reading_ID": "RD034"
+ },
+ {
+  "Appliance_Usage_kWh": 1.92,
+  "HVAC_Usage_kWh": 8.91,
+  "Water_Heater_kWh": 1.79,
+  "Total_Energy_kWh": 12.62,
+  "Energy_ID": "E035",
+  "Reading_ID": "RD035"
+ },
+ {
+  "Appliance_Usage_kWh": 0.43,
+  "HVAC_Usage_kWh": 7.18,
+  "Water_Heater_kWh": 3.22,
+  "Total_Energy_kWh": 10.83,
+  "Energy_ID": "E036",
+  "Reading_ID": "RD036"
+ },
+ {
+  "Appliance_Usage_kWh": 1.31,
+  "HVAC_Usage_kWh": 5.93,
+  "Water_Heater_kWh": 3.81,
+  "Total_Energy_kWh": 11.05,
+  "Energy_ID": "E037",
+  "Reading_ID": "RD037"
+ },
+ {
+  "Appliance_Usage_kWh": 0.23,
+  "HVAC_Usage_kWh": 1.02,
+  "Water_Heater_kWh": 1.12,
+  "Total_Energy_kWh": 2.37,
+  "Energy_ID": "E038",
+  "Reading_ID": "RD038"
+ },
+ {
+  "Appliance_Usage_kWh": 2.09,
+  "HVAC_Usage_kWh": 3.52,
+  "Water_Heater_kWh": 4.38,
+  "Total_Energy_kWh": 9.99,
+  "Energy_ID": "E039",
+  "Reading_ID": "RD039"
+ },
+ {
+  "Appliance_Usage_kWh": 1.32,
+  "HVAC_Usage_kWh": 9.33,
+  "Water_Heater_kWh": 4.5,
+  "Total_Energy_kWh": 15.15,
+  "Energy_ID": "E040",
+  "Reading_ID": "RD040"
+ },
+ {
+  "Appliance_Usage_kWh": 0.12,
+  "HVAC_Usage_kWh": 0.64,
+  "Water_Heater_kWh": 2.81,
+  "Total_Energy_kWh": 3.57,
+  "Energy_ID": "E041",
+  "Reading_ID": "RD041"
+ },
+ {
+  "Appliance_Usage_kWh": 1.89,
+  "HVAC_Usage_kWh": 9.05,
+  "Water_Heater_kWh": 3.95,
+  "Total_Energy_kWh": 14.89,
+  "Energy_ID": "E042",
+  "Reading_ID": "RD042"
+ },
+ {
+  "Appliance_Usage_kWh": 2.15,
+  "HVAC_Usage_kWh": 9.28,
+  "Water_Heater_kWh": 4.59,
+  "Total_Energy_kWh": 16.02,
+  "Energy_ID": "E043",
+  "Reading_ID": "RD043"
+ },
+ {
+  "Appliance_Usage_kWh": 1.23,
+  "HVAC_Usage_kWh": 5.28,
+  "Water_Heater_kWh": 4.16,
+  "Total_Energy_kWh": 10.67,
+  "Energy_ID": "E044",
+  "Reading_ID": "RD044"
+ },
+ {
+  "Appliance_Usage_kWh": 0.72,
+  "HVAC_Usage_kWh": 2.03,
+  "Water_Heater_kWh": 5.14,
+  "Total_Energy_kWh": 7.89,
+  "Energy_ID": "E045",
+  "Reading_ID": "RD045"
+ },
+ {
+  "Appliance_Usage_kWh": 1.23,
+  "HVAC_Usage_kWh": 4.07,
+  "Water_Heater_kWh": 3.17,
+  "Total_Energy_kWh": 8.47,
+  "Energy_ID": "E046",
+  "Reading_ID": "RD046"
+ },
+ {
+  "Appliance_Usage_kWh": 3.86,
+  "HVAC_Usage_kWh": 5.3,
+  "Water_Heater_kWh": 5.08,
+  "Total_Energy_kWh": 14.24,
+  "Energy_ID": "E047",
+  "Reading_ID": "RD047"
+ },
+ {
+  "Appliance_Usage_kWh": 4.46,
+  "HVAC_Usage_kWh": 7.03,
+  "Water_Heater_kWh": 5.97,
+  "Total_Energy_kWh": 17.46,
+  "Energy_ID": "E048",
+  "Reading_ID": "RD048"
+ },
+ {
+  "Appliance_Usage_kWh": 4.67,
+  "HVAC_Usage_kWh": 3.78,
+  "Water_Heater_kWh": 2.77,
+  "Total_Energy_kWh": 11.22,
+  "Energy_ID": "E049",
+  "Reading_ID": "RD049"
+ },
+ {
+  "Appliance_Usage_kWh": 2.44,
+  "HVAC_Usage_kWh": 3.29,
+  "Water_Heater_kWh": 5.95,
+  "Total_Energy_kWh": 11.68,
+  "Energy_ID": "E050",
+  "Reading_ID": "RD050"
+ },
+ {
+  "Appliance_Usage_kWh": 3.35,
+  "HVAC_Usage_kWh": 4.3,
+  "Water_Heater_kWh": 1.46,
+  "Total_Energy_kWh": 9.11,
+  "Energy_ID": "E051",
+  "Reading_ID": "RD051"
+ },
+ {
+  "Appliance_Usage_kWh": 3.09,
+  "HVAC_Usage_kWh": 5.38,
+  "Water_Heater_kWh": 2.93,
+  "Total_Energy_kWh": 11.4,
+  "Energy_ID": "E052",
+  "Reading_ID": "RD052"
+ },
+ {
+  "Appliance_Usage_kWh": 0.54,
+  "HVAC_Usage_kWh": 3.37,
+  "Water_Heater_kWh": 2.97,
+  "Total_Energy_kWh": 6.88,
+  "Energy_ID": "E053",
+  "Reading_ID": "RD053"
+ },
+ {
+  "Appliance_Usage_kWh": 1.89,
+  "HVAC_Usage_kWh": 5.85,
+  "Water_Heater_kWh": 4.39,
+  "Total_Energy_kWh": 12.13,
+  "Energy_ID": "E054",
+  "Reading_ID": "RD054"
+ },
+ {
+  "Appliance_Usage_kWh": 3.6,
+  "HVAC_Usage_kWh": 8.84,
+  "Water_Heater_kWh": 4.46,
+  "Total_Energy_kWh": 16.9,
+  "Energy_ID": "E055",
+  "Reading_ID": "RD055"
+ },
+ {
+  "Appliance_Usage_kWh": 0.52,
+  "HVAC_Usage_kWh": 5.32,
+  "Water_Heater_kWh": 4.89,
+  "Total_Energy_kWh": 10.73,
+  "Energy_ID": "E056",
+  "Reading_ID": "RD056"
+ },
+ {
+  "Appliance_Usage_kWh": 0.44,
+  "HVAC_Usage_kWh": 5.37,
+  "Water_Heater_kWh": 1.93,
+  "Total_Energy_kWh": 7.74,
+  "Energy_ID": "E057",
+  "Reading_ID": "RD057"
+ },
+ {
+  "Appliance_Usage_kWh": 1.94,
+  "HVAC_Usage_kWh": 5.1,
+  "Water_Heater_kWh": 1.46,
+  "Total_Energy_kWh": 8.5,
+  "Energy_ID": "E058",
+  "Reading_ID": "RD058"
+ },
+ {
+  "Appliance_Usage_kWh": 4.04,
+  "HVAC_Usage_kWh": 5.68,
+  "Water_Heater_kWh": 1.37,
+  "Total_Energy_kWh": 11.09,
+  "Energy_ID": "E059",
+  "Reading_ID": "RD059"
+ },
+ {
+  "Appliance_Usage_kWh": 2.13,
+  "HVAC_Usage_kWh": 9.49,
+  "Water_Heater_kWh": 4.73,
+  "Total_Energy_kWh": 16.35,
+  "Energy_ID": "E060",
+  "Reading_ID": "RD060"
+ },
+ {
+  "Appliance_Usage_kWh": 0.56,
+  "HVAC_Usage_kWh": 9.32,
+  "Water_Heater_kWh": 4.33,
+  "Total_Energy_kWh": 14.21,
+  "Energy_ID": "E061",
+  "Reading_ID": "RD061"
+ },
+ {
+  "Appliance_Usage_kWh": 3.91,
+  "HVAC_Usage_kWh": 7.13,
+  "Water_Heater_kWh": 5.33,
+  "Total_Energy_kWh": 16.37,
+  "Energy_ID": "E062",
+  "Reading_ID": "RD062"
+ },
+ {
+  "Appliance_Usage_kWh": 4.47,
+  "HVAC_Usage_kWh": 9.55,
+  "Water_Heater_kWh": 5.33,
+  "Total_Energy_kWh": 19.35,
+  "Energy_ID": "E063",
+  "Reading_ID": "RD063"
+ },
+ {
+  "Appliance_Usage_kWh": 2.67,
+  "HVAC_Usage_kWh": 7.69,
+  "Water_Heater_kWh": 3.62,
+  "Total_Energy_kWh": 13.98,
+  "Energy_ID": "E064",
+  "Reading_ID": "RD064"
+ },
+ {
+  "Appliance_Usage_kWh": 1.72,
+  "HVAC_Usage_kWh": 3.71,
+  "Water_Heater_kWh": 1.85,
+  "Total_Energy_kWh": 7.28,
+  "Energy_ID": "E065",
+  "Reading_ID": "RD065"
+ },
+ {
+  "Appliance_Usage_kWh": 3.68,
+  "HVAC_Usage_kWh": 8.21,
+  "Water_Heater_kWh": 5.63,
+  "Total_Energy_kWh": 17.52,
+  "Energy_ID": "E066",
+  "Reading_ID": "RD066"
+ },
+ {
+  "Appliance_Usage_kWh": 2.46,
+  "HVAC_Usage_kWh": 5.65,
+  "Water_Heater_kWh": 0.36,
+  "Total_Energy_kWh": 8.47,
+  "Energy_ID": "E067",
+  "Reading_ID": "RD067"
+ },
+ {
+  "Appliance_Usage_kWh": 0.48,
+  "HVAC_Usage_kWh": 6.93,
+  "Water_Heater_kWh": 2.09,
+  "Total_Energy_kWh": 9.5,
+  "Energy_ID": "E068",
+  "Reading_ID": "RD068"
+ },
+ {
+  "Appliance_Usage_kWh": 3.29,
+  "HVAC_Usage_kWh": 6.44,
+  "Water_Heater_kWh": 4.92,
+  "Total_Energy_kWh": 14.65,
+  "Energy_ID": "E069",
+  "Reading_ID": "RD069"
+ },
+ {
+  "Appliance_Usage_kWh": 2.54,
+  "HVAC_Usage_kWh": 2.25,
+  "Water_Heater_kWh": 3.5,
+  "Total_Energy_kWh": 8.29,
+  "Energy_ID": "E070",
+  "Reading_ID": "RD070"
+ },
+ {
+  "Appliance_Usage_kWh": 4.9,
+  "HVAC_Usage_kWh": 8.85,
+  "Water_Heater_kWh": 2.39,
+  "Total_Energy_kWh": 16.14,
+  "Energy_ID": "E071",
+  "Reading_ID": "RD071"
+ },
+ {
+  "Appliance_Usage_kWh": 2.52,
+  "HVAC_Usage_kWh": 2.25,
+  "Water_Heater_kWh": 2.3,
+  "Total_Energy_kWh": 7.07,
+  "Energy_ID": "E072",
+  "Reading_ID": "RD072"
+ },
+ {
+  "Appliance_Usage_kWh": 0.85,
+  "HVAC_Usage_kWh": 9.63,
+  "Water_Heater_kWh": 4.93,
+  "Total_Energy_kWh": 15.41,
+  "Energy_ID": "E073",
+  "Reading_ID": "RD073"
+ },
+ {
+  "Appliance_Usage_kWh": 1.83,
+  "HVAC_Usage_kWh": 8.82,
+  "Water_Heater_kWh": 3.33,
+  "Total_Energy_kWh": 13.98,
+  "Energy_ID": "E074",
+  "Reading_ID": "RD074"
+ },
+ {
+  "Appliance_Usage_kWh": 2.27,
+  "HVAC_Usage_kWh": 3.85,
+  "Water_Heater_kWh": 3.76,
+  "Total_Energy_kWh": 9.88,
+  "Energy_ID": "E075",
+  "Reading_ID": "RD075"
+ },
+ {
+  "Appliance_Usage_kWh": 0.59,
+  "HVAC_Usage_kWh": 3.98,
+  "Water_Heater_kWh": 1.3,
+  "Total_Energy_kWh": 5.87,
+  "Energy_ID": "E076",
+  "Reading_ID": "RD076"
+ },
+ {
+  "Appliance_Usage_kWh": 1.53,
+  "HVAC_Usage_kWh": 8.92,
+  "Water_Heater_kWh": 5.25,
+  "Total_Energy_kWh": 15.7,
+  "Energy_ID": "E077",
+  "Reading_ID": "RD077"
+ },
+ {
+  "Appliance_Usage_kWh": 3.74,
+  "HVAC_Usage_kWh": 8.14,
+  "Water_Heater_kWh": 1.45,
+  "Total_Energy_kWh": 13.33,
+  "Energy_ID": "E078",
+  "Reading_ID": "RD078"
+ },
+ {
+  "Appliance_Usage_kWh": 1.15,
+  "HVAC_Usage_kWh": 8.12,
+  "Water_Heater_kWh": 3.49,
+  "Total_Energy_kWh": 12.76,
+  "Energy_ID": "E079",
+  "Reading_ID": "RD079"
+ },
+ {
+  "Appliance_Usage_kWh": 4.05,
+  "HVAC_Usage_kWh": 7.46,
+  "Water_Heater_kWh": 0.4,
+  "Total_Energy_kWh": 11.91,
+  "Energy_ID": "E080",
+  "Reading_ID": "RD080"
+ },
+ {
+  "Appliance_Usage_kWh": 2.85,
+  "HVAC_Usage_kWh": 4.64,
+  "Water_Heater_kWh": 1.1,
+  "Total_Energy_kWh": 8.59,
+  "Energy_ID": "E081",
+  "Reading_ID": "RD081"
+ },
+ {
+  "Appliance_Usage_kWh": 0.81,
+  "HVAC_Usage_kWh": 7.28,
+  "Water_Heater_kWh": 4.82,
+  "Total_Energy_kWh": 12.91,
+  "Energy_ID": "E082",
+  "Reading_ID": "RD082"
+ },
+ {
+  "Appliance_Usage_kWh": 3.63,
+  "HVAC_Usage_kWh": 3.21,
+  "Water_Heater_kWh": 3.94,
+  "Total_Energy_kWh": 10.78,
+  "Energy_ID": "E083",
+  "Reading_ID": "RD083"
+ },
+ {
+  "Appliance_Usage_kWh": 1.12,
+  "HVAC_Usage_kWh": 3.13,
+  "Water_Heater_kWh": 5.0,
+  "Total_Energy_kWh": 9.25,
+  "Energy_ID": "E084",
+  "Reading_ID": "RD084"
+ },
+ {
+  "Appliance_Usage_kWh": 1.04,
+  "HVAC_Usage_kWh": 3.6,
+  "Water_Heater_kWh": 2.76,
+  "Total_Energy_kWh": 7.4,
+  "Energy_ID": "E085",
+  "Reading_ID": "RD085"
+ },
+ {
+  "Appliance_Usage_kWh": 2.98,
+  "HVAC_Usage_kWh": 2.12,
+  "Water_Heater_kWh": 4.66,
+  "Total_Energy_kWh": 9.76,
+  "Energy_ID": "E086",
+  "Reading_ID": "RD086"
+ },
+ {
+  "Appliance_Usage_kWh": 1.14,
+  "HVAC_Usage_kWh": 5.52,
+  "Water_Heater_kWh": 1.32,
+  "Total_Energy_kWh": 7.98,
+  "Energy_ID": "E087",
+  "Reading_ID": "RD087"
+ },
+ {
+  "Appliance_Usage_kWh": 0.54,
+  "HVAC_Usage_kWh": 0.77,
+  "Water_Heater_kWh": 2.81,
+  "Total_Energy_kWh": 4.12,
+  "Energy_ID": "E088",
+  "Reading_ID": "RD088"
+ },
+ {
+  "Appliance_Usage_kWh": 3.38,
+  "HVAC_Usage_kWh": 4.83,
+  "Water_Heater_kWh": 3.96,
+  "Total_Energy_kWh": 12.17,
+  "Energy_ID": "E089",
+  "Reading_ID": "RD089"
+ },
+ {
+  "Appliance_Usage_kWh": 4.18,
+  "HVAC_Usage_kWh": 8.01,
+  "Water_Heater_kWh": 0.94,
+  "Total_Energy_kWh": 13.13,
+  "Energy_ID": "E090",
+  "Reading_ID": "RD090"
+ },
+ {
+  "Appliance_Usage_kWh": 3.99,
+  "HVAC_Usage_kWh": 2.29,
+  "Water_Heater_kWh": 0.87,
+  "Total_Energy_kWh": 7.15,
+  "Energy_ID": "E091",
+  "Reading_ID": "RD091"
+ },
+ {
+  "Appliance_Usage_kWh": 0.2,
+  "HVAC_Usage_kWh": 5.08,
+  "Water_Heater_kWh": 3.95,
+  "Total_Energy_kWh": 9.23,
+  "Energy_ID": "E092",
+  "Reading_ID": "RD092"
+ },
+ {
+  "Appliance_Usage_kWh": 3.41,
+  "HVAC_Usage_kWh": 9.52,
+  "Water_Heater_kWh": 3.88,
+  "Total_Energy_kWh": 16.81,
+  "Energy_ID": "E093",
+  "Reading_ID": "RD093"
+ },
+ {
+  "Appliance_Usage_kWh": 3.42,
+  "HVAC_Usage_kWh": 2.86,
+  "Water_Heater_kWh": 4.61,
+  "Total_Energy_kWh": 10.89,
+  "Energy_ID": "E094",
+  "Reading_ID": "RD094"
+ },
+ {
+  "Appliance_Usage_kWh": 3.38,
+  "HVAC_Usage_kWh": 7.14,
+  "Water_Heater_kWh": 0.97,
+  "Total_Energy_kWh": 11.49,
+  "Energy_ID": "E095",
+  "Reading_ID": "RD095"
+ },
+ {
+  "Appliance_Usage_kWh": 2.31,
+  "HVAC_Usage_kWh": 1.97,
+  "Water_Heater_kWh": 1.71,
+  "Total_Energy_kWh": 5.99,
+  "Energy_ID": "E096",
+  "Reading_ID": "RD096"
+ },
+ {
+  "Appliance_Usage_kWh": 3.24,
+  "HVAC_Usage_kWh": 4.09,
+  "Water_Heater_kWh": 2.61,
+  "Total_Energy_kWh": 9.94,
+  "Energy_ID": "E097",
+  "Reading_ID": "RD097"
+ },
+ {
+  "Appliance_Usage_kWh": 3.37,
+  "HVAC_Usage_kWh": 7.88,
+  "Water_Heater_kWh": 5.52,
+  "Total_Energy_kWh": 16.77,
+  "Energy_ID": "E098",
+  "Reading_ID": "RD098"
+ },
+ {
+  "Appliance_Usage_kWh": 0.98,
+  "HVAC_Usage_kWh": 3.04,
+  "Water_Heater_kWh": 3.86,
+  "Total_Energy_kWh": 7.88,
+  "Energy_ID": "E099",
+  "Reading_ID": "RD099"
+ },
+ {
+  "Appliance_Usage_kWh": 1.93,
+  "HVAC_Usage_kWh": 1.37,
+  "Water_Heater_kWh": 3.18,
+  "Total_Energy_kWh": 6.48,
+  "Energy_ID": "E100",
+  "Reading_ID": "RD100"
+ },
+ {
+  "Appliance_Usage_kWh": 4.73,
+  "HVAC_Usage_kWh": 6.07,
+  "Water_Heater_kWh": 1.04,
+  "Total_Energy_kWh": 11.84,
+  "Energy_ID": "E101",
+  "Reading_ID": "RD101"
+ },
+ {
+  "Appliance_Usage_kWh": 2.33,
+  "HVAC_Usage_kWh": 2.73,
+  "Water_Heater_kWh": 4.16,
+  "Total_Energy_kWh": 9.22,
+  "Energy_ID": "E102",
+  "Reading_ID": "RD102"
+ },
+ {
+  "Appliance_Usage_kWh": 4.3,
+  "HVAC_Usage_kWh": 3.45,
+  "Water_Heater_kWh": 1.68,
+  "Total_Energy_kWh": 9.43,
+  "Energy_ID": "E103",
+  "Reading_ID": "RD103"
+ },
+ {
+  "Appliance_Usage_kWh": 2.16,
+  "HVAC_Usage_kWh": 0.56,
+  "Water_Heater_kWh": 3.64,
+  "Total_Energy_kWh": 6.36,
+  "Energy_ID": "E104",
+  "Reading_ID": "RD104"
+ },
+ {
+  "Appliance_Usage_kWh": 2.66,
+  "HVAC_Usage_kWh": 2.27,
+  "Water_Heater_kWh": 4.37,
+  "Total_Energy_kWh": 9.3,
+  "Energy_ID": "E105",
+  "Reading_ID": "RD105"
+ },
+ {
+  "Appliance_Usage_kWh": 2.6,
+  "HVAC_Usage_kWh": 6.81,
+  "Water_Heater_kWh": 0.81,
+  "Total_Energy_kWh": 10.22,
+  "Energy_ID": "E106",
+  "Reading_ID": "RD106"
+ },
+ {
+  "Appliance_Usage_kWh": 2.49,
+  "HVAC_Usage_kWh": 4.7,
+  "Water_Heater_kWh": 1.36,
+  "Total_Energy_kWh": 8.55,
+  "Energy_ID": "E107",
+  "Reading_ID": "RD107"
+ },
+ {
+  "Appliance_Usage_kWh": 3.63,
+  "HVAC_Usage_kWh": 2.7,
+  "Water_Heater_kWh": 1.08,
+  "Total_Energy_kWh": 7.41,
+  "Energy_ID": "E108",
+  "Reading_ID": "RD108"
+ },
+ {
+  "Appliance_Usage_kWh": 0.39,
+  "HVAC_Usage_kWh": 5.67,
+  "Water_Heater_kWh": 1.25,
+  "Total_Energy_kWh": 7.31,
+  "Energy_ID": "E109",
+  "Reading_ID": "RD109"
+ },
+ {
+  "Appliance_Usage_kWh": 4.6,
+  "HVAC_Usage_kWh": 6.68,
+  "Water_Heater_kWh": 3.16,
+  "Total_Energy_kWh": 14.44,
+  "Energy_ID": "E110",
+  "Reading_ID": "RD110"
+ },
+ {
+  "Appliance_Usage_kWh": 0.83,
+  "HVAC_Usage_kWh": 9.55,
+  "Water_Heater_kWh": 0.41,
+  "Total_Energy_kWh": 10.79,
+  "Energy_ID": "E111",
+  "Reading_ID": "RD111"
+ },
+ {
+  "Appliance_Usage_kWh": 2.08,
+  "HVAC_Usage_kWh": 9.7,
+  "Water_Heater_kWh": 2.84,
+  "Total_Energy_kWh": 14.62,
+  "Energy_ID": "E112",
+  "Reading_ID": "RD112"
+ },
+ {
+  "Appliance_Usage_kWh": 2.62,
+  "HVAC_Usage_kWh": 1.46,
+  "Water_Heater_kWh": 1.97,
+  "Total_Energy_kWh": 6.05,
+  "Energy_ID": "E113",
+  "Reading_ID": "RD113"
+ },
+ {
+  "Appliance_Usage_kWh": 3.92,
+  "HVAC_Usage_kWh": 4.13,
+  "Water_Heater_kWh": 1.96,
+  "Total_Energy_kWh": 10.01,
+  "Energy_ID": "E114",
+  "Reading_ID": "RD114"
+ },
+ {
+  "Appliance_Usage_kWh": 4.26,
+  "HVAC_Usage_kWh": 6.27,
+  "Water_Heater_kWh": 1.54,
+  "Total_Energy_kWh": 12.07,
+  "Energy_ID": "E115",
+  "Reading_ID": "RD115"
+ },
+ {
+  "Appliance_Usage_kWh": 2.36,
+  "HVAC_Usage_kWh": 5.39,
+  "Water_Heater_kWh": 2.54,
+  "Total_Energy_kWh": 10.29,
+  "Energy_ID": "E116",
+  "Reading_ID": "RD116"
+ },
+ {
+  "Appliance_Usage_kWh": 3.98,
+  "HVAC_Usage_kWh": 3.58,
+  "Water_Heater_kWh": 0.72,
+  "Total_Energy_kWh": 8.28,
+  "Energy_ID": "E117",
+  "Reading_ID": "RD117"
+ },
+ {
+  "Appliance_Usage_kWh": 4.7,
+  "HVAC_Usage_kWh": 0.84,
+  "Water_Heater_kWh": 1.45,
+  "Total_Energy_kWh": 6.99,
+  "Energy_ID": "E118",
+  "Reading_ID": "RD118"
+ },
+ {
+  "Appliance_Usage_kWh": 4.95,
+  "HVAC_Usage_kWh": 7.91,
+  "Water_Heater_kWh": 5.29,
+  "Total_Energy_kWh": 18.15,
+  "Energy_ID": "E119",
+  "Reading_ID": "RD119"
+ },
+ {
+  "Appliance_Usage_kWh": 4.4,
+  "HVAC_Usage_kWh": 5.0,
+  "Water_Heater_kWh": 3.96,
+  "Total_Energy_kWh": 13.36,
+  "Energy_ID": "E120",
+  "Reading_ID": "RD120"
+ },
+ {
+  "Appliance_Usage_kWh": 4.55,
+  "HVAC_Usage_kWh": 8.88,
+  "Water_Heater_kWh": 4.9,
+  "Total_Energy_kWh": 18.33,
+  "Energy_ID": "E121",
+  "Reading_ID": "RD121"
+ },
+ {
+  "Appliance_Usage_kWh": 0.39,
+  "HVAC_Usage_kWh": 5.82,
+  "Water_Heater_kWh": 1.87,
+  "Total_Energy_kWh": 8.08,
+  "Energy_ID": "E122",
+  "Reading_ID": "RD122"
+ },
+ {
+  "Appliance_Usage_kWh": 3.43,
+  "HVAC_Usage_kWh": 9.59,
+  "Water_Heater_kWh": 1.54,
+  "Total_Energy_kWh": 14.56,
+  "Energy_ID": "E123",
+  "Reading_ID": "RD123"
+ },
+ {
+  "Appliance_Usage_kWh": 1.92,
+  "HVAC_Usage_kWh": 7.34,
+  "Water_Heater_kWh": 2.91,
+  "Total_Energy_kWh": 12.17,
+  "Energy_ID": "E124",
+  "Reading_ID": "RD124"
+ },
+ {
+  "Appliance_Usage_kWh": 2.04,
+  "HVAC_Usage_kWh": 5.23,
+  "Water_Heater_kWh": 0.45,
+  "Total_Energy_kWh": 7.72,
+  "Energy_ID": "E125",
+  "Reading_ID": "RD125"
+ },
+ {
+  "Appliance_Usage_kWh": 1.43,
+  "HVAC_Usage_kWh": 7.35,
+  "Water_Heater_kWh": 1.22,
+  "Total_Energy_kWh": 10.0,
+  "Energy_ID": "E126",
+  "Reading_ID": "RD126"
+ },
+ {
+  "Appliance_Usage_kWh": 4.64,
+  "HVAC_Usage_kWh": 3.9,
+  "Water_Heater_kWh": 2.86,
+  "Total_Energy_kWh": 11.4,
+  "Energy_ID": "E127",
+  "Reading_ID": "RD127"
+ },
+ {
+  "Appliance_Usage_kWh": 1.97,
+  "HVAC_Usage_kWh": 6.99,
+  "Water_Heater_kWh": 0.46,
+  "Total_Energy_kWh": 9.42,
+  "Energy_ID": "E128",
+  "Reading_ID": "RD128"
+ },
+ {
+  "Appliance_Usage_kWh": 4.89,
+  "HVAC_Usage_kWh": 4.67,
+  "Water_Heater_kWh": 4.47,
+  "Total_Energy_kWh": 14.03,
+  "Energy_ID": "E129",
+  "Reading_ID": "RD129"
+ },
+ {
+  "Appliance_Usage_kWh": 3.57,
+  "HVAC_Usage_kWh": 9.04,
+  "Water_Heater_kWh": 3.34,
+  "Total_Energy_kWh": 15.95,
+  "Energy_ID": "E130",
+  "Reading_ID": "RD130"
+ },
+ {
+  "Appliance_Usage_kWh": 0.45,
+  "HVAC_Usage_kWh": 8.32,
+  "Water_Heater_kWh": 3.79,
+  "Total_Energy_kWh": 12.56,
+  "Energy_ID": "E131",
+  "Reading_ID": "RD131"
+ },
+ {
+  "Appliance_Usage_kWh": 2.75,
+  "HVAC_Usage_kWh": 1.08,
+  "Water_Heater_kWh": 5.6,
+  "Total_Energy_kWh": 9.43,
+  "Energy_ID": "E132",
+  "Reading_ID": "RD132"
+ },
+ {
+  "Appliance_Usage_kWh": 3.04,
+  "HVAC_Usage_kWh": 9.12,
+  "Water_Heater_kWh": 0.44,
+  "Total_Energy_kWh": 12.6,
+  "Energy_ID": "E133",
+  "Reading_ID": "RD133"
+ },
+ {
+  "Appliance_Usage_kWh": 4.87,
+  "HVAC_Usage_kWh": 6.68,
+  "Water_Heater_kWh": 1.11,
+  "Total_Energy_kWh": 12.66,
+  "Energy_ID": "E134",
+  "Reading_ID": "RD134"
+ },
+ {
+  "Appliance_Usage_kWh": 0.74,
+  "HVAC_Usage_kWh": 2.07,
+  "Water_Heater_kWh": 4.11,
+  "Total_Energy_kWh": 6.92,
+  "Energy_ID": "E135",
+  "Reading_ID": "RD135"
+ },
+ {
+  "Appliance_Usage_kWh": 2.4,
+  "HVAC_Usage_kWh": 9.48,
+  "Water_Heater_kWh": 2.89,
+  "Total_Energy_kWh": 14.77,
+  "Energy_ID": "E136",
+  "Reading_ID": "RD136"
+ },
+ {
+  "Appliance_Usage_kWh": 3.75,
+  "HVAC_Usage_kWh": 5.85,
+  "Water_Heater_kWh": 1.3,
+  "Total_Energy_kWh": 10.9,
+  "Energy_ID": "E137",
+  "Reading_ID": "RD137"
+ },
+ {
+  "Appliance_Usage_kWh": 2.0,
+  "HVAC_Usage_kWh": 3.5,
+  "Water_Heater_kWh": 4.59,
+  "Total_Energy_kWh": 10.09,
+  "Energy_ID": "E138",
+  "Reading_ID": "RD138"
+ },
+ {
+  "Appliance_Usage_kWh": 3.58,
+  "HVAC_Usage_kWh": 0.77,
+  "Water_Heater_kWh": 4.98,
+  "Total_Energy_kWh": 9.33,
+  "Energy_ID": "E139",
+  "Reading_ID": "RD139"
+ },
+ {
+  "Appliance_Usage_kWh": 0.19,
+  "HVAC_Usage_kWh": 3.64,
+  "Water_Heater_kWh": 4.61,
+  "Total_Energy_kWh": 8.44,
+  "Energy_ID": "E140",
+  "Reading_ID": "RD140"
+ },
+ {
+  "Appliance_Usage_kWh": 3.51,
+  "HVAC_Usage_kWh": 3.0,
+  "Water_Heater_kWh": 5.71,
+  "Total_Energy_kWh": 12.22,
+  "Energy_ID": "E141",
+  "Reading_ID": "RD141"
+ },
+ {
+  "Appliance_Usage_kWh": 0.98,
+  "HVAC_Usage_kWh": 7.1,
+  "Water_Heater_kWh": 1.68,
+  "Total_Energy_kWh": 9.76,
+  "Energy_ID": "E142",
+  "Reading_ID": "RD142"
+ },
+ {
+  "Appliance_Usage_kWh": 2.77,
+  "HVAC_Usage_kWh": 7.46,
+  "Water_Heater_kWh": 3.9,
+  "Total_Energy_kWh": 14.13,
+  "Energy_ID": "E143",
+  "Reading_ID": "RD143"
+ },
+ {
+  "Appliance_Usage_kWh": 2.3,
+  "HVAC_Usage_kWh": 5.21,
+  "Water_Heater_kWh": 0.56,
+  "Total_Energy_kWh": 8.07,
+  "Energy_ID": "E144",
+  "Reading_ID": "RD144"
+ },
+ {
+  "Appliance_Usage_kWh": 3.46,
+  "HVAC_Usage_kWh": 3.13,
+  "Water_Heater_kWh": 2.92,
+  "Total_Energy_kWh": 9.51,
+  "Energy_ID": "E145",
+  "Reading_ID": "RD145"
+ },
+ {
+  "Appliance_Usage_kWh": 1.11,
+  "HVAC_Usage_kWh": 1.15,
+  "Water_Heater_kWh": 0.23,
+  "Total_Energy_kWh": 2.49,
+  "Energy_ID": "E146",
+  "Reading_ID": "RD146"
+ },
+ {
+  "Appliance_Usage_kWh": 4.93,
+  "HVAC_Usage_kWh": 6.66,
+  "Water_Heater_kWh": 4.37,
+  "Total_Energy_kWh": 15.96,
+  "Energy_ID": "E147",
+  "Reading_ID": "RD147"
+ },
+ {
+  "Appliance_Usage_kWh": 4.27,
+  "HVAC_Usage_kWh": 9.55,
+  "Water_Heater_kWh": 3.74,
+  "Total_Energy_kWh": 17.56,
+  "Energy_ID": "E148",
+  "Reading_ID": "RD148"
+ },
+ {
+  "Appliance_Usage_kWh": 3.9,
+  "HVAC_Usage_kWh": 4.1,
+  "Water_Heater_kWh": 2.16,
+  "Total_Energy_kWh": 10.16,
+  "Energy_ID": "E149",
+  "Reading_ID": "RD149"
+ },
+ {
+  "Appliance_Usage_kWh": 1.89,
+  "HVAC_Usage_kWh": 5.0,
+  "Water_Heater_kWh": 1.31,
+  "Total_Energy_kWh": 8.2,
+  "Energy_ID": "E150",
+  "Reading_ID": "RD150"
+ },
+ {
+  "Appliance_Usage_kWh": 0.83,
+  "HVAC_Usage_kWh": 4.85,
+  "Water_Heater_kWh": 2.48,
+  "Total_Energy_kWh": 8.16,
+  "Energy_ID": "E151",
+  "Reading_ID": "RD151"
+ },
+ {
+  "Appliance_Usage_kWh": 3.63,
+  "HVAC_Usage_kWh": 1.88,
+  "Water_Heater_kWh": 3.51,
+  "Total_Energy_kWh": 9.02,
+  "Energy_ID": "E152",
+  "Reading_ID": "RD152"
+ },
+ {
+  "Appliance_Usage_kWh": 2.74,
+  "HVAC_Usage_kWh": 7.98,
+  "Water_Heater_kWh": 1.24,
+  "Total_Energy_kWh": 11.96,
+  "Energy_ID": "E153",
+  "Reading_ID": "RD153"
+ },
+ {
+  "Appliance_Usage_kWh": 3.82,
+  "HVAC_Usage_kWh": 5.44,
+  "Water_Heater_kWh": 5.13,
+  "Total_Energy_kWh": 14.39,
+  "Energy_ID": "E154",
+  "Reading_ID": "RD154"
+ },
+ {
+  "Appliance_Usage_kWh": 1.09,
+  "HVAC_Usage_kWh": 2.02,
+  "Water_Heater_kWh": 3.64,
+  "Total_Energy_kWh": 6.75,
+  "Energy_ID": "E155",
+  "Reading_ID": "RD155"
+ },
+ {
+  "Appliance_Usage_kWh": 1.24,
+  "HVAC_Usage_kWh": 7.56,
+  "Water_Heater_kWh": 4.19,
+  "Total_Energy_kWh": 12.99,
+  "Energy_ID": "E156",
+  "Reading_ID": "RD156"
+ },
+ {
+  "Appliance_Usage_kWh": 3.35,
+  "HVAC_Usage_kWh": 2.89,
+  "Water_Heater_kWh": 0.65,
+  "Total_Energy_kWh": 6.89,
+  "Energy_ID": "E157",
+  "Reading_ID": "RD157"
+ },
+ {
+  "Appliance_Usage_kWh": 2.99,
+  "HVAC_Usage_kWh": 3.24,
+  "Water_Heater_kWh": 3.13,
+  "Total_Energy_kWh": 9.36,
+  "Energy_ID": "E158",
+  "Reading_ID": "RD158"
+ },
+ {
+  "Appliance_Usage_kWh": 2.61,
+  "HVAC_Usage_kWh": 7.51,
+  "Water_Heater_kWh": 1.63,
+  "Total_Energy_kWh": 11.75,
+  "Energy_ID": "E159",
+  "Reading_ID": "RD159"
+ },
+ {
+  "Appliance_Usage_kWh": 2.58,
+  "HVAC_Usage_kWh": 1.49,
+  "Water_Heater_kWh": 0.9,
+  "Total_Energy_kWh": 4.97,
+  "Energy_ID": "E160",
+  "Reading_ID": "RD160"
+ },
+ {
+  "Appliance_Usage_kWh": 2.6,
+  "HVAC_Usage_kWh": 3.95,
+  "Water_Heater_kWh": 1.02,
+  "Total_Energy_kWh": 7.57,
+  "Energy_ID": "E161",
+  "Reading_ID": "RD161"
+ },
+ {
+  "Appliance_Usage_kWh": 0.57,
+  "HVAC_Usage_kWh": 7.66,
+  "Water_Heater_kWh": 1.3,
+  "Total_Energy_kWh": 9.53,
+  "Energy_ID": "E162",
+  "Reading_ID": "RD162"
+ },
+ {
+  "Appliance_Usage_kWh": 2.31,
+  "HVAC_Usage_kWh": 6.77,
+  "Water_Heater_kWh": 2.35,
+  "Total_Energy_kWh": 11.43,
+  "Energy_ID": "E163",
+  "Reading_ID": "RD163"
+ },
+ {
+  "Appliance_Usage_kWh": 0.4,
+  "HVAC_Usage_kWh": 5.43,
+  "Water_Heater_kWh": 2.35,
+  "Total_Energy_kWh": 8.18,
+  "Energy_ID": "E164",
+  "Reading_ID": "RD164"
+ },
+ {
+  "Appliance_Usage_kWh": 4.04,
+  "HVAC_Usage_kWh": 4.82,
+  "Water_Heater_kWh": 2.31,
+  "Total_Energy_kWh": 11.17,
+  "Energy_ID": "E165",
+  "Reading_ID": "RD165"
+ },
+ {
+  "Appliance_Usage_kWh": 2.05,
+  "HVAC_Usage_kWh": 4.58,
+  "Water_Heater_kWh": 4.65,
+  "Total_Energy_kWh": 11.28,
+  "Energy_ID": "E166",
+  "Reading_ID": "RD166"
+ },
+ {
+  "Appliance_Usage_kWh": 3.33,
+  "HVAC_Usage_kWh": 4.37,
+  "Water_Heater_kWh": 0.52,
+  "Total_Energy_kWh": 8.22,
+  "Energy_ID": "E167",
+  "Reading_ID": "RD167"
+ },
+ {
+  "Appliance_Usage_kWh": 4.87,
+  "HVAC_Usage_kWh": 0.67,
+  "Water_Heater_kWh": 4.19,
+  "Total_Energy_kWh": 9.73,
+  "Energy_ID": "E168",
+  "Reading_ID": "RD168"
+ },
+ {
+  "Appliance_Usage_kWh": 0.59,
+  "HVAC_Usage_kWh": 6.74,
+  "Water_Heater_kWh": 0.91,
+  "Total_Energy_kWh": 8.24,
+  "Energy_ID": "E169",
+  "Reading_ID": "RD169"
+ },
+ {
+  "Appliance_Usage_kWh": 3.5,
+  "HVAC_Usage_kWh": 6.58,
+  "Water_Heater_kWh": 3.04,
+  "Total_Energy_kWh": 13.12,
+  "Energy_ID": "E170",
+  "Reading_ID": "RD170"
+ },
+ {
+  "Appliance_Usage_kWh": 2.25,
+  "HVAC_Usage_kWh": 6.13,
+  "Water_Heater_kWh": 3.52,
+  "Total_Energy_kWh": 11.9,
+  "Energy_ID": "E171",
+  "Reading_ID": "RD171"
+ },
+ {
+  "Appliance_Usage_kWh": 3.44,
+  "HVAC_Usage_kWh": 1.71,
+  "Water_Heater_kWh": 4.98,
+  "Total_Energy_kWh": 10.13,
+  "Energy_ID": "E172",
+  "Reading_ID": "RD172"
+ },
+ {
+  "Appliance_Usage_kWh": 2.44,
+  "HVAC_Usage_kWh": 3.32,
+  "Water_Heater_kWh": 0.87,
+  "Total_Energy_kWh": 6.63,
+  "Energy_ID": "E173",
+  "Reading_ID": "RD173"
+ },
+ {
+  "Appliance_Usage_kWh": 3.08,
+  "HVAC_Usage_kWh": 9.96,
+  "Water_Heater_kWh": 3.82,
+  "Total_Energy_kWh": 16.86,
+  "Energy_ID": "E174",
+  "Reading_ID": "RD174"
+ },
+ {
+  "Appliance_Usage_kWh": 1.78,
+  "HVAC_Usage_kWh": 5.55,
+  "Water_Heater_kWh": 3.92,
+  "Total_Energy_kWh": 11.25,
+  "Energy_ID": "E175",
+  "Reading_ID": "RD175"
+ },
+ {
+  "Appliance_Usage_kWh": 1.22,
+  "HVAC_Usage_kWh": 5.07,
+  "Water_Heater_kWh": 3.06,
+  "Total_Energy_kWh": 9.35,
+  "Energy_ID": "E176",
+  "Reading_ID": "RD176"
+ },
+ {
+  "Appliance_Usage_kWh": 2.34,
+  "HVAC_Usage_kWh": 8.9,
+  "Water_Heater_kWh": 2.83,
+  "Total_Energy_kWh": 14.07,
+  "Energy_ID": "E177",
+  "Reading_ID": "RD177"
+ },
+ {
+  "Appliance_Usage_kWh": 4.16,
+  "HVAC_Usage_kWh": 4.36,
+  "Water_Heater_kWh": 1.62,
+  "Total_Energy_kWh": 10.14,
+  "Energy_ID": "E178",
+  "Reading_ID": "RD178"
+ },
+ {
+  "Appliance_Usage_kWh": 1.27,
+  "HVAC_Usage_kWh": 5.48,
+  "Water_Heater_kWh": 5.63,
+  "Total_Energy_kWh": 12.38,
+  "Energy_ID": "E179",
+  "Reading_ID": "RD179"
+ },
+ {
+  "Appliance_Usage_kWh": 3.12,
+  "HVAC_Usage_kWh": 1.22,
+  "Water_Heater_kWh": 2.12,
+  "Total_Energy_kWh": 6.46,
+  "Energy_ID": "E180",
+  "Reading_ID": "RD180"
+ },
+ {
+  "Appliance_Usage_kWh": 3.77,
+  "HVAC_Usage_kWh": 4.01,
+  "Water_Heater_kWh": 1.44,
+  "Total_Energy_kWh": 9.22,
+  "Energy_ID": "E181",
+  "Reading_ID": "RD181"
+ },
+ {
+  "Appliance_Usage_kWh": 4.57,
+  "HVAC_Usage_kWh": 7.07,
+  "Water_Heater_kWh": 0.42,
+  "Total_Energy_kWh": 12.06,
+  "Energy_ID": "E182",
+  "Reading_ID": "RD182"
+ },
+ {
+  "Appliance_Usage_kWh": 2.49,
+  "HVAC_Usage_kWh": 4.19,
+  "Water_Heater_kWh": 4.86,
+  "Total_Energy_kWh": 11.54,
+  "Energy_ID": "E183",
+  "Reading_ID": "RD183"
+ },
+ {
+  "Appliance_Usage_kWh": 4.68,
+  "HVAC_Usage_kWh": 5.78,
+  "Water_Heater_kWh": 5.53,
+  "Total_Energy_kWh": 15.99,
+  "Energy_ID": "E184",
+  "Reading_ID": "RD184"
+ },
+ {
+  "Appliance_Usage_kWh": 0.84,
+  "HVAC_Usage_kWh": 8.98,
+  "Water_Heater_kWh": 2.27,
+  "Total_Energy_kWh": 12.09,
+  "Energy_ID": "E185",
+  "Reading_ID": "RD185"
+ },
+ {
+  "Appliance_Usage_kWh": 4.61,
+  "HVAC_Usage_kWh": 4.93,
+  "Water_Heater_kWh": 3.53,
+  "Total_Energy_kWh": 13.07,
+  "Energy_ID": "E186",
+  "Reading_ID": "RD186"
+ },
+ {
+  "Appliance_Usage_kWh": 2.21,
+  "HVAC_Usage_kWh": 7.32,
+  "Water_Heater_kWh": 4.45,
+  "Total_Energy_kWh": 13.98,
+  "Energy_ID": "E187",
+  "Reading_ID": "RD187"
+ },
+ {
+  "Appliance_Usage_kWh": 4.89,
+  "HVAC_Usage_kWh": 2.38,
+  "Water_Heater_kWh": 3.53,
+  "Total_Energy_kWh": 10.8,
+  "Energy_ID": "E188",
+  "Reading_ID": "RD188"
+ },
+ {
+  "Appliance_Usage_kWh": 1.12,
+  "HVAC_Usage_kWh": 7.74,
+  "Water_Heater_kWh": 4.51,
+  "Total_Energy_kWh": 13.37,
+  "Energy_ID": "E189",
+  "Reading_ID": "RD189"
+ },
+ {
+  "Appliance_Usage_kWh": 2.19,
+  "HVAC_Usage_kWh": 9.12,
+  "Water_Heater_kWh": 3.19,
+  "Total_Energy_kWh": 14.5,
+  "Energy_ID": "E190",
+  "Reading_ID": "RD190"
+ },
+ {
+  "Appliance_Usage_kWh": 1.07,
+  "HVAC_Usage_kWh": 7.19,
+  "Water_Heater_kWh": 1.02,
+  "Total_Energy_kWh": 9.28,
+  "Energy_ID": "E191",
+  "Reading_ID": "RD191"
+ },
+ {
+  "Appliance_Usage_kWh": 1.91,
+  "HVAC_Usage_kWh": 3.04,
+  "Water_Heater_kWh": 1.13,
+  "Total_Energy_kWh": 6.08,
+  "Energy_ID": "E192",
+  "Reading_ID": "RD192"
+ },
+ {
+  "Appliance_Usage_kWh": 3.55,
+  "HVAC_Usage_kWh": 5.75,
+  "Water_Heater_kWh": 2.62,
+  "Total_Energy_kWh": 11.92,
+  "Energy_ID": "E193",
+  "Reading_ID": "RD193"
+ },
+ {
+  "Appliance_Usage_kWh": 1.75,
+  "HVAC_Usage_kWh": 1.37,
+  "Water_Heater_kWh": 0.92,
+  "Total_Energy_kWh": 4.04,
+  "Energy_ID": "E194",
+  "Reading_ID": "RD194"
+ },
+ {
+  "Appliance_Usage_kWh": 4.31,
+  "HVAC_Usage_kWh": 8.74,
+  "Water_Heater_kWh": 1.92,
+  "Total_Energy_kWh": 14.97,
+  "Energy_ID": "E195",
+  "Reading_ID": "RD195"
+ },
+ {
+  "Appliance_Usage_kWh": 0.28,
+  "HVAC_Usage_kWh": 3.51,
+  "Water_Heater_kWh": 2.36,
+  "Total_Energy_kWh": 6.15,
+  "Energy_ID": "E196",
+  "Reading_ID": "RD196"
+ },
+ {
+  "Appliance_Usage_kWh": 1.82,
+  "HVAC_Usage_kWh": 9.35,
+  "Water_Heater_kWh": 3.68,
+  "Total_Energy_kWh": 14.85,
+  "Energy_ID": "E197",
+  "Reading_ID": "RD197"
+ },
+ {
+  "Appliance_Usage_kWh": 2.68,
+  "HVAC_Usage_kWh": 4.81,
+  "Water_Heater_kWh": 0.43,
+  "Total_Energy_kWh": 7.92,
+  "Energy_ID": "E198",
+  "Reading_ID": "RD198"
+ },
+ {
+  "Appliance_Usage_kWh": 4.55,
+  "HVAC_Usage_kWh": 3.18,
+  "Water_Heater_kWh": 0.54,
+  "Total_Energy_kWh": 8.27,
+  "Energy_ID": "E199",
+  "Reading_ID": "RD199"
+ },
+ {
+  "Appliance_Usage_kWh": 3.63,
+  "HVAC_Usage_kWh": 3.93,
+  "Water_Heater_kWh": 4.68,
+  "Total_Energy_kWh": 12.24,
+  "Energy_ID": "E200",
+  "Reading_ID": "RD200"
+ },
+ {
+  "Appliance_Usage_kWh": 4.14,
+  "HVAC_Usage_kWh": 1.57,
+  "Water_Heater_kWh": 5.72,
+  "Total_Energy_kWh": 11.43,
+  "Energy_ID": "E201",
+  "Reading_ID": "RD201"
+ },
+ {
+  "Appliance_Usage_kWh": 3.68,
+  "HVAC_Usage_kWh": 4.1,
+  "Water_Heater_kWh": 5.4,
+  "Total_Energy_kWh": 13.18,
+  "Energy_ID": "E202",
+  "Reading_ID": "RD202"
+ },
+ {
+  "Appliance_Usage_kWh": 2.14,
+  "HVAC_Usage_kWh": 2.47,
+  "Water_Heater_kWh": 1.77,
+  "Total_Energy_kWh": 6.38,
+  "Energy_ID": "E203",
+  "Reading_ID": "RD203"
+ },
+ {
+  "Appliance_Usage_kWh": 4.34,
+  "HVAC_Usage_kWh": 1.29,
+  "Water_Heater_kWh": 1.98,
+  "Total_Energy_kWh": 7.61,
+  "Energy_ID": "E204",
+  "Reading_ID": "RD204"
+ },
+ {
+  "Appliance_Usage_kWh": 2.82,
+  "HVAC_Usage_kWh": 9.6,
+  "Water_Heater_kWh": 4.31,
+  "Total_Energy_kWh": 16.73,
+  "Energy_ID": "E205",
+  "Reading_ID": "RD205"
+ },
+ {
+  "Appliance_Usage_kWh": 4.4,
+  "HVAC_Usage_kWh": 1.85,
+  "Water_Heater_kWh": 2.71,
+  "Total_Energy_kWh": 8.96,
+  "Energy_ID": "E206",
+  "Reading_ID": "RD206"
+ },
+ {
+  "Appliance_Usage_kWh": 3.63,
+  "HVAC_Usage_kWh": 3.16,
+  "Water_Heater_kWh": 2.0,
+  "Total_Energy_kWh": 8.79,
+  "Energy_ID": "E207",
+  "Reading_ID": "RD207"
+ },
+ {
+  "Appliance_Usage_kWh": 1.52,
+  "HVAC_Usage_kWh": 4.12,
+  "Water_Heater_kWh": 4.27,
+  "Total_Energy_kWh": 9.91,
+  "Energy_ID": "E208",
+  "Reading_ID": "RD208"
+ },
+ {
+  "Appliance_Usage_kWh": 1.83,
+  "HVAC_Usage_kWh": 2.6,
+  "Water_Heater_kWh": 3.65,
+  "Total_Energy_kWh": 8.08,
+  "Energy_ID": "E209",
+  "Reading_ID": "RD209"
+ },
+ {
+  "Appliance_Usage_kWh": 4.21,
+  "HVAC_Usage_kWh": 0.89,
+  "Water_Heater_kWh": 0.76,
+  "Total_Energy_kWh": 5.86,
+  "Energy_ID": "E210",
+  "Reading_ID": "RD210"
+ },
+ {
+  "Appliance_Usage_kWh": 4.96,
+  "HVAC_Usage_kWh": 6.9,
+  "Water_Heater_kWh": 2.95,
+  "Total_Energy_kWh": 14.81,
+  "Energy_ID": "E211",
+  "Reading_ID": "RD211"
+ },
+ {
+  "Appliance_Usage_kWh": 3.69,
+  "HVAC_Usage_kWh": 9.58,
+  "Water_Heater_kWh": 1.53,
+  "Total_Energy_kWh": 14.8,
+  "Energy_ID": "E212",
+  "Reading_ID": "RD212"
+ },
+ {
+  "Appliance_Usage_kWh": 1.93,
+  "HVAC_Usage_kWh": 1.72,
+  "Water_Heater_kWh": 2.71,
+  "Total_Energy_kWh": 6.36,
+  "Energy_ID": "E213",
+  "Reading_ID": "RD213"
+ },
+ {
+  "Appliance_Usage_kWh": 0.81,
+  "HVAC_Usage_kWh": 7.02,
+  "Water_Heater_kWh": 4.64,
+  "Total_Energy_kWh": 12.47,
+  "Energy_ID": "E214",
+  "Reading_ID": "RD214"
+ },
+ {
+  "Appliance_Usage_kWh": 3.58,
+  "HVAC_Usage_kWh": 9.74,
+  "Water_Heater_kWh": 3.5,
+  "Total_Energy_kWh": 16.82,
+  "Energy_ID": "E215",
+  "Reading_ID": "RD215"
+ },
+ {
+  "Appliance_Usage_kWh": 4.07,
+  "HVAC_Usage_kWh": 1.07,
+  "Water_Heater_kWh": 2.58,
+  "Total_Energy_kWh": 7.72,
+  "Energy_ID": "E216",
+  "Reading_ID": "RD216"
+ },
+ {
+  "Appliance_Usage_kWh": 0.56,
+  "HVAC_Usage_kWh": 4.66,
+  "Water_Heater_kWh": 4.7,
+  "Total_Energy_kWh": 9.92,
+  "Energy_ID": "E217",
+  "Reading_ID": "RD217"
+ },
+ {
+  "Appliance_Usage_kWh": 1.02,
+  "HVAC_Usage_kWh": 6.74,
+  "Water_Heater_kWh": 5.65,
+  "Total_Energy_kWh": 13.41,
+  "Energy_ID": "E218",
+  "Reading_ID": "RD218"
+ },
+ {
+  "Appliance_Usage_kWh": 3.62,
+  "HVAC_Usage_kWh": 5.22,
+  "Water_Heater_kWh": 1.88,
+  "Total_Energy_kWh": 10.72,
+  "Energy_ID": "E219",
+  "Reading_ID": "RD219"
+ },
+ {
+  "Appliance_Usage_kWh": 3.08,
+  "HVAC_Usage_kWh": 9.06,
+  "Water_Heater_kWh": 2.31,
+  "Total_Energy_kWh": 14.45,
+  "Energy_ID": "E220",
+  "Reading_ID": "RD220"
+ },
+ {
+  "Appliance_Usage_kWh": 0.41,
+  "HVAC_Usage_kWh": 7.65,
+  "Water_Heater_kWh": 4.41,
+  "Total_Energy_kWh": 12.47,
+  "Energy_ID": "E221",
+  "Reading_ID": "RD221"
+ },
+ {
+  "Appliance_Usage_kWh": 3.14,
+  "HVAC_Usage_kWh": 5.89,
+  "Water_Heater_kWh": 2.23,
+  "Total_Energy_kWh": 11.26,
+  "Energy_ID": "E222",
+  "Reading_ID": "RD222"
+ },
+ {
+  "Appliance_Usage_kWh": 3.46,
+  "HVAC_Usage_kWh": 4.33,
+  "Water_Heater_kWh": 3.87,
+  "Total_Energy_kWh": 11.66,
+  "Energy_ID": "E223",
+  "Reading_ID": "RD223"
+ },
+ {
+  "Appliance_Usage_kWh": 2.49,
+  "HVAC_Usage_kWh": 9.79,
+  "Water_Heater_kWh": 1.52,
+  "Total_Energy_kWh": 13.8,
+  "Energy_ID": "E224",
+  "Reading_ID": "RD224"
+ },
+ {
+  "Appliance_Usage_kWh": 3.82,
+  "HVAC_Usage_kWh": 4.34,
+  "Water_Heater_kWh": 2.21,
+  "Total_Energy_kWh": 10.37,
+  "Energy_ID": "E225",
+  "Reading_ID": "RD225"
+ },
+ {
+  "Appliance_Usage_kWh": 0.37,
+  "HVAC_Usage_kWh": 7.36,
+  "Water_Heater_kWh": 4.87,
+  "Total_Energy_kWh": 12.6,
+  "Energy_ID": "E226",
+  "Reading_ID": "RD226"
+ },
+ {
+  "Appliance_Usage_kWh": 1.54,
+  "HVAC_Usage_kWh": 0.52,
+  "Water_Heater_kWh": 5.96,
+  "Total_Energy_kWh": 8.02,
+  "Energy_ID": "E227",
+  "Reading_ID": "RD227"
+ },
+ {
+  "Appliance_Usage_kWh": 0.95,
+  "HVAC_Usage_kWh": 8.64,
+  "Water_Heater_kWh": 5.19,
+  "Total_Energy_kWh": 14.78,
+  "Energy_ID": "E228",
+  "Reading_ID": "RD228"
+ },
+ {
+  "Appliance_Usage_kWh": 4.22,
+  "HVAC_Usage_kWh": 4.11,
+  "Water_Heater_kWh": 1.47,
+  "Total_Energy_kWh": 9.8,
+  "Energy_ID": "E229",
+  "Reading_ID": "RD229"
+ },
+ {
+  "Appliance_Usage_kWh": 2.07,
+  "HVAC_Usage_kWh": 9.47,
+  "Water_Heater_kWh": 5.27,
+  "Total_Energy_kWh": 16.81,
+  "Energy_ID": "E230",
+  "Reading_ID": "RD230"
+ },
+ {
+  "Appliance_Usage_kWh": 0.28,
+  "HVAC_Usage_kWh": 0.67,
+  "Water_Heater_kWh": 1.59,
+  "Total_Energy_kWh": 2.54,
+  "Energy_ID": "E231",
+  "Reading_ID": "RD231"
+ },
+ {
+  "Appliance_Usage_kWh": 4.69,
+  "HVAC_Usage_kWh": 6.55,
+  "Water_Heater_kWh": 1.73,
+  "Total_Energy_kWh": 12.97,
+  "Energy_ID": "E232",
+  "Reading_ID": "RD232"
+ },
+ {
+  "Appliance_Usage_kWh": 3.0,
+  "HVAC_Usage_kWh": 7.38,
+  "Water_Heater_kWh": 5.23,
+  "Total_Energy_kWh": 15.61,
+  "Energy_ID": "E233",
+  "Reading_ID": "RD233"
+ },
+ {
+  "Appliance_Usage_kWh": 0.58,
+  "HVAC_Usage_kWh": 2.87,
+  "Water_Heater_kWh": 2.86,
+  "Total_Energy_kWh": 6.31,
+  "Energy_ID": "E234",
+  "Reading_ID": "RD234"
+ },
+ {
+  "Appliance_Usage_kWh": 3.06,
+  "HVAC_Usage_kWh": 3.67,
+  "Water_Heater_kWh": 2.53,
+  "Total_Energy_kWh": 9.26,
+  "Energy_ID": "E235",
+  "Reading_ID": "RD235"
+ },
+ {
+  "Appliance_Usage_kWh": 2.08,
+  "HVAC_Usage_kWh": 5.92,
+  "Water_Heater_kWh": 2.08,
+  "Total_Energy_kWh": 10.08,
+  "Energy_ID": "E236",
+  "Reading_ID": "RD236"
+ },
+ {
+  "Appliance_Usage_kWh": 3.67,
+  "HVAC_Usage_kWh": 1.3,
+  "Water_Heater_kWh": 2.15,
+  "Total_Energy_kWh": 7.12,
+  "Energy_ID": "E237",
+  "Reading_ID": "RD237"
+ },
+ {
+  "Appliance_Usage_kWh": 3.58,
+  "HVAC_Usage_kWh": 9.39,
+  "Water_Heater_kWh": 0.21,
+  "Total_Energy_kWh": 13.18,
+  "Energy_ID": "E238",
+  "Reading_ID": "RD238"
+ },
+ {
+  "Appliance_Usage_kWh": 2.4,
+  "HVAC_Usage_kWh": 4.1,
+  "Water_Heater_kWh": 1.96,
+  "Total_Energy_kWh": 8.46,
+  "Energy_ID": "E239",
+  "Reading_ID": "RD239"
+ },
+ {
+  "Appliance_Usage_kWh": 3.27,
+  "HVAC_Usage_kWh": 1.55,
+  "Water_Heater_kWh": 1.79,
+  "Total_Energy_kWh": 6.61,
+  "Energy_ID": "E240",
+  "Reading_ID": "RD240"
+ },
+ {
+  "Appliance_Usage_kWh": 4.44,
+  "HVAC_Usage_kWh": 5.48,
+  "Water_Heater_kWh": 4.79,
+  "Total_Energy_kWh": 14.71,
+  "Energy_ID": "E241",
+  "Reading_ID": "RD241"
+ },
+ {
+  "Appliance_Usage_kWh": 0.75,
+  "HVAC_Usage_kWh": 8.88,
+  "Water_Heater_kWh": 5.78,
+  "Total_Energy_kWh": 15.41,
+  "Energy_ID": "E242",
+  "Reading_ID": "RD242"
+ },
+ {
+  "Appliance_Usage_kWh": 0.91,
+  "HVAC_Usage_kWh": 7.65,
+  "Water_Heater_kWh": 5.49,
+  "Total_Energy_kWh": 14.05,
+  "Energy_ID": "E243",
+  "Reading_ID": "RD243"
+ },
+ {
+  "Appliance_Usage_kWh": 2.3,
+  "HVAC_Usage_kWh": 2.43,
+  "Water_Heater_kWh": 5.07,
+  "Total_Energy_kWh": 9.8,
+  "Energy_ID": "E244",
+  "Reading_ID": "RD244"
+ },
+ {
+  "Appliance_Usage_kWh": 3.55,
+  "HVAC_Usage_kWh": 4.64,
+  "Water_Heater_kWh": 0.9,
+  "Total_Energy_kWh": 9.09,
+  "Energy_ID": "E245",
+  "Reading_ID": "RD245"
+ },
+ {
+  "Appliance_Usage_kWh": 1.1,
+  "HVAC_Usage_kWh": 1.44,
+  "Water_Heater_kWh": 5.8,
+  "Total_Energy_kWh": 8.34,
+  "Energy_ID": "E246",
+  "Reading_ID": "RD246"
+ },
+ {
+  "Appliance_Usage_kWh": 1.31,
+  "HVAC_Usage_kWh": 5.6,
+  "Water_Heater_kWh": 3.72,
+  "Total_Energy_kWh": 10.63,
+  "Energy_ID": "E247",
+  "Reading_ID": "RD247"
+ },
+ {
+  "Appliance_Usage_kWh": 0.45,
+  "HVAC_Usage_kWh": 4.98,
+  "Water_Heater_kWh": 5.73,
+  "Total_Energy_kWh": 11.16,
+  "Energy_ID": "E248",
+  "Reading_ID": "RD248"
+ },
+ {
+  "Appliance_Usage_kWh": 0.57,
+  "HVAC_Usage_kWh": 3.6,
+  "Water_Heater_kWh": 4.95,
+  "Total_Energy_kWh": 9.12,
+  "Energy_ID": "E249",
+  "Reading_ID": "RD249"
+ },
+ {
+  "Appliance_Usage_kWh": 4.2,
+  "HVAC_Usage_kWh": 7.67,
+  "Water_Heater_kWh": 2.91,
+  "Total_Energy_kWh": 14.78,
+  "Energy_ID": "E250",
+  "Reading_ID": "RD250"
+ },
+ {
+  "Appliance_Usage_kWh": 4.27,
+  "HVAC_Usage_kWh": 6.26,
+  "Water_Heater_kWh": 2.58,
+  "Total_Energy_kWh": 13.11,
+  "Energy_ID": "E251",
+  "Reading_ID": "RD251"
+ },
+ {
+  "Appliance_Usage_kWh": 3.84,
+  "HVAC_Usage_kWh": 5.34,
+  "Water_Heater_kWh": 3.69,
+  "Total_Energy_kWh": 12.87,
+  "Energy_ID": "E252",
+  "Reading_ID": "RD252"
+ },
+ {
+  "Appliance_Usage_kWh": 2.71,
+  "HVAC_Usage_kWh": 6.13,
+  "Water_Heater_kWh": 0.84,
+  "Total_Energy_kWh": 9.68,
+  "Energy_ID": "E253",
+  "Reading_ID": "RD253"
+ },
+ {
+  "Appliance_Usage_kWh": 1.2,
+  "HVAC_Usage_kWh": 1.41,
+  "Water_Heater_kWh": 2.12,
+  "Total_Energy_kWh": 4.73,
+  "Energy_ID": "E254",
+  "Reading_ID": "RD254"
+ },
+ {
+  "Appliance_Usage_kWh": 4.72,
+  "HVAC_Usage_kWh": 9.36,
+  "Water_Heater_kWh": 2.78,
+  "Total_Energy_kWh": 16.86,
+  "Energy_ID": "E255",
+  "Reading_ID": "RD255"
+ },
+ {
+  "Appliance_Usage_kWh": 1.59,
+  "HVAC_Usage_kWh": 4.6,
+  "Water_Heater_kWh": 1.06,
+  "Total_Energy_kWh": 7.25,
+  "Energy_ID": "E256",
+  "Reading_ID": "RD256"
+ },
+ {
+  "Appliance_Usage_kWh": 4.07,
+  "HVAC_Usage_kWh": 5.16,
+  "Water_Heater_kWh": 2.75,
+  "Total_Energy_kWh": 11.98,
+  "Energy_ID": "E257",
+  "Reading_ID": "RD257"
+ },
+ {
+  "Appliance_Usage_kWh": 4.4,
+  "HVAC_Usage_kWh": 8.85,
+  "Water_Heater_kWh": 2.73,
+  "Total_Energy_kWh": 15.98,
+  "Energy_ID": "E258",
+  "Reading_ID": "RD258"
+ },
+ {
+  "Appliance_Usage_kWh": 4.52,
+  "HVAC_Usage_kWh": 9.96,
+  "Water_Heater_kWh": 5.3,
+  "Total_Energy_kWh": 19.78,
+  "Energy_ID": "E259",
+  "Reading_ID": "RD259"
+ },
+ {
+  "Appliance_Usage_kWh": 0.54,
+  "HVAC_Usage_kWh": 8.38,
+  "Water_Heater_kWh": 4.38,
+  "Total_Energy_kWh": 13.3,
+  "Energy_ID": "E260",
+  "Reading_ID": "RD260"
+ },
+ {
+  "Appliance_Usage_kWh": 1.62,
+  "HVAC_Usage_kWh": 1.56,
+  "Water_Heater_kWh": 2.25,
+  "Total_Energy_kWh": 5.43,
+  "Energy_ID": "E261",
+  "Reading_ID": "RD261"
+ },
+ {
+  "Appliance_Usage_kWh": 1.78,
+  "HVAC_Usage_kWh": 5.93,
+  "Water_Heater_kWh": 4.8,
+  "Total_Energy_kWh": 12.51,
+  "Energy_ID": "E262",
+  "Reading_ID": "RD262"
+ },
+ {
+  "Appliance_Usage_kWh": 4.34,
+  "HVAC_Usage_kWh": 7.96,
+  "Water_Heater_kWh": 4.35,
+  "Total_Energy_kWh": 16.65,
+  "Energy_ID": "E263",
+  "Reading_ID": "RD263"
+ },
+ {
+  "Appliance_Usage_kWh": 2.94,
+  "HVAC_Usage_kWh": 7.63,
+  "Water_Heater_kWh": 5.67,
+  "Total_Energy_kWh": 16.24,
+  "Energy_ID": "E264",
+  "Reading_ID": "RD264"
+ },
+ {
+  "Appliance_Usage_kWh": 2.17,
+  "HVAC_Usage_kWh": 2.01,
+  "Water_Heater_kWh": 2.71,
+  "Total_Energy_kWh": 6.89,
+  "Energy_ID": "E265",
+  "Reading_ID": "RD265"
+ },
+ {
+  "Appliance_Usage_kWh": 2.65,
+  "HVAC_Usage_kWh": 7.59,
+  "Water_Heater_kWh": 5.76,
+  "Total_Energy_kWh": 16.0,
+  "Energy_ID": "E266",
+  "Reading_ID": "RD266"
+ },
+ {
+  "Appliance_Usage_kWh": 4.84,
+  "HVAC_Usage_kWh": 6.73,
+  "Water_Heater_kWh": 2.61,
+  "Total_Energy_kWh": 14.18,
+  "Energy_ID": "E267",
+  "Reading_ID": "RD267"
+ },
+ {
+  "Appliance_Usage_kWh": 0.97,
+  "HVAC_Usage_kWh": 8.02,
+  "Water_Heater_kWh": 1.63,
+  "Total_Energy_kWh": 10.62,
+  "Energy_ID": "E268",
+  "Reading_ID": "RD268"
+ },
+ {
+  "Appliance_Usage_kWh": 1.62,
+  "HVAC_Usage_kWh": 4.46,
+  "Water_Heater_kWh": 5.43,
+  "Total_Energy_kWh": 11.51,
+  "Energy_ID": "E269",
+  "Reading_ID": "RD269"
+ },
+ {
+  "Appliance_Usage_kWh": 4.53,
+  "HVAC_Usage_kWh": 5.39,
+  "Water_Heater_kWh": 3.59,
+  "Total_Energy_kWh": 13.51,
+  "Energy_ID": "E270",
+  "Reading_ID": "RD270"
+ },
+ {
+  "Appliance_Usage_kWh": 1.17,
+  "HVAC_Usage_kWh": 4.84,
+  "Water_Heater_kWh": 5.82,
+  "Total_Energy_kWh": 11.83,
+  "Energy_ID": "E271",
+  "Reading_ID": "RD271"
+ },
+ {
+  "Appliance_Usage_kWh": 4.75,
+  "HVAC_Usage_kWh": 6.3,
+  "Water_Heater_kWh": 4.42,
+  "Total_Energy_kWh": 15.47,
+  "Energy_ID": "E272",
+  "Reading_ID": "RD272"
+ },
+ {
+  "Appliance_Usage_kWh": 2.31,
+  "HVAC_Usage_kWh": 3.34,
+  "Water_Heater_kWh": 0.64,
+  "Total_Energy_kWh": 6.29,
+  "Energy_ID": "E273",
+  "Reading_ID": "RD273"
+ },
+ {
+  "Appliance_Usage_kWh": 0.31,
+  "HVAC_Usage_kWh": 3.97,
+  "Water_Heater_kWh": 3.21,
+  "Total_Energy_kWh": 7.49,
+  "Energy_ID": "E274",
+  "Reading_ID": "RD274"
+ },
+ {
+  "Appliance_Usage_kWh": 0.34,
+  "HVAC_Usage_kWh": 5.16,
+  "Water_Heater_kWh": 4.16,
+  "Total_Energy_kWh": 9.66,
+  "Energy_ID": "E275",
+  "Reading_ID": "RD275"
+ },
+ {
+  "Appliance_Usage_kWh": 4.49,
+  "HVAC_Usage_kWh": 5.46,
+  "Water_Heater_kWh": 0.34,
+  "Total_Energy_kWh": 10.29,
+  "Energy_ID": "E276",
+  "Reading_ID": "RD276"
+ },
+ {
+  "Appliance_Usage_kWh": 0.83,
+  "HVAC_Usage_kWh": 7.39,
+  "Water_Heater_kWh": 2.93,
+  "Total_Energy_kWh": 11.15,
+  "Energy_ID": "E277",
+  "Reading_ID": "RD277"
+ },
+ {
+  "Appliance_Usage_kWh": 1.4,
+  "HVAC_Usage_kWh": 1.76,
+  "Water_Heater_kWh": 3.77,
+  "Total_Energy_kWh": 6.93,
+  "Energy_ID": "E278",
+  "Reading_ID": "RD278"
+ },
+ {
+  "Appliance_Usage_kWh": 2.19,
+  "HVAC_Usage_kWh": 5.09,
+  "Water_Heater_kWh": 0.49,
+  "Total_Energy_kWh": 7.77,
+  "Energy_ID": "E279",
+  "Reading_ID": "RD279"
+ },
+ {
+  "Appliance_Usage_kWh": 3.7,
+  "HVAC_Usage_kWh": 0.99,
+  "Water_Heater_kWh": 0.85,
+  "Total_Energy_kWh": 5.54,
+  "Energy_ID": "E280",
+  "Reading_ID": "RD280"
+ },
+ {
+  "Appliance_Usage_kWh": 0.22,
+  "HVAC_Usage_kWh": 5.35,
+  "Water_Heater_kWh": 2.48,
+  "Total_Energy_kWh": 8.05,
+  "Energy_ID": "E281",
+  "Reading_ID": "RD281"
+ },
+ {
+  "Appliance_Usage_kWh": 0.64,
+  "HVAC_Usage_kWh": 9.76,
+  "Water_Heater_kWh": 4.47,
+  "Total_Energy_kWh": 14.87,
+  "Energy_ID": "E282",
+  "Reading_ID": "RD282"
+ },
+ {
+  "Appliance_Usage_kWh": 2.72,
+  "HVAC_Usage_kWh": 0.92,
+  "Water_Heater_kWh": 5.17,
+  "Total_Energy_kWh": 8.81,
+  "Energy_ID": "E283",
+  "Reading_ID": "RD283"
+ },
+ {
+  "Appliance_Usage_kWh": 2.51,
+  "HVAC_Usage_kWh": 9.59,
+  "Water_Heater_kWh": 5.43,
+  "Total_Energy_kWh": 17.53,
+  "Energy_ID": "E284",
+  "Reading_ID": "RD284"
+ },
+ {
+  "Appliance_Usage_kWh": 4.59,
+  "HVAC_Usage_kWh": 9.77,
+  "Water_Heater_kWh": 5.16,
+  "Total_Energy_kWh": 19.52,
+  "Energy_ID": "E285",
+  "Reading_ID": "RD285"
+ },
+ {
+  "Appliance_Usage_kWh": 3.21,
+  "HVAC_Usage_kWh": 6.73,
+  "Water_Heater_kWh": 0.35,
+  "Total_Energy_kWh": 10.29,
+  "Energy_ID": "E286",
+  "Reading_ID": "RD286"
+ },
+ {
+  "Appliance_Usage_kWh": 4.98,
+  "HVAC_Usage_kWh": 0.64,
+  "Water_Heater_kWh": 5.14,
+  "Total_Energy_kWh": 10.76,
+  "Energy_ID": "E287",
+  "Reading_ID": "RD287"
+ },
+ {
+  "Appliance_Usage_kWh": 3.73,
+  "HVAC_Usage_kWh": 7.43,
+  "Water_Heater_kWh": 5.22,
+  "Total_Energy_kWh": 16.38,
+  "Energy_ID": "E288",
+  "Reading_ID": "RD288"
+ },
+ {
+  "Appliance_Usage_kWh": 4.58,
+  "HVAC_Usage_kWh": 6.26,
+  "Water_Heater_kWh": 2.4,
+  "Total_Energy_kWh": 13.24,
+  "Energy_ID": "E289",
+  "Reading_ID": "RD289"
+ },
+ {
+  "Appliance_Usage_kWh": 0.98,
+  "HVAC_Usage_kWh": 0.95,
+  "Water_Heater_kWh": 4.35,
+  "Total_Energy_kWh": 6.28,
+  "Energy_ID": "E290",
+  "Reading_ID": "RD290"
+ },
+ {
+  "Appliance_Usage_kWh": 2.96,
+  "HVAC_Usage_kWh": 2.27,
+  "Water_Heater_kWh": 2.12,
+  "Total_Energy_kWh": 7.35,
+  "Energy_ID": "E291",
+  "Reading_ID": "RD291"
+ },
+ {
+  "Appliance_Usage_kWh": 0.57,
+  "HVAC_Usage_kWh": 1.74,
+  "Water_Heater_kWh": 4.49,
+  "Total_Energy_kWh": 6.8,
+  "Energy_ID": "E292",
+  "Reading_ID": "RD292"
+ },
+ {
+  "Appliance_Usage_kWh": 4.26,
+  "HVAC_Usage_kWh": 7.31,
+  "Water_Heater_kWh": 3.99,
+  "Total_Energy_kWh": 15.56,
+  "Energy_ID": "E293",
+  "Reading_ID": "RD293"
+ },
+ {
+  "Appliance_Usage_kWh": 1.97,
+  "HVAC_Usage_kWh": 9.05,
+  "Water_Heater_kWh": 1.65,
+  "Total_Energy_kWh": 12.67,
+  "Energy_ID": "E294",
+  "Reading_ID": "RD294"
+ },
+ {
+  "Appliance_Usage_kWh": 1.26,
+  "HVAC_Usage_kWh": 3.63,
+  "Water_Heater_kWh": 4.9,
+  "Total_Energy_kWh": 9.79,
+  "Energy_ID": "E295",
+  "Reading_ID": "RD295"
+ },
+ {
+  "Appliance_Usage_kWh": 2.5,
+  "HVAC_Usage_kWh": 5.64,
+  "Water_Heater_kWh": 2.43,
+  "Total_Energy_kWh": 10.57,
+  "Energy_ID": "E296",
+  "Reading_ID": "RD296"
+ },
+ {
+  "Appliance_Usage_kWh": 4.98,
+  "HVAC_Usage_kWh": 9.34,
+  "Water_Heater_kWh": 3.92,
+  "Total_Energy_kWh": 18.24,
+  "Energy_ID": "E297",
+  "Reading_ID": "RD297"
+ },
+ {
+  "Appliance_Usage_kWh": 4.32,
+  "HVAC_Usage_kWh": 9.95,
+  "Water_Heater_kWh": 3.01,
+  "Total_Energy_kWh": 17.28,
+  "Energy_ID": "E298",
+  "Reading_ID": "RD298"
+ },
+ {
+  "Appliance_Usage_kWh": 3.14,
+  "HVAC_Usage_kWh": 8.77,
+  "Water_Heater_kWh": 2.08,
+  "Total_Energy_kWh": 13.99,
+  "Energy_ID": "E299",
+  "Reading_ID": "RD299"
+ },
+ {
+  "Appliance_Usage_kWh": 2.63,
+  "HVAC_Usage_kWh": 9.38,
+  "Water_Heater_kWh": 4.83,
+  "Total_Energy_kWh": 16.84,
+  "Energy_ID": "E300",
+  "Reading_ID": "RD300"
+ },
+ {
+  "Appliance_Usage_kWh": 0.23,
+  "HVAC_Usage_kWh": 7.71,
+  "Water_Heater_kWh": 0.96,
+  "Total_Energy_kWh": 8.9,
+  "Energy_ID": "E301",
+  "Reading_ID": "RD301"
+ },
+ {
+  "Appliance_Usage_kWh": 1.76,
+  "HVAC_Usage_kWh": 5.23,
+  "Water_Heater_kWh": 0.61,
+  "Total_Energy_kWh": 7.6,
+  "Energy_ID": "E302",
+  "Reading_ID": "RD302"
+ },
+ {
+  "Appliance_Usage_kWh": 0.46,
+  "HVAC_Usage_kWh": 2.94,
+  "Water_Heater_kWh": 2.4,
+  "Total_Energy_kWh": 5.8,
+  "Energy_ID": "E303",
+  "Reading_ID": "RD303"
+ },
+ {
+  "Appliance_Usage_kWh": 2.9,
+  "HVAC_Usage_kWh": 1.76,
+  "Water_Heater_kWh": 2.32,
+  "Total_Energy_kWh": 6.98,
+  "Energy_ID": "E304",
+  "Reading_ID": "RD304"
+ },
+ {
+  "Appliance_Usage_kWh": 1.18,
+  "HVAC_Usage_kWh": 1.31,
+  "Water_Heater_kWh": 4.06,
+  "Total_Energy_kWh": 6.55,
+  "Energy_ID": "E305",
+  "Reading_ID": "RD305"
+ },
+ {
+  "Appliance_Usage_kWh": 2.76,
+  "HVAC_Usage_kWh": 7.89,
+  "Water_Heater_kWh": 3.5,
+  "Total_Energy_kWh": 14.15,
+  "Energy_ID": "E306",
+  "Reading_ID": "RD306"
+ },
+ {
+  "Appliance_Usage_kWh": 3.13,
+  "HVAC_Usage_kWh": 2.78,
+  "Water_Heater_kWh": 5.44,
+  "Total_Energy_kWh": 11.35,
+  "Energy_ID": "E307",
+  "Reading_ID": "RD307"
+ },
+ {
+  "Appliance_Usage_kWh": 1.35,
+  "HVAC_Usage_kWh": 5.96,
+  "Water_Heater_kWh": 1.8,
+  "Total_Energy_kWh": 9.11,
+  "Energy_ID": "E308",
+  "Reading_ID": "RD308"
+ },
+ {
+  "Appliance_Usage_kWh": 3.29,
+  "HVAC_Usage_kWh": 7.25,
+  "Water_Heater_kWh": 5.32,
+  "Total_Energy_kWh": 15.86,
+  "Energy_ID": "E309",
+  "Reading_ID": "RD309"
+ },
+ {
+  "Appliance_Usage_kWh": 1.57,
+  "HVAC_Usage_kWh": 1.86,
+  "Water_Heater_kWh": 3.04,
+  "Total_Energy_kWh": 6.47,
+  "Energy_ID": "E310",
+  "Reading_ID": "RD310"
+ },
+ {
+  "Appliance_Usage_kWh": 1.82,
+  "HVAC_Usage_kWh": 5.58,
+  "Water_Heater_kWh": 0.57,
+  "Total_Energy_kWh": 7.97,
+  "Energy_ID": "E311",
+  "Reading_ID": "RD311"
+ },
+ {
+  "Appliance_Usage_kWh": 2.72,
+  "HVAC_Usage_kWh": 0.61,
+  "Water_Heater_kWh": 4.13,
+  "Total_Energy_kWh": 7.46,
+  "Energy_ID": "E312",
+  "Reading_ID": "RD312"
+ },
+ {
+  "Appliance_Usage_kWh": 0.77,
+  "HVAC_Usage_kWh": 3.01,
+  "Water_Heater_kWh": 4.47,
+  "Total_Energy_kWh": 8.25,
+  "Energy_ID": "E313",
+  "Reading_ID": "RD313"
+ },
+ {
+  "Appliance_Usage_kWh": 2.35,
+  "HVAC_Usage_kWh": 5.82,
+  "Water_Heater_kWh": 2.26,
+  "Total_Energy_kWh": 10.43,
+  "Energy_ID": "E314",
+  "Reading_ID": "RD314"
+ },
+ {
+  "Appliance_Usage_kWh": 4.94,
+  "HVAC_Usage_kWh": 5.93,
+  "Water_Heater_kWh": 0.35,
+  "Total_Energy_kWh": 11.22,
+  "Energy_ID": "E315",
+  "Reading_ID": "RD315"
+ },
+ {
+  "Appliance_Usage_kWh": 3.09,
+  "HVAC_Usage_kWh": 1.82,
+  "Water_Heater_kWh": 3.88,
+  "Total_Energy_kWh": 8.79,
+  "Energy_ID": "E316",
+  "Reading_ID": "RD316"
+ },
+ {
+  "Appliance_Usage_kWh": 0.9,
+  "HVAC_Usage_kWh": 6.64,
+  "Water_Heater_kWh": 5.78,
+  "Total_Energy_kWh": 13.32,
+  "Energy_ID": "E317",
+  "Reading_ID": "RD317"
+ },
+ {
+  "Appliance_Usage_kWh": 1.23,
+  "HVAC_Usage_kWh": 2.57,
+  "Water_Heater_kWh": 1.74,
+  "Total_Energy_kWh": 5.54,
+  "Energy_ID": "E318",
+  "Reading_ID": "RD318"
+ },
+ {
+  "Appliance_Usage_kWh": 1.47,
+  "HVAC_Usage_kWh": 8.37,
+  "Water_Heater_kWh": 0.44,
+  "Total_Energy_kWh": 10.28,
+  "Energy_ID": "E319",
+  "Reading_ID": "RD319"
+ },
+ {
+  "Appliance_Usage_kWh": 3.02,
+  "HVAC_Usage_kWh": 7.81,
+  "Water_Heater_kWh": 1.02,
+  "Total_Energy_kWh": 11.85,
+  "Energy_ID": "E320",
+  "Reading_ID": "RD320"
+ },
+ {
+  "Appliance_Usage_kWh": 3.7,
+  "HVAC_Usage_kWh": 4.21,
+  "Water_Heater_kWh": 3.21,
+  "Total_Energy_kWh": 11.12,
+  "Energy_ID": "E321",
+  "Reading_ID": "RD321"
+ },
+ {
+  "Appliance_Usage_kWh": 2.73,
+  "HVAC_Usage_kWh": 7.68,
+  "Water_Heater_kWh": 4.14,
+  "Total_Energy_kWh": 14.55,
+  "Energy_ID": "E322",
+  "Reading_ID": "RD322"
+ },
+ {
+  "Appliance_Usage_kWh": 3.4,
+  "HVAC_Usage_kWh": 6.62,
+  "Water_Heater_kWh": 0.91,
+  "Total_Energy_kWh": 10.93,
+  "Energy_ID": "E323",
+  "Reading_ID": "RD323"
+ },
+ {
+  "Appliance_Usage_kWh": 1.45,
+  "HVAC_Usage_kWh": 1.1,
+  "Water_Heater_kWh": 1.89,
+  "Total_Energy_kWh": 4.44,
+  "Energy_ID": "E324",
+  "Reading_ID": "RD324"
+ },
+ {
+  "Appliance_Usage_kWh": 2.92,
+  "HVAC_Usage_kWh": 7.13,
+  "Water_Heater_kWh": 0.62,
+  "Total_Energy_kWh": 10.67,
+  "Energy_ID": "E325",
+  "Reading_ID": "RD325"
+ },
+ {
+  "Appliance_Usage_kWh": 3.33,
+  "HVAC_Usage_kWh": 2.58,
+  "Water_Heater_kWh": 4.1,
+  "Total_Energy_kWh": 10.01,
+  "Energy_ID": "E326",
+  "Reading_ID": "RD326"
+ },
+ {
+  "Appliance_Usage_kWh": 1.81,
+  "HVAC_Usage_kWh": 8.07,
+  "Water_Heater_kWh": 5.52,
+  "Total_Energy_kWh": 15.4,
+  "Energy_ID": "E327",
+  "Reading_ID": "RD327"
+ },
+ {
+  "Appliance_Usage_kWh": 3.99,
+  "HVAC_Usage_kWh": 7.38,
+  "Water_Heater_kWh": 2.25,
+  "Total_Energy_kWh": 13.62,
+  "Energy_ID": "E328",
+  "Reading_ID": "RD328"
+ },
+ {
+  "Appliance_Usage_kWh": 2.23,
+  "HVAC_Usage_kWh": 0.57,
+  "Water_Heater_kWh": 0.96,
+  "Total_Energy_kWh": 3.76,
+  "Energy_ID": "E329",
+  "Reading_ID": "RD329"
+ },
+ {
+  "Appliance_Usage_kWh": 4.58,
+  "HVAC_Usage_kWh": 1.26,
+  "Water_Heater_kWh": 0.49,
+  "Total_Energy_kWh": 6.33,
+  "Energy_ID": "E330",
+  "Reading_ID": "RD330"
+ },
+ {
+  "Appliance_Usage_kWh": 2.99,
+  "HVAC_Usage_kWh": 8.68,
+  "Water_Heater_kWh": 5.4,
+  "Total_Energy_kWh": 17.07,
+  "Energy_ID": "E331",
+  "Reading_ID": "RD331"
+ },
+ {
+  "Appliance_Usage_kWh": 1.95,
+  "HVAC_Usage_kWh": 9.17,
+  "Water_Heater_kWh": 1.21,
+  "Total_Energy_kWh": 12.33,
+  "Energy_ID": "E332",
+  "Reading_ID": "RD332"
+ },
+ {
+  "Appliance_Usage_kWh": 0.49,
+  "HVAC_Usage_kWh": 3.8,
+  "Water_Heater_kWh": 4.85,
+  "Total_Energy_kWh": 9.14,
+  "Energy_ID": "E333",
+  "Reading_ID": "RD333"
+ },
+ {
+  "Appliance_Usage_kWh": 3.31,
+  "HVAC_Usage_kWh": 2.02,
+  "Water_Heater_kWh": 4.73,
+  "Total_Energy_kWh": 10.06,
+  "Energy_ID": "E334",
+  "Reading_ID": "RD334"
+ },
+ {
+  "Appliance_Usage_kWh": 4.09,
+  "HVAC_Usage_kWh": 2.71,
+  "Water_Heater_kWh": 3.1,
+  "Total_Energy_kWh": 9.9,
+  "Energy_ID": "E335",
+  "Reading_ID": "RD335"
+ },
+ {
+  "Appliance_Usage_kWh": 1.38,
+  "HVAC_Usage_kWh": 9.29,
+  "Water_Heater_kWh": 0.4,
+  "Total_Energy_kWh": 11.07,
+  "Energy_ID": "E336",
+  "Reading_ID": "RD336"
+ },
+ {
+  "Appliance_Usage_kWh": 0.93,
+  "HVAC_Usage_kWh": 6.96,
+  "Water_Heater_kWh": 2.12,
+  "Total_Energy_kWh": 10.01,
+  "Energy_ID": "E337",
+  "Reading_ID": "RD337"
+ },
+ {
+  "Appliance_Usage_kWh": 3.33,
+  "HVAC_Usage_kWh": 4.71,
+  "Water_Heater_kWh": 4.05,
+  "Total_Energy_kWh": 12.09,
+  "Energy_ID": "E338",
+  "Reading_ID": "RD338"
+ },
+ {
+  "Appliance_Usage_kWh": 1.55,
+  "HVAC_Usage_kWh": 5.0,
+  "Water_Heater_kWh": 2.83,
+  "Total_Energy_kWh": 9.38,
+  "Energy_ID": "E339",
+  "Reading_ID": "RD339"
+ },
+ {
+  "Appliance_Usage_kWh": 3.17,
+  "HVAC_Usage_kWh": 4.36,
+  "Water_Heater_kWh": 1.95,
+  "Total_Energy_kWh": 9.48,
+  "Energy_ID": "E340",
+  "Reading_ID": "RD340"
+ },
+ {
+  "Appliance_Usage_kWh": 0.34,
+  "HVAC_Usage_kWh": 8.05,
+  "Water_Heater_kWh": 5.21,
+  "Total_Energy_kWh": 13.6,
+  "Energy_ID": "E341",
+  "Reading_ID": "RD341"
+ },
+ {
+  "Appliance_Usage_kWh": 4.35,
+  "HVAC_Usage_kWh": 1.78,
+  "Water_Heater_kWh": 0.85,
+  "Total_Energy_kWh": 6.98,
+  "Energy_ID": "E342",
+  "Reading_ID": "RD342"
+ },
+ {
+  "Appliance_Usage_kWh": 3.31,
+  "HVAC_Usage_kWh": 3.23,
+  "Water_Heater_kWh": 1.63,
+  "Total_Energy_kWh": 8.17,
+  "Energy_ID": "E343",
+  "Reading_ID": "RD343"
+ },
+ {
+  "Appliance_Usage_kWh": 2.31,
+  "HVAC_Usage_kWh": 1.11,
+  "Water_Heater_kWh": 5.49,
+  "Total_Energy_kWh": 8.91,
+  "Energy_ID": "E344",
+  "Reading_ID": "RD344"
+ },
+ {
+  "Appliance_Usage_kWh": 3.47,
+  "HVAC_Usage_kWh": 2.62,
+  "Water_Heater_kWh": 2.23,
+  "Total_Energy_kWh": 8.32,
+  "Energy_ID": "E345",
+  "Reading_ID": "RD345"
+ },
+ {
+  "Appliance_Usage_kWh": 1.13,
+  "HVAC_Usage_kWh": 3.81,
+  "Water_Heater_kWh": 2.39,
+  "Total_Energy_kWh": 7.33,
+  "Energy_ID": "E346",
+  "Reading_ID": "RD346"
+ },
+ {
+  "Appliance_Usage_kWh": 1.09,
+  "HVAC_Usage_kWh": 9.13,
+  "Water_Heater_kWh": 2.65,
+  "Total_Energy_kWh": 12.87,
+  "Energy_ID": "E347",
+  "Reading_ID": "RD347"
+ },
+ {
+  "Appliance_Usage_kWh": 0.61,
+  "HVAC_Usage_kWh": 6.67,
+  "Water_Heater_kWh": 3.37,
+  "Total_Energy_kWh": 10.65,
+  "Energy_ID": "E348",
+  "Reading_ID": "RD348"
+ },
+ {
+  "Appliance_Usage_kWh": 2.92,
+  "HVAC_Usage_kWh": 4.89,
+  "Water_Heater_kWh": 5.48,
+  "Total_Energy_kWh": 13.29,
+  "Energy_ID": "E349",
+  "Reading_ID": "RD349"
+ },
+ {
+  "Appliance_Usage_kWh": 4.87,
+  "HVAC_Usage_kWh": 1.34,
+  "Water_Heater_kWh": 1.45,
+  "Total_Energy_kWh": 7.66,
+  "Energy_ID": "E350",
+  "Reading_ID": "RD350"
+ },
+ {
+  "Appliance_Usage_kWh": 4.78,
+  "HVAC_Usage_kWh": 0.93,
+  "Water_Heater_kWh": 3.76,
+  "Total_Energy_kWh": 9.47,
+  "Energy_ID": "E351",
+  "Reading_ID": "RD351"
+ },
+ {
+  "Appliance_Usage_kWh": 2.54,
+  "HVAC_Usage_kWh": 6.51,
+  "Water_Heater_kWh": 2.62,
+  "Total_Energy_kWh": 11.67,
+  "Energy_ID": "E352",
+  "Reading_ID": "RD352"
+ },
+ {
+  "Appliance_Usage_kWh": 3.51,
+  "HVAC_Usage_kWh": 3.78,
+  "Water_Heater_kWh": 4.44,
+  "Total_Energy_kWh": 11.73,
+  "Energy_ID": "E353",
+  "Reading_ID": "RD353"
+ },
+ {
+  "Appliance_Usage_kWh": 3.14,
+  "HVAC_Usage_kWh": 9.94,
+  "Water_Heater_kWh": 1.36,
+  "Total_Energy_kWh": 14.44,
+  "Energy_ID": "E354",
+  "Reading_ID": "RD354"
+ },
+ {
+  "Appliance_Usage_kWh": 3.09,
+  "HVAC_Usage_kWh": 7.86,
+  "Water_Heater_kWh": 5.74,
+  "Total_Energy_kWh": 16.69,
+  "Energy_ID": "E355",
+  "Reading_ID": "RD355"
+ },
+ {
+  "Appliance_Usage_kWh": 3.63,
+  "HVAC_Usage_kWh": 1.83,
+  "Water_Heater_kWh": 2.46,
+  "Total_Energy_kWh": 7.92,
+  "Energy_ID": "E356",
+  "Reading_ID": "RD356"
+ },
+ {
+  "Appliance_Usage_kWh": 0.91,
+  "HVAC_Usage_kWh": 9.33,
+  "Water_Heater_kWh": 4.57,
+  "Total_Energy_kWh": 14.81,
+  "Energy_ID": "E357",
+  "Reading_ID": "RD357"
+ },
+ {
+  "Appliance_Usage_kWh": 3.23,
+  "HVAC_Usage_kWh": 8.82,
+  "Water_Heater_kWh": 2.67,
+  "Total_Energy_kWh": 14.72,
+  "Energy_ID": "E358",
+  "Reading_ID": "RD358"
+ },
+ {
+  "Appliance_Usage_kWh": 4.99,
+  "HVAC_Usage_kWh": 5.69,
+  "Water_Heater_kWh": 2.68,
+  "Total_Energy_kWh": 13.36,
+  "Energy_ID": "E359",
+  "Reading_ID": "RD359"
+ },
+ {
+  "Appliance_Usage_kWh": 2.46,
+  "HVAC_Usage_kWh": 9.53,
+  "Water_Heater_kWh": 3.86,
+  "Total_Energy_kWh": 15.85,
+  "Energy_ID": "E360",
+  "Reading_ID": "RD360"
+ },
+ {
+  "Appliance_Usage_kWh": 3.0,
+  "HVAC_Usage_kWh": 7.22,
+  "Water_Heater_kWh": 0.38,
+  "Total_Energy_kWh": 10.6,
+  "Energy_ID": "E361",
+  "Reading_ID": "RD361"
+ },
+ {
+  "Appliance_Usage_kWh": 4.68,
+  "HVAC_Usage_kWh": 2.04,
+  "Water_Heater_kWh": 0.64,
+  "Total_Energy_kWh": 7.36,
+  "Energy_ID": "E362",
+  "Reading_ID": "RD362"
+ },
+ {
+  "Appliance_Usage_kWh": 2.58,
+  "HVAC_Usage_kWh": 7.9,
+  "Water_Heater_kWh": 2.27,
+  "Total_Energy_kWh": 12.75,
+  "Energy_ID": "E363",
+  "Reading_ID": "RD363"
+ },
+ {
+  "Appliance_Usage_kWh": 3.34,
+  "HVAC_Usage_kWh": 9.0,
+  "Water_Heater_kWh": 3.54,
+  "Total_Energy_kWh": 15.88,
+  "Energy_ID": "E364",
+  "Reading_ID": "RD364"
+ },
+ {
+  "Appliance_Usage_kWh": 4.81,
+  "HVAC_Usage_kWh": 9.28,
+  "Water_Heater_kWh": 3.56,
+  "Total_Energy_kWh": 17.65,
+  "Energy_ID": "E365",
+  "Reading_ID": "RD365"
+ },
+ {
+  "Appliance_Usage_kWh": 4.75,
+  "HVAC_Usage_kWh": 8.18,
+  "Water_Heater_kWh": 1.67,
+  "Total_Energy_kWh": 14.6,
+  "Energy_ID": "E366",
+  "Reading_ID": "RD366"
+ },
+ {
+  "Appliance_Usage_kWh": 4.38,
+  "HVAC_Usage_kWh": 7.93,
+  "Water_Heater_kWh": 5.79,
+  "Total_Energy_kWh": 18.1,
+  "Energy_ID": "E367",
+  "Reading_ID": "RD367"
+ },
+ {
+  "Appliance_Usage_kWh": 2.5,
+  "HVAC_Usage_kWh": 8.07,
+  "Water_Heater_kWh": 5.06,
+  "Total_Energy_kWh": 15.63,
+  "Energy_ID": "E368",
+  "Reading_ID": "RD368"
+ },
+ {
+  "Appliance_Usage_kWh": 4.13,
+  "HVAC_Usage_kWh": 4.48,
+  "Water_Heater_kWh": 5.69,
+  "Total_Energy_kWh": 14.3,
+  "Energy_ID": "E369",
+  "Reading_ID": "RD369"
+ },
+ {
+  "Appliance_Usage_kWh": 1.83,
+  "HVAC_Usage_kWh": 8.29,
+  "Water_Heater_kWh": 0.54,
+  "Total_Energy_kWh": 10.66,
+  "Energy_ID": "E370",
+  "Reading_ID": "RD370"
+ },
+ {
+  "Appliance_Usage_kWh": 3.79,
+  "HVAC_Usage_kWh": 4.95,
+  "Water_Heater_kWh": 5.63,
+  "Total_Energy_kWh": 14.37,
+  "Energy_ID": "E371",
+  "Reading_ID": "RD371"
+ },
+ {
+  "Appliance_Usage_kWh": 2.95,
+  "HVAC_Usage_kWh": 6.6,
+  "Water_Heater_kWh": 0.58,
+  "Total_Energy_kWh": 10.13,
+  "Energy_ID": "E372",
+  "Reading_ID": "RD372"
+ },
+ {
+  "Appliance_Usage_kWh": 2.76,
+  "HVAC_Usage_kWh": 7.93,
+  "Water_Heater_kWh": 2.81,
+  "Total_Energy_kWh": 13.5,
+  "Energy_ID": "E373",
+  "Reading_ID": "RD373"
+ },
+ {
+  "Appliance_Usage_kWh": 2.63,
+  "HVAC_Usage_kWh": 0.57,
+  "Water_Heater_kWh": 0.61,
+  "Total_Energy_kWh": 3.81,
+  "Energy_ID": "E374",
+  "Reading_ID": "RD374"
+ },
+ {
+  "Appliance_Usage_kWh": 1.95,
+  "HVAC_Usage_kWh": 3.74,
+  "Water_Heater_kWh": 0.34,
+  "Total_Energy_kWh": 6.03,
+  "Energy_ID": "E375",
+  "Reading_ID": "RD375"
+ },
+ {
+  "Appliance_Usage_kWh": 4.33,
+  "HVAC_Usage_kWh": 2.95,
+  "Water_Heater_kWh": 0.25,
+  "Total_Energy_kWh": 7.53,
+  "Energy_ID": "E376",
+  "Reading_ID": "RD376"
+ },
+ {
+  "Appliance_Usage_kWh": 3.9,
+  "HVAC_Usage_kWh": 1.01,
+  "Water_Heater_kWh": 2.65,
+  "Total_Energy_kWh": 7.56,
+  "Energy_ID": "E377",
+  "Reading_ID": "RD377"
+ },
+ {
+  "Appliance_Usage_kWh": 4.52,
+  "HVAC_Usage_kWh": 4.49,
+  "Water_Heater_kWh": 4.83,
+  "Total_Energy_kWh": 13.84,
+  "Energy_ID": "E378",
+  "Reading_ID": "RD378"
+ },
+ {
+  "Appliance_Usage_kWh": 1.03,
+  "HVAC_Usage_kWh": 8.15,
+  "Water_Heater_kWh": 2.4,
+  "Total_Energy_kWh": 11.58,
+  "Energy_ID": "E379",
+  "Reading_ID": "RD379"
+ },
+ {
+  "Appliance_Usage_kWh": 0.37,
+  "HVAC_Usage_kWh": 4.72,
+  "Water_Heater_kWh": 2.42,
+  "Total_Energy_kWh": 7.51,
+  "Energy_ID": "E380",
+  "Reading_ID": "RD380"
+ },
+ {
+  "Appliance_Usage_kWh": 3.55,
+  "HVAC_Usage_kWh": 0.97,
+  "Water_Heater_kWh": 2.98,
+  "Total_Energy_kWh": 7.5,
+  "Energy_ID": "E381",
+  "Reading_ID": "RD381"
+ },
+ {
+  "Appliance_Usage_kWh": 2.92,
+  "HVAC_Usage_kWh": 1.58,
+  "Water_Heater_kWh": 4.18,
+  "Total_Energy_kWh": 8.68,
+  "Energy_ID": "E382",
+  "Reading_ID": "RD382"
+ },
+ {
+  "Appliance_Usage_kWh": 4.2,
+  "HVAC_Usage_kWh": 7.87,
+  "Water_Heater_kWh": 0.44,
+  "Total_Energy_kWh": 12.51,
+  "Energy_ID": "E383",
+  "Reading_ID": "RD383"
+ },
+ {
+  "Appliance_Usage_kWh": 3.35,
+  "HVAC_Usage_kWh": 1.43,
+  "Water_Heater_kWh": 2.43,
+  "Total_Energy_kWh": 7.21,
+  "Energy_ID": "E384",
+  "Reading_ID": "RD384"
+ },
+ {
+  "Appliance_Usage_kWh": 2.9,
+  "HVAC_Usage_kWh": 9.75,
+  "Water_Heater_kWh": 1.6,
+  "Total_Energy_kWh": 14.25,
+  "Energy_ID": "E385",
+  "Reading_ID": "RD385"
+ },
+ {
+  "Appliance_Usage_kWh": 2.3,
+  "HVAC_Usage_kWh": 4.48,
+  "Water_Heater_kWh": 5.79,
+  "Total_Energy_kWh": 12.57,
+  "Energy_ID": "E386",
+  "Reading_ID": "RD386"
+ },
+ {
+  "Appliance_Usage_kWh": 0.81,
+  "HVAC_Usage_kWh": 5.92,
+  "Water_Heater_kWh": 2.63,
+  "Total_Energy_kWh": 9.36,
+  "Energy_ID": "E387",
+  "Reading_ID": "RD387"
+ },
+ {
+  "Appliance_Usage_kWh": 2.81,
+  "HVAC_Usage_kWh": 0.51,
+  "Water_Heater_kWh": 0.78,
+  "Total_Energy_kWh": 4.1,
+  "Energy_ID": "E388",
+  "Reading_ID": "RD388"
+ },
+ {
+  "Appliance_Usage_kWh": 2.14,
+  "HVAC_Usage_kWh": 8.25,
+  "Water_Heater_kWh": 1.67,
+  "Total_Energy_kWh": 12.06,
+  "Energy_ID": "E389",
+  "Reading_ID": "RD389"
+ },
+ {
+  "Appliance_Usage_kWh": 2.63,
+  "HVAC_Usage_kWh": 1.3,
+  "Water_Heater_kWh": 2.9,
+  "Total_Energy_kWh": 6.83,
+  "Energy_ID": "E390",
+  "Reading_ID": "RD390"
+ },
+ {
+  "Appliance_Usage_kWh": 3.55,
+  "HVAC_Usage_kWh": 8.15,
+  "Water_Heater_kWh": 5.8,
+  "Total_Energy_kWh": 17.5,
+  "Energy_ID": "E391",
+  "Reading_ID": "RD391"
+ },
+ {
+  "Appliance_Usage_kWh": 3.06,
+  "HVAC_Usage_kWh": 8.43,
+  "Water_Heater_kWh": 2.33,
+  "Total_Energy_kWh": 13.82,
+  "Energy_ID": "E392",
+  "Reading_ID": "RD392"
+ },
+ {
+  "Appliance_Usage_kWh": 3.56,
+  "HVAC_Usage_kWh": 1.56,
+  "Water_Heater_kWh": 5.36,
+  "Total_Energy_kWh": 10.48,
+  "Energy_ID": "E393",
+  "Reading_ID": "RD393"
+ },
+ {
+  "Appliance_Usage_kWh": 1.04,
+  "HVAC_Usage_kWh": 9.13,
+  "Water_Heater_kWh": 5.5,
+  "Total_Energy_kWh": 15.67,
+  "Energy_ID": "E394",
+  "Reading_ID": "RD394"
+ },
+ {
+  "Appliance_Usage_kWh": 2.94,
+  "HVAC_Usage_kWh": 5.6,
+  "Water_Heater_kWh": 1.57,
+  "Total_Energy_kWh": 10.11,
+  "Energy_ID": "E395",
+  "Reading_ID": "RD395"
+ },
+ {
+  "Appliance_Usage_kWh": 4.58,
+  "HVAC_Usage_kWh": 0.86,
+  "Water_Heater_kWh": 3.86,
+  "Total_Energy_kWh": 9.3,
+  "Energy_ID": "E396",
+  "Reading_ID": "RD396"
+ },
+ {
+  "Appliance_Usage_kWh": 1.45,
+  "HVAC_Usage_kWh": 8.68,
+  "Water_Heater_kWh": 4.84,
+  "Total_Energy_kWh": 14.97,
+  "Energy_ID": "E397",
+  "Reading_ID": "RD397"
+ },
+ {
+  "Appliance_Usage_kWh": 0.54,
+  "HVAC_Usage_kWh": 3.82,
+  "Water_Heater_kWh": 5.62,
+  "Total_Energy_kWh": 9.98,
+  "Energy_ID": "E398",
+  "Reading_ID": "RD398"
+ },
+ {
+  "Appliance_Usage_kWh": 1.15,
+  "HVAC_Usage_kWh": 1.8,
+  "Water_Heater_kWh": 1.33,
+  "Total_Energy_kWh": 4.28,
+  "Energy_ID": "E399",
+  "Reading_ID": "RD399"
+ },
+ {
+  "Appliance_Usage_kWh": 1.67,
+  "HVAC_Usage_kWh": 1.52,
+  "Water_Heater_kWh": 0.69,
+  "Total_Energy_kWh": 3.88,
+  "Energy_ID": "E400",
+  "Reading_ID": "RD400"
+ },
+ {
+  "Appliance_Usage_kWh": 2.48,
+  "HVAC_Usage_kWh": 3.2,
+  "Water_Heater_kWh": 4.45,
+  "Total_Energy_kWh": 10.13,
+  "Energy_ID": "E401",
+  "Reading_ID": "RD401"
+ },
+ {
+  "Appliance_Usage_kWh": 1.27,
+  "HVAC_Usage_kWh": 7.97,
+  "Water_Heater_kWh": 0.52,
+  "Total_Energy_kWh": 9.76,
+  "Energy_ID": "E402",
+  "Reading_ID": "RD402"
+ },
+ {
+  "Appliance_Usage_kWh": 1.55,
+  "HVAC_Usage_kWh": 9.33,
+  "Water_Heater_kWh": 5.97,
+  "Total_Energy_kWh": 16.85,
+  "Energy_ID": "E403",
+  "Reading_ID": "RD403"
+ },
+ {
+  "Appliance_Usage_kWh": 2.5,
+  "HVAC_Usage_kWh": 9.7,
+  "Water_Heater_kWh": 3.24,
+  "Total_Energy_kWh": 15.44,
+  "Energy_ID": "E404",
+  "Reading_ID": "RD404"
+ },
+ {
+  "Appliance_Usage_kWh": 1.21,
+  "HVAC_Usage_kWh": 2.07,
+  "Water_Heater_kWh": 3.66,
+  "Total_Energy_kWh": 6.94,
+  "Energy_ID": "E405",
+  "Reading_ID": "RD405"
+ },
+ {
+  "Appliance_Usage_kWh": 4.94,
+  "HVAC_Usage_kWh": 1.61,
+  "Water_Heater_kWh": 3.49,
+  "Total_Energy_kWh": 10.04,
+  "Energy_ID": "E406",
+  "Reading_ID": "RD406"
+ },
+ {
+  "Appliance_Usage_kWh": 1.12,
+  "HVAC_Usage_kWh": 6.45,
+  "Water_Heater_kWh": 1.62,
+  "Total_Energy_kWh": 9.19,
+  "Energy_ID": "E407",
+  "Reading_ID": "RD407"
+ },
+ {
+  "Appliance_Usage_kWh": 3.71,
+  "HVAC_Usage_kWh": 8.12,
+  "Water_Heater_kWh": 0.56,
+  "Total_Energy_kWh": 12.39,
+  "Energy_ID": "E408",
+  "Reading_ID": "RD408"
+ },
+ {
+  "Appliance_Usage_kWh": 2.02,
+  "HVAC_Usage_kWh": 8.62,
+  "Water_Heater_kWh": 5.36,
+  "Total_Energy_kWh": 16.0,
+  "Energy_ID": "E409",
+  "Reading_ID": "RD409"
+ },
+ {
+  "Appliance_Usage_kWh": 0.15,
+  "HVAC_Usage_kWh": 0.97,
+  "Water_Heater_kWh": 5.13,
+  "Total_Energy_kWh": 6.25,
+  "Energy_ID": "E410",
+  "Reading_ID": "RD410"
+ },
+ {
+  "Appliance_Usage_kWh": 4.38,
+  "HVAC_Usage_kWh": 2.7,
+  "Water_Heater_kWh": 2.5,
+  "Total_Energy_kWh": 9.58,
+  "Energy_ID": "E411",
+  "Reading_ID": "RD411"
+ },
+ {
+  "Appliance_Usage_kWh": 1.26,
+  "HVAC_Usage_kWh": 5.5,
+  "Water_Heater_kWh": 0.33,
+  "Total_Energy_kWh": 7.09,
+  "Energy_ID": "E412",
+  "Reading_ID": "RD412"
+ },
+ {
+  "Appliance_Usage_kWh": 0.42,
+  "HVAC_Usage_kWh": 9.85,
+  "Water_Heater_kWh": 2.92,
+  "Total_Energy_kWh": 13.19,
+  "Energy_ID": "E413",
+  "Reading_ID": "RD413"
+ },
+ {
+  "Appliance_Usage_kWh": 3.82,
+  "HVAC_Usage_kWh": 2.62,
+  "Water_Heater_kWh": 2.95,
+  "Total_Energy_kWh": 9.39,
+  "Energy_ID": "E414",
+  "Reading_ID": "RD414"
+ },
+ {
+  "Appliance_Usage_kWh": 0.69,
+  "HVAC_Usage_kWh": 5.04,
+  "Water_Heater_kWh": 1.06,
+  "Total_Energy_kWh": 6.79,
+  "Energy_ID": "E415",
+  "Reading_ID": "RD415"
+ },
+ {
+  "Appliance_Usage_kWh": 1.45,
+  "HVAC_Usage_kWh": 1.84,
+  "Water_Heater_kWh": 4.49,
+  "Total_Energy_kWh": 7.78,
+  "Energy_ID": "E416",
+  "Reading_ID": "RD416"
+ },
+ {
+  "Appliance_Usage_kWh": 3.75,
+  "HVAC_Usage_kWh": 5.09,
+  "Water_Heater_kWh": 1.74,
+  "Total_Energy_kWh": 10.58,
+  "Energy_ID": "E417",
+  "Reading_ID": "RD417"
+ },
+ {
+  "Appliance_Usage_kWh": 1.34,
+  "HVAC_Usage_kWh": 6.24,
+  "Water_Heater_kWh": 2.8,
+  "Total_Energy_kWh": 10.38,
+  "Energy_ID": "E418",
+  "Reading_ID": "RD418"
+ },
+ {
+  "Appliance_Usage_kWh": 1.59,
+  "HVAC_Usage_kWh": 4.8,
+  "Water_Heater_kWh": 1.05,
+  "Total_Energy_kWh": 7.44,
+  "Energy_ID": "E419",
+  "Reading_ID": "RD419"
+ },
+ {
+  "Appliance_Usage_kWh": 2.14,
+  "HVAC_Usage_kWh": 2.52,
+  "Water_Heater_kWh": 0.55,
+  "Total_Energy_kWh": 5.21,
+  "Energy_ID": "E420",
+  "Reading_ID": "RD420"
+ },
+ {
+  "Appliance_Usage_kWh": 2.73,
+  "HVAC_Usage_kWh": 2.0,
+  "Water_Heater_kWh": 1.36,
+  "Total_Energy_kWh": 6.09,
+  "Energy_ID": "E421",
+  "Reading_ID": "RD421"
+ },
+ {
+  "Appliance_Usage_kWh": 2.95,
+  "HVAC_Usage_kWh": 5.44,
+  "Water_Heater_kWh": 0.78,
+  "Total_Energy_kWh": 9.17,
+  "Energy_ID": "E422",
+  "Reading_ID": "RD422"
+ },
+ {
+  "Appliance_Usage_kWh": 3.11,
+  "HVAC_Usage_kWh": 8.37,
+  "Water_Heater_kWh": 3.77,
+  "Total_Energy_kWh": 15.25,
+  "Energy_ID": "E423",
+  "Reading_ID": "RD423"
+ },
+ {
+  "Appliance_Usage_kWh": 3.05,
+  "HVAC_Usage_kWh": 5.2,
+  "Water_Heater_kWh": 2.21,
+  "Total_Energy_kWh": 10.46,
+  "Energy_ID": "E424",
+  "Reading_ID": "RD424"
+ },
+ {
+  "Appliance_Usage_kWh": 1.94,
+  "HVAC_Usage_kWh": 4.18,
+  "Water_Heater_kWh": 4.42,
+  "Total_Energy_kWh": 10.54,
+  "Energy_ID": "E425",
+  "Reading_ID": "RD425"
+ },
+ {
+  "Appliance_Usage_kWh": 2.88,
+  "HVAC_Usage_kWh": 1.97,
+  "Water_Heater_kWh": 2.88,
+  "Total_Energy_kWh": 7.73,
+  "Energy_ID": "E426",
+  "Reading_ID": "RD426"
+ },
+ {
+  "Appliance_Usage_kWh": 3.94,
+  "HVAC_Usage_kWh": 5.81,
+  "Water_Heater_kWh": 4.59,
+  "Total_Energy_kWh": 14.34,
+  "Energy_ID": "E427",
+  "Reading_ID": "RD427"
+ },
+ {
+  "Appliance_Usage_kWh": 2.76,
+  "HVAC_Usage_kWh": 9.23,
+  "Water_Heater_kWh": 5.66,
+  "Total_Energy_kWh": 17.65,
+  "Energy_ID": "E428",
+  "Reading_ID": "RD428"
+ },
+ {
+  "Appliance_Usage_kWh": 4.48,
+  "HVAC_Usage_kWh": 0.84,
+  "Water_Heater_kWh": 2.94,
+  "Total_Energy_kWh": 8.26,
+  "Energy_ID": "E429",
+  "Reading_ID": "RD429"
+ },
+ {
+  "Appliance_Usage_kWh": 2.8,
+  "HVAC_Usage_kWh": 9.99,
+  "Water_Heater_kWh": 1.05,
+  "Total_Energy_kWh": 13.84,
+  "Energy_ID": "E430",
+  "Reading_ID": "RD430"
+ },
+ {
+  "Appliance_Usage_kWh": 0.61,
+  "HVAC_Usage_kWh": 2.81,
+  "Water_Heater_kWh": 1.63,
+  "Total_Energy_kWh": 5.05,
+  "Energy_ID": "E431",
+  "Reading_ID": "RD431"
+ },
+ {
+  "Appliance_Usage_kWh": 4.57,
+  "HVAC_Usage_kWh": 7.27,
+  "Water_Heater_kWh": 3.09,
+  "Total_Energy_kWh": 14.93,
+  "Energy_ID": "E432",
+  "Reading_ID": "RD432"
+ },
+ {
+  "Appliance_Usage_kWh": 4.27,
+  "HVAC_Usage_kWh": 3.72,
+  "Water_Heater_kWh": 3.33,
+  "Total_Energy_kWh": 11.32,
+  "Energy_ID": "E433",
+  "Reading_ID": "RD433"
+ },
+ {
+  "Appliance_Usage_kWh": 2.37,
+  "HVAC_Usage_kWh": 2.02,
+  "Water_Heater_kWh": 1.43,
+  "Total_Energy_kWh": 5.82,
+  "Energy_ID": "E434",
+  "Reading_ID": "RD434"
+ },
+ {
+  "Appliance_Usage_kWh": 2.15,
+  "HVAC_Usage_kWh": 7.38,
+  "Water_Heater_kWh": 1.58,
+  "Total_Energy_kWh": 11.11,
+  "Energy_ID": "E435",
+  "Reading_ID": "RD435"
+ },
+ {
+  "Appliance_Usage_kWh": 3.82,
+  "HVAC_Usage_kWh": 3.08,
+  "Water_Heater_kWh": 2.21,
+  "Total_Energy_kWh": 9.11,
+  "Energy_ID": "E436",
+  "Reading_ID": "RD436"
+ },
+ {
+  "Appliance_Usage_kWh": 4.37,
+  "HVAC_Usage_kWh": 4.69,
+  "Water_Heater_kWh": 1.55,
+  "Total_Energy_kWh": 10.61,
+  "Energy_ID": "E437",
+  "Reading_ID": "RD437"
+ },
+ {
+  "Appliance_Usage_kWh": 2.33,
+  "HVAC_Usage_kWh": 5.95,
+  "Water_Heater_kWh": 3.02,
+  "Total_Energy_kWh": 11.3,
+  "Energy_ID": "E438",
+  "Reading_ID": "RD438"
+ },
+ {
+  "Appliance_Usage_kWh": 4.03,
+  "HVAC_Usage_kWh": 8.36,
+  "Water_Heater_kWh": 5.24,
+  "Total_Energy_kWh": 17.63,
+  "Energy_ID": "E439",
+  "Reading_ID": "RD439"
+ },
+ {
+  "Appliance_Usage_kWh": 1.58,
+  "HVAC_Usage_kWh": 4.95,
+  "Water_Heater_kWh": 1.09,
+  "Total_Energy_kWh": 7.62,
+  "Energy_ID": "E440",
+  "Reading_ID": "RD440"
+ },
+ {
+  "Appliance_Usage_kWh": 1.5,
+  "HVAC_Usage_kWh": 7.74,
+  "Water_Heater_kWh": 0.22,
+  "Total_Energy_kWh": 9.46,
+  "Energy_ID": "E441",
+  "Reading_ID": "RD441"
+ },
+ {
+  "Appliance_Usage_kWh": 4.87,
+  "HVAC_Usage_kWh": 5.01,
+  "Water_Heater_kWh": 2.6,
+  "Total_Energy_kWh": 12.48,
+  "Energy_ID": "E442",
+  "Reading_ID": "RD442"
+ },
+ {
+  "Appliance_Usage_kWh": 1.65,
+  "HVAC_Usage_kWh": 3.65,
+  "Water_Heater_kWh": 0.44,
+  "Total_Energy_kWh": 5.74,
+  "Energy_ID": "E443",
+  "Reading_ID": "RD443"
+ },
+ {
+  "Appliance_Usage_kWh": 3.73,
+  "HVAC_Usage_kWh": 2.69,
+  "Water_Heater_kWh": 3.52,
+  "Total_Energy_kWh": 9.94,
+  "Energy_ID": "E444",
+  "Reading_ID": "RD444"
+ },
+ {
+  "Appliance_Usage_kWh": 1.44,
+  "HVAC_Usage_kWh": 4.09,
+  "Water_Heater_kWh": 3.0,
+  "Total_Energy_kWh": 8.53,
+  "Energy_ID": "E445",
+  "Reading_ID": "RD445"
+ },
+ {
+  "Appliance_Usage_kWh": 1.23,
+  "HVAC_Usage_kWh": 7.28,
+  "Water_Heater_kWh": 6.0,
+  "Total_Energy_kWh": 14.51,
+  "Energy_ID": "E446",
+  "Reading_ID": "RD446"
+ },
+ {
+  "Appliance_Usage_kWh": 1.77,
+  "HVAC_Usage_kWh": 6.8,
+  "Water_Heater_kWh": 1.13,
+  "Total_Energy_kWh": 9.7,
+  "Energy_ID": "E447",
+  "Reading_ID": "RD447"
+ },
+ {
+  "Appliance_Usage_kWh": 4.13,
+  "HVAC_Usage_kWh": 2.07,
+  "Water_Heater_kWh": 5.1,
+  "Total_Energy_kWh": 11.3,
+  "Energy_ID": "E448",
+  "Reading_ID": "RD448"
+ },
+ {
+  "Appliance_Usage_kWh": 0.59,
+  "HVAC_Usage_kWh": 2.58,
+  "Water_Heater_kWh": 2.53,
+  "Total_Energy_kWh": 5.7,
+  "Energy_ID": "E449",
+  "Reading_ID": "RD449"
+ },
+ {
+  "Appliance_Usage_kWh": 2.62,
+  "HVAC_Usage_kWh": 9.64,
+  "Water_Heater_kWh": 1.56,
+  "Total_Energy_kWh": 13.82,
+  "Energy_ID": "E450",
+  "Reading_ID": "RD450"
+ },
+ {
+  "Appliance_Usage_kWh": 0.87,
+  "HVAC_Usage_kWh": 4.4,
+  "Water_Heater_kWh": 1.37,
+  "Total_Energy_kWh": 6.64,
+  "Energy_ID": "E451",
+  "Reading_ID": "RD451"
+ },
+ {
+  "Appliance_Usage_kWh": 3.26,
+  "HVAC_Usage_kWh": 3.5,
+  "Water_Heater_kWh": 0.62,
+  "Total_Energy_kWh": 7.38,
+  "Energy_ID": "E452",
+  "Reading_ID": "RD452"
+ },
+ {
+  "Appliance_Usage_kWh": 1.71,
+  "HVAC_Usage_kWh": 1.23,
+  "Water_Heater_kWh": 5.74,
+  "Total_Energy_kWh": 8.68,
+  "Energy_ID": "E453",
+  "Reading_ID": "RD453"
+ },
+ {
+  "Appliance_Usage_kWh": 3.59,
+  "HVAC_Usage_kWh": 4.07,
+  "Water_Heater_kWh": 4.44,
+  "Total_Energy_kWh": 12.1,
+  "Energy_ID": "E454",
+  "Reading_ID": "RD454"
+ },
+ {
+  "Appliance_Usage_kWh": 2.77,
+  "HVAC_Usage_kWh": 6.29,
+  "Water_Heater_kWh": 1.81,
+  "Total_Energy_kWh": 10.87,
+  "Energy_ID": "E455",
+  "Reading_ID": "RD455"
+ },
+ {
+  "Appliance_Usage_kWh": 1.38,
+  "HVAC_Usage_kWh": 9.56,
+  "Water_Heater_kWh": 5.87,
+  "Total_Energy_kWh": 16.81,
+  "Energy_ID": "E456",
+  "Reading_ID": "RD456"
+ },
+ {
+  "Appliance_Usage_kWh": 3.36,
+  "HVAC_Usage_kWh": 7.08,
+  "Water_Heater_kWh": 0.74,
+  "Total_Energy_kWh": 11.18,
+  "Energy_ID": "E457",
+  "Reading_ID": "RD457"
+ },
+ {
+  "Appliance_Usage_kWh": 1.2,
+  "HVAC_Usage_kWh": 4.15,
+  "Water_Heater_kWh": 1.69,
+  "Total_Energy_kWh": 7.04,
+  "Energy_ID": "E458",
+  "Reading_ID": "RD458"
+ },
+ {
+  "Appliance_Usage_kWh": 4.33,
+  "HVAC_Usage_kWh": 1.19,
+  "Water_Heater_kWh": 0.31,
+  "Total_Energy_kWh": 5.83,
+  "Energy_ID": "E459",
+  "Reading_ID": "RD459"
+ },
+ {
+  "Appliance_Usage_kWh": 1.09,
+  "HVAC_Usage_kWh": 8.82,
+  "Water_Heater_kWh": 1.72,
+  "Total_Energy_kWh": 11.63,
+  "Energy_ID": "E460",
+  "Reading_ID": "RD460"
+ },
+ {
+  "Appliance_Usage_kWh": 0.63,
+  "HVAC_Usage_kWh": 0.73,
+  "Water_Heater_kWh": 0.83,
+  "Total_Energy_kWh": 2.19,
+  "Energy_ID": "E461",
+  "Reading_ID": "RD461"
+ },
+ {
+  "Appliance_Usage_kWh": 0.33,
+  "HVAC_Usage_kWh": 8.12,
+  "Water_Heater_kWh": 5.87,
+  "Total_Energy_kWh": 14.32,
+  "Energy_ID": "E462",
+  "Reading_ID": "RD462"
+ },
+ {
+  "Appliance_Usage_kWh": 2.5,
+  "HVAC_Usage_kWh": 2.76,
+  "Water_Heater_kWh": 4.75,
+  "Total_Energy_kWh": 10.01,
+  "Energy_ID": "E463",
+  "Reading_ID": "RD463"
+ },
+ {
+  "Appliance_Usage_kWh": 2.95,
+  "HVAC_Usage_kWh": 7.41,
+  "Water_Heater_kWh": 4.13,
+  "Total_Energy_kWh": 14.49,
+  "Energy_ID": "E464",
+  "Reading_ID": "RD464"
+ },
+ {
+  "Appliance_Usage_kWh": 2.28,
+  "HVAC_Usage_kWh": 3.52,
+  "Water_Heater_kWh": 1.63,
+  "Total_Energy_kWh": 7.43,
+  "Energy_ID": "E465",
+  "Reading_ID": "RD465"
+ },
+ {
+  "Appliance_Usage_kWh": 0.98,
+  "HVAC_Usage_kWh": 8.67,
+  "Water_Heater_kWh": 4.67,
+  "Total_Energy_kWh": 14.32,
+  "Energy_ID": "E466",
+  "Reading_ID": "RD466"
+ },
+ {
+  "Appliance_Usage_kWh": 4.62,
+  "HVAC_Usage_kWh": 7.69,
+  "Water_Heater_kWh": 4.36,
+  "Total_Energy_kWh": 16.67,
+  "Energy_ID": "E467",
+  "Reading_ID": "RD467"
+ },
+ {
+  "Appliance_Usage_kWh": 2.73,
+  "HVAC_Usage_kWh": 2.7,
+  "Water_Heater_kWh": 1.28,
+  "Total_Energy_kWh": 6.71,
+  "Energy_ID": "E468",
+  "Reading_ID": "RD468"
+ },
+ {
+  "Appliance_Usage_kWh": 2.29,
+  "HVAC_Usage_kWh": 7.54,
+  "Water_Heater_kWh": 2.13,
+  "Total_Energy_kWh": 11.96,
+  "Energy_ID": "E469",
+  "Reading_ID": "RD469"
+ },
+ {
+  "Appliance_Usage_kWh": 4.93,
+  "HVAC_Usage_kWh": 7.55,
+  "Water_Heater_kWh": 4.76,
+  "Total_Energy_kWh": 17.24,
+  "Energy_ID": "E470",
+  "Reading_ID": "RD470"
+ },
+ {
+  "Appliance_Usage_kWh": 1.97,
+  "HVAC_Usage_kWh": 8.21,
+  "Water_Heater_kWh": 0.77,
+  "Total_Energy_kWh": 10.95,
+  "Energy_ID": "E471",
+  "Reading_ID": "RD471"
+ },
+ {
+  "Appliance_Usage_kWh": 1.15,
+  "HVAC_Usage_kWh": 7.0,
+  "Water_Heater_kWh": 0.64,
+  "Total_Energy_kWh": 8.79,
+  "Energy_ID": "E472",
+  "Reading_ID": "RD472"
+ },
+ {
+  "Appliance_Usage_kWh": 3.13,
+  "HVAC_Usage_kWh": 1.52,
+  "Water_Heater_kWh": 2.25,
+  "Total_Energy_kWh": 6.9,
+  "Energy_ID": "E473",
+  "Reading_ID": "RD473"
+ },
+ {
+  "Appliance_Usage_kWh": 0.95,
+  "HVAC_Usage_kWh": 1.75,
+  "Water_Heater_kWh": 1.31,
+  "Total_Energy_kWh": 4.01,
+  "Energy_ID": "E474",
+  "Reading_ID": "RD474"
+ },
+ {
+  "Appliance_Usage_kWh": 4.73,
+  "HVAC_Usage_kWh": 2.42,
+  "Water_Heater_kWh": 1.8,
+  "Total_Energy_kWh": 8.95,
+  "Energy_ID": "E475",
+  "Reading_ID": "RD475"
+ },
+ {
+  "Appliance_Usage_kWh": 2.52,
+  "HVAC_Usage_kWh": 5.31,
+  "Water_Heater_kWh": 2.75,
+  "Total_Energy_kWh": 10.58,
+  "Energy_ID": "E476",
+  "Reading_ID": "RD476"
+ },
+ {
+  "Appliance_Usage_kWh": 4.85,
+  "HVAC_Usage_kWh": 8.16,
+  "Water_Heater_kWh": 5.79,
+  "Total_Energy_kWh": 18.8,
+  "Energy_ID": "E477",
+  "Reading_ID": "RD477"
+ },
+ {
+  "Appliance_Usage_kWh": 2.86,
+  "HVAC_Usage_kWh": 2.64,
+  "Water_Heater_kWh": 5.2,
+  "Total_Energy_kWh": 10.7,
+  "Energy_ID": "E478",
+  "Reading_ID": "RD478"
+ },
+ {
+  "Appliance_Usage_kWh": 2.53,
+  "HVAC_Usage_kWh": 1.45,
+  "Water_Heater_kWh": 3.97,
+  "Total_Energy_kWh": 7.95,
+  "Energy_ID": "E479",
+  "Reading_ID": "RD479"
+ },
+ {
+  "Appliance_Usage_kWh": 0.52,
+  "HVAC_Usage_kWh": 8.54,
+  "Water_Heater_kWh": 1.33,
+  "Total_Energy_kWh": 10.39,
+  "Energy_ID": "E480",
+  "Reading_ID": "RD480"
+ },
+ {
+  "Appliance_Usage_kWh": 3.89,
+  "HVAC_Usage_kWh": 9.37,
+  "Water_Heater_kWh": 4.2,
+  "Total_Energy_kWh": 17.46,
+  "Energy_ID": "E481",
+  "Reading_ID": "RD481"
+ },
+ {
+  "Appliance_Usage_kWh": 0.99,
+  "HVAC_Usage_kWh": 5.89,
+  "Water_Heater_kWh": 1.04,
+  "Total_Energy_kWh": 7.92,
+  "Energy_ID": "E482",
+  "Reading_ID": "RD482"
+ },
+ {
+  "Appliance_Usage_kWh": 2.44,
+  "HVAC_Usage_kWh": 5.41,
+  "Water_Heater_kWh": 1.16,
+  "Total_Energy_kWh": 9.01,
+  "Energy_ID": "E483",
+  "Reading_ID": "RD483"
+ },
+ {
+  "Appliance_Usage_kWh": 0.53,
+  "HVAC_Usage_kWh": 6.02,
+  "Water_Heater_kWh": 4.59,
+  "Total_Energy_kWh": 11.14,
+  "Energy_ID": "E484",
+  "Reading_ID": "RD484"
+ },
+ {
+  "Appliance_Usage_kWh": 3.0,
+  "HVAC_Usage_kWh": 5.78,
+  "Water_Heater_kWh": 4.22,
+  "Total_Energy_kWh": 13.0,
+  "Energy_ID": "E485",
+  "Reading_ID": "RD485"
+ },
+ {
+  "Appliance_Usage_kWh": 1.93,
+  "HVAC_Usage_kWh": 9.37,
+  "Water_Heater_kWh": 5.97,
+  "Total_Energy_kWh": 17.27,
+  "Energy_ID": "E486",
+  "Reading_ID": "RD486"
+ },
+ {
+  "Appliance_Usage_kWh": 0.66,
+  "HVAC_Usage_kWh": 6.42,
+  "Water_Heater_kWh": 4.98,
+  "Total_Energy_kWh": 12.06,
+  "Energy_ID": "E487",
+  "Reading_ID": "RD487"
+ },
+ {
+  "Appliance_Usage_kWh": 1.0,
+  "HVAC_Usage_kWh": 1.81,
+  "Water_Heater_kWh": 2.13,
+  "Total_Energy_kWh": 4.94,
+  "Energy_ID": "E488",
+  "Reading_ID": "RD488"
+ },
+ {
+  "Appliance_Usage_kWh": 3.43,
+  "HVAC_Usage_kWh": 7.49,
+  "Water_Heater_kWh": 0.82,
+  "Total_Energy_kWh": 11.74,
+  "Energy_ID": "E489",
+  "Reading_ID": "RD489"
+ },
+ {
+  "Appliance_Usage_kWh": 1.81,
+  "HVAC_Usage_kWh": 2.79,
+  "Water_Heater_kWh": 5.94,
+  "Total_Energy_kWh": 10.54,
+  "Energy_ID": "E490",
+  "Reading_ID": "RD490"
+ },
+ {
+  "Appliance_Usage_kWh": 0.57,
+  "HVAC_Usage_kWh": 5.81,
+  "Water_Heater_kWh": 0.51,
+  "Total_Energy_kWh": 6.89,
+  "Energy_ID": "E491",
+  "Reading_ID": "RD491"
+ },
+ {
+  "Appliance_Usage_kWh": 2.52,
+  "HVAC_Usage_kWh": 1.74,
+  "Water_Heater_kWh": 4.92,
+  "Total_Energy_kWh": 9.18,
+  "Energy_ID": "E492",
+  "Reading_ID": "RD492"
+ },
+ {
+  "Appliance_Usage_kWh": 3.18,
+  "HVAC_Usage_kWh": 6.42,
+  "Water_Heater_kWh": 4.61,
+  "Total_Energy_kWh": 14.21,
+  "Energy_ID": "E493",
+  "Reading_ID": "RD493"
+ },
+ {
+  "Appliance_Usage_kWh": 4.63,
+  "HVAC_Usage_kWh": 4.13,
+  "Water_Heater_kWh": 2.0,
+  "Total_Energy_kWh": 10.76,
+  "Energy_ID": "E494",
+  "Reading_ID": "RD494"
+ },
+ {
+  "Appliance_Usage_kWh": 3.35,
+  "HVAC_Usage_kWh": 8.39,
+  "Water_Heater_kWh": 0.99,
+  "Total_Energy_kWh": 12.73,
+  "Energy_ID": "E495",
+  "Reading_ID": "RD495"
+ },
+ {
+  "Appliance_Usage_kWh": 1.55,
+  "HVAC_Usage_kWh": 6.14,
+  "Water_Heater_kWh": 2.19,
+  "Total_Energy_kWh": 9.88,
+  "Energy_ID": "E496",
+  "Reading_ID": "RD496"
+ },
+ {
+  "Appliance_Usage_kWh": 0.93,
+  "HVAC_Usage_kWh": 6.17,
+  "Water_Heater_kWh": 1.89,
+  "Total_Energy_kWh": 8.99,
+  "Energy_ID": "E497",
+  "Reading_ID": "RD497"
+ },
+ {
+  "Appliance_Usage_kWh": 0.64,
+  "HVAC_Usage_kWh": 7.06,
+  "Water_Heater_kWh": 5.48,
+  "Total_Energy_kWh": 13.18,
+  "Energy_ID": "E498",
+  "Reading_ID": "RD498"
+ },
+ {
+  "Appliance_Usage_kWh": 3.86,
+  "HVAC_Usage_kWh": 5.47,
+  "Water_Heater_kWh": 0.65,
+  "Total_Energy_kWh": 9.98,
+  "Energy_ID": "E499",
+  "Reading_ID": "RD499"
+ },
+ {
+  "Appliance_Usage_kWh": 3.6,
+  "HVAC_Usage_kWh": 8.53,
+  "Water_Heater_kWh": 3.47,
+  "Total_Energy_kWh": 15.6,
+  "Energy_ID": "E500",
+  "Reading_ID": "RD500"
+ }
+]

@@ -1,0 +1,13 @@
+digraph G { rankdir=TB; dpi=300; size="3.4,5.2"; nodesep=0.15; ranksep=0.18;
+ node [shape=box, style="rounded,filled", fillcolor="#eef4fc", color="#257de0", fontname="DejaVu Sans", fontsize=9, margin="0.08,0.04", width=3];
+ edge [color="#666666", arrowsize=0.6];
+ a [label="1. Define objectives O1–O4 & DQ metrics\n(ITU-T Y.4909 dimensions)"];
+ b [label="2. Literature review (20 sources)\n→ fault taxonomy & gap"];
+ c [label="3. Extract group dataset from MongoDB Atlas\n(SmartHome2you: 4 collections × 500 docs)"];
+ d [label="4. Data-quality audit of the dataset\n(completeness, uniqueness, integrity)"];
+ e [label="5. Controlled fault injection\n(11 fault types; 0–30%; 5 seeds)"];
+ f [label="6. Ingest with A Baseline | B Native |\nC-strict | C-impute (MongoDB 8)"];
+ g [label="7. Measure: detection, invalid stored,\ncompleteness, accuracy, throughput"];
+ h [label="8. Scalability (500→50k events), schema\ndesign queries, RBAC access tests"];
+ i [label="9. Validate: ground truth, repeated runs\n(mean ± SD), checksum vs Atlas"];
+ a->b->c->d->e->f->g->h->i; }

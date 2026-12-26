@@ -1,0 +1,399 @@
+{
+ "audit": {
+  "SensorReadings": {
+   "documents": 500,
+   "completeness": 1.0,
+   "distinct_keys": 500,
+   "uniqueness": 1.0,
+   "validity": 1.0,
+   "ref_integrity_Room_ID": 1.0,
+   "room_label_consistency": 1.0,
+   "interval_s_min_max": [
+    10215.631,
+    10215.632
+   ],
+   "ranges": {
+    "Temperature_C": [
+     15.1,
+     34.9
+    ],
+    "Humidity_%": [
+     30.1,
+     79.9
+    ],
+    "Light_Lux": [
+     102.0,
+     998.0
+    ]
+   }
+  },
+  "EnergyConsumption": {
+   "documents": 500,
+   "completeness": 1.0,
+   "distinct_keys": 500,
+   "uniqueness": 1.0,
+   "ref_integrity_Reading_ID": 1.0,
+   "total_consistency": 1.0
+  },
+  "Room": {
+   "documents": 500,
+   "completeness": 1.0,
+   "distinct_keys": 500,
+   "uniqueness": 1.0,
+   "ref_integrity_Home_ID": 1.0,
+   "distinct_home_roomtype_pairs": 281,
+   "rooms_per_home_max": 11
+  },
+  "Home": {
+   "documents": 500,
+   "completeness": 1.0,
+   "distinct_keys": 100,
+   "uniqueness": 0.2,
+   "redundant_docs": 400
+  }
+ },
+ "imputation": {
+  "Temperature_C": {
+   "n": 111,
+   "MAE": 5.511711711711712,
+   "field_sd": 5.757322193520179,
+   "range": [
+    15.1,
+    34.9
+   ]
+  },
+  "Humidity_%": {
+   "n": 87,
+   "MAE": 14.84712643678161,
+   "field_sd": 14.584642633948903,
+   "range": [
+    30.1,
+    79.9
+   ]
+  },
+  "Light_Lux": {
+   "n": 95,
+   "MAE": 256.0105263157895,
+   "field_sd": 258.28959635262123,
+   "range": [
+    102.0,
+    998.0
+   ]
+  }
+ },
+ "rbac": {
+  "gateway": {
+   "insert readings": "allowed",
+   "find readings": "denied",
+   "update readings": "denied",
+   "delete readings": "denied",
+   "insert quarantine": "allowed",
+   "read quarantine": "denied",
+   "read Room (reference)": "allowed",
+   "drop readings": "denied"
+  },
+  "steward": {
+   "insert readings": "allowed",
+   "find readings": "allowed",
+   "update readings": "denied",
+   "delete readings": "denied",
+   "insert quarantine": "denied",
+   "read quarantine": "allowed",
+   "read Room (reference)": "denied",
+   "drop readings": "denied"
+  },
+  "analyst": {
+   "insert readings": "denied",
+   "find readings": "allowed",
+   "update readings": "denied",
+   "delete readings": "denied",
+   "insert quarantine": "denied",
+   "read quarantine": "denied",
+   "read Room (reference)": "denied",
+   "drop readings": "denied"
+  },
+  "unauthenticated": {
+   "find readings": "denied"
+  }
+ },
+ "design": [
+  {
+   "factor": 1,
+   "readings": 500,
+   "model": "m1",
+   "query": "Q1 avg energy by room type",
+   "median_ms": 87.00161100000514,
+   "results": 4
+  },
+  {
+   "factor": 1,
+   "readings": 500,
+   "model": "m1",
+   "query": "Q2 one home's readings+energy",
+   "median_ms": 4.698668999935762,
+   "results": 11
+  },
+  {
+   "factor": 1,
+   "readings": 500,
+   "model": "m1",
+   "query": "Q3 kitchen readings in 10-day window",
+   "median_ms": 0.5544539999391418,
+   "results": 18
+  },
+  {
+   "factor": 1,
+   "readings": 500,
+   "model": "m1i",
+   "query": "Q1 avg energy by room type",
+   "median_ms": 8.348848999958136,
+   "results": 4
+  },
+  {
+   "factor": 1,
+   "readings": 500,
+   "model": "m1i",
+   "query": "Q2 one home's readings+energy",
+   "median_ms": 1.1197249998531333,
+   "results": 11
+  },
+  {
+   "factor": 1,
+   "readings": 500,
+   "model": "m1i",
+   "query": "Q3 kitchen readings in 10-day window",
+   "median_ms": 0.41534799993314664,
+   "results": 18
+  },
+  {
+   "factor": 1,
+   "readings": 500,
+   "model": "m2",
+   "query": "Q1 avg energy by room type",
+   "median_ms": 7.378748000064661,
+   "results": 4
+  },
+  {
+   "factor": 1,
+   "readings": 500,
+   "model": "m2",
+   "query": "Q2 one home's readings+energy",
+   "median_ms": 0.28468299979067524,
+   "results": 11
+  },
+  {
+   "factor": 1,
+   "readings": 500,
+   "model": "m2",
+   "query": "Q3 kitchen readings in 10-day window",
+   "median_ms": 0.42319399994994455,
+   "results": 18
+  },
+  {
+   "factor": 1,
+   "storage": {
+    "m1": {
+     "data_bytes": 246766,
+     "index_bytes": 16384,
+     "documents": 2000
+    },
+    "m1i": {
+     "data_bytes": 246766,
+     "index_bytes": 135168,
+     "documents": 2000
+    },
+    "m2": {
+     "data_bytes": 181845,
+     "index_bytes": 106496,
+     "documents": 600
+    }
+   }
+  },
+  {
+   "factor": 10,
+   "readings": 5000,
+   "model": "m1",
+   "query": "Q1 avg energy by room type",
+   "median_ms": 8175.323596999988,
+   "results": 4
+  },
+  {
+   "factor": 10,
+   "readings": 5000,
+   "model": "m1",
+   "query": "Q2 one home's readings+energy",
+   "median_ms": 37.97400899998138,
+   "results": 11
+  },
+  {
+   "factor": 10,
+   "readings": 5000,
+   "model": "m1",
+   "query": "Q3 kitchen readings in 10-day window",
+   "median_ms": 2.760560999831796,
+   "results": 180
+  },
+  {
+   "factor": 10,
+   "readings": 5000,
+   "model": "m1i",
+   "query": "Q1 avg energy by room type",
+   "median_ms": 79.03744000009283,
+   "results": 4
+  },
+  {
+   "factor": 10,
+   "readings": 5000,
+   "model": "m1i",
+   "query": "Q2 one home's readings+energy",
+   "median_ms": 1.090306999913082,
+   "results": 11
+  },
+  {
+   "factor": 10,
+   "readings": 5000,
+   "model": "m1i",
+   "query": "Q3 kitchen readings in 10-day window",
+   "median_ms": 2.6880190000611037,
+   "results": 180
+  },
+  {
+   "factor": 10,
+   "readings": 5000,
+   "model": "m2",
+   "query": "Q1 avg energy by room type",
+   "median_ms": 37.14435999995658,
+   "results": 4
+  },
+  {
+   "factor": 10,
+   "readings": 5000,
+   "model": "m2",
+   "query": "Q2 one home's readings+energy",
+   "median_ms": 0.24545499991290853,
+   "results": 11
+  },
+  {
+   "factor": 10,
+   "readings": 5000,
+   "model": "m2",
+   "query": "Q3 kitchen readings in 10-day window",
+   "median_ms": 1.343512999937957,
+   "results": 180
+  },
+  {
+   "factor": 10,
+   "storage": {
+    "m1": {
+     "data_bytes": 2467660,
+     "index_bytes": 262144,
+     "documents": 20000
+    },
+    "m1i": {
+     "data_bytes": 2467660,
+     "index_bytes": 626688,
+     "documents": 20000
+    },
+    "m2": {
+     "data_bytes": 1818450,
+     "index_bytes": 385024,
+     "documents": 6000
+    }
+   }
+  },
+  {
+   "factor": 20,
+   "readings": 10000,
+   "model": "m1",
+   "query": "Q1 avg energy by room type",
+   "median_ms": 31739.19094400003,
+   "results": 4,
+   "single_run": true
+  },
+  {
+   "factor": 20,
+   "readings": 10000,
+   "model": "m1",
+   "query": "Q2 one home's readings+energy",
+   "median_ms": 71.56577099999595,
+   "results": 11,
+   "single_run": true
+  },
+  {
+   "factor": 20,
+   "readings": 10000,
+   "model": "m1",
+   "query": "Q3 kitchen readings in 10-day window",
+   "median_ms": 4.443035000122109,
+   "results": 360
+  },
+  {
+   "factor": 20,
+   "readings": 10000,
+   "model": "m1i",
+   "query": "Q1 avg energy by room type",
+   "median_ms": 161.3934120000522,
+   "results": 4
+  },
+  {
+   "factor": 20,
+   "readings": 10000,
+   "model": "m1i",
+   "query": "Q2 one home's readings+energy",
+   "median_ms": 1.22666900006152,
+   "results": 11
+  },
+  {
+   "factor": 20,
+   "readings": 10000,
+   "model": "m1i",
+   "query": "Q3 kitchen readings in 10-day window",
+   "median_ms": 4.401207000000795,
+   "results": 360
+  },
+  {
+   "factor": 20,
+   "readings": 10000,
+   "model": "m2",
+   "query": "Q1 avg energy by room type",
+   "median_ms": 67.11285200003658,
+   "results": 4
+  },
+  {
+   "factor": 20,
+   "readings": 10000,
+   "model": "m2",
+   "query": "Q2 one home's readings+energy",
+   "median_ms": 0.2937629999451019,
+   "results": 11
+  },
+  {
+   "factor": 20,
+   "readings": 10000,
+   "model": "m2",
+   "query": "Q3 kitchen readings in 10-day window",
+   "median_ms": 1.6123190000598697,
+   "results": 360
+  },
+  {
+   "factor": 20,
+   "storage": {
+    "m1": {
+     "data_bytes": 4935320,
+     "index_bytes": 458752,
+     "documents": 40000
+    },
+    "m1i": {
+     "data_bytes": 4935320,
+     "index_bytes": 1126400,
+     "documents": 40000
+    },
+    "m2": {
+     "data_bytes": 3636900,
+     "index_bytes": 679936,
+     "documents": 12000
+    }
+   }
+  }
+ ]
+}
